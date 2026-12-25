@@ -45,14 +45,6 @@ class HomeScreen extends StatelessWidget {
         _dedication(context, dark),
         const SizedBox(height: 14),
 
-        _foundation(
-            Scenes.pine,
-            tr('القرآن الكريم', 'The Holy Quran'),
-            tr('مصحف المدينة النبوية · يعمل بدون إنترنت',
-                'Madinah Mushaf · works offline'),
-            () => QuranScreen.open(context)),
-        const SizedBox(height: 14),
-
         _wird(context, w, dark),
         const SizedBox(height: 16),
 
@@ -76,6 +68,13 @@ class HomeScreen extends StatelessWidget {
         ]),
         const SizedBox(height: 12),
         _RawdahCard(onOpen: () => onTab(4)),
+        const SizedBox(height: 12),
+        _foundation(
+            Scenes.pine,
+            tr('القرآن الكريم', 'The Holy Quran'),
+            tr('مصحف المدينة النبوية · يعمل بدون إنترنت',
+                'Madinah Mushaf · works offline'),
+            () => QuranScreen.open(context)),
         const SizedBox(height: 12),
         _foundation(
             Scenes.beacons,

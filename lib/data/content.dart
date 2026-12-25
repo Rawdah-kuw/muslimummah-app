@@ -68,13 +68,17 @@ class ContentRepo {
     return null;
   }
 
-  /// Wird that changes daily based on the day-of-year.
+  /// Today's wird. The list and the day count match the website (lib/wird.js),
+  /// so both show the same item.
   static Wird wirdOfToday() => wirdForDate(DateTime.now());
 
-  static Wird wirdForDate(DateTime d) {
-    final dayOfYear = d.difference(DateTime(d.year, 1, 1)).inDays;
-    return wird[dayOfYear % wird.length];
-  }
+  /// Counts days continuously (not from 1 January), so nothing repeats until
+  /// the whole list has been shown.
+  static Wird wirdForDate(DateTime d) => wird[wirdDay(d) % wird.length];
+
+  static int wirdDay(DateTime d) =>
+      DateTime.utc(d.year, d.month, d.day).millisecondsSinceEpoch ~/
+      Duration.millisecondsPerDay;
 
   /// Quote of the day (from Sheikh Ali's books), rotates by day-of-year.
   /// Offset so it does not always pair with the same wird.

@@ -1,398 +1,2018 @@
 [
-  {
-    "type": "ayah",
-    "ar": "﴿ وَقُلْ رَبِّ زِدْنِي عِلْمًا ﴾",
-    "en": "And say, “My Lord, increase me in knowledge.”",
-    "source": {
-      "ar": "طه: ١١٤",
-      "en": "Ta-Ha 114 · Sahih International"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ»",
-    "en": "Actions are but by intentions.",
-    "source": {
-      "ar": "متفق عليه · الأربعون النووية (١)",
-      "en": "Bukhari & Muslim · 40 Hadith Nawawi (1)"
-    }
-  },
-  {
-    "type": "dua",
-    "ar": "«اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ»",
-    "en": "O Allah, help me in remembering You, in giving You thanks, and in worshipping You well.",
-    "source": {
-      "ar": "رواه أبو داود (صحيح)",
-      "en": "Abu Dawud 1522 (Sahih)"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ﴾",
-    "en": "For indeed, with hardship [will be] ease.",
-    "source": {
-      "ar": "الشرح: ٥",
-      "en": "Ash-Sharh 5 · Sahih International"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ»",
-    "en": "Let him who believes in Allah and the Last Day speak good or keep silent.",
-    "source": {
-      "ar": "متفق عليه · الأربعون النووية (١٥)",
-      "en": "Bukhari & Muslim · 40 Hadith Nawawi (15)"
-    }
-  },
-  {
-    "type": "dua",
-    "ar": "«اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى»",
-    "en": "O Allah, I ask You for guidance, piety (taqwa), chastity and self-sufficiency.",
-    "source": {
-      "ar": "رواه مسلم",
-      "en": "Sahih Muslim 2721"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ وَمَنْ يَتَّقِ اللَّهَ يَجْعَلْ لَهُ مَخْرَجًا ﴾",
-    "en": "And whoever fears Allah – He will make for him a way out.",
-    "source": {
-      "ar": "الطلاق: ٢",
-      "en": "At-Talaq 2 · Sahih International"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ»",
-    "en": "None of you [truly] believes until he loves for his brother that which he loves for himself.",
-    "source": {
-      "ar": "متفق عليه · الأربعون النووية (١٣)",
-      "en": "Bukhari & Muslim · 40 Hadith Nawawi (13)"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ فَاذْكُرُونِي أَذْكُرْكُمْ ﴾",
-    "en": "So remember Me; I will remember you.",
-    "source": {
-      "ar": "البقرة: ١٥٢",
-      "en": "Al-Baqarah 152 · Sahih International"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«الدِّينُ النَّصِيحَةُ»",
-    "en": "The religion is sincere advice (naseehah).",
-    "source": {
-      "ar": "رواه مسلم · الأربعون النووية (٧)",
-      "en": "Muslim · 40 Hadith Nawawi (7)"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾",
-    "en": "Unquestionably, by the remembrance of Allah hearts are assured.",
-    "source": {
-      "ar": "الرعد: ٢٨",
-      "en": "Ar-Ra'd 28 · Sahih International"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ، وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا، وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ»",
-    "en": "Have taqwa of Allah wherever you are; follow a bad deed with a good deed which will wipe it out; and behave well towards people.",
-    "source": {
-      "ar": "رواه الترمذي (حسن) · الأربعون النووية (١٨)",
-      "en": "Tirmidhi (hasan) · 40 Hadith Nawawi (18)"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ ﴾",
-    "en": "And Allah loves the doers of good.",
-    "source": {
-      "ar": "آل عمران: ١٣٤",
-      "en": "Aal 'Imran 134 · Sahih International"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ»",
-    "en": "He who treads a path in search of knowledge, Allah will make that path easy, leading to Paradise for him.",
-    "source": {
-      "ar": "رواه مسلم",
-      "en": "Sahih Muslim 2699"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ ﴾",
-    "en": "Indeed, Allah is with the patient.",
-    "source": {
-      "ar": "البقرة: ١٥٣",
-      "en": "Al-Baqarah 153 · Sahih International"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ»",
-    "en": "A good word is charity.",
-    "source": {
-      "ar": "متفق عليه",
-      "en": "Bukhari 2989 & Muslim 1009"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ ﴾",
-    "en": "Sufficient for us is Allah, and [He is] the best Disposer of affairs.",
-    "source": {
-      "ar": "آل عمران: ١٧٣",
-      "en": "Aal 'Imran 173 · Sahih International"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ»",
-    "en": "Two words are light on the tongue, heavy on the scale, and beloved to the Most Merciful: ‘SubhanAllahi wa bihamdih, SubhanAllahil-ʿAzim.’",
-    "source": {
-      "ar": "متفق عليه",
-      "en": "Bukhari 6406 & Muslim 2694"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾",
-    "en": "Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.",
-    "source": {
-      "ar": "البقرة: ٢٠١",
-      "en": "Al-Baqarah 201 · Sahih International"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ»",
-    "en": "A Muslim is the one from whose tongue and hand the Muslims are safe.",
-    "source": {
-      "ar": "متفق عليه",
-      "en": "Bukhari 10 & Muslim 40"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ»",
-    "en": "He who innovates something in this matter of ours that is not of it will have it rejected.",
-    "source": {
-      "ar": "متفق عليه · الأربعون النووية (٥)",
-      "en": "Bukhari & Muslim · 40 Hadith Nawawi (5)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«مَا نَهَيْتُكُمْ عَنْهُ فَاجْتَنِبُوهُ، وَمَا أَمَرْتُكُمْ بِهِ فَأْتُوا مِنْهُ مَا اسْتَطَعْتُمْ»",
-    "en": "What I have forbidden you, avoid; and what I have ordered you [to do], do as much of it as you can.",
-    "source": {
-      "ar": "متفق عليه · الأربعون النووية (٩)",
-      "en": "Bukhari & Muslim · 40 Hadith Nawawi (9)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«دَعْ مَا يُرِيبُكَ إِلَى مَا لَا يُرِيبُكَ»",
-    "en": "Leave that which makes you doubt for that which does not make you doubt.",
-    "source": {
-      "ar": "رواه الترمذي والنسائي (حسن صحيح) · الأربعون النووية (١١)",
-      "en": "Tirmidhi & Nasa'i (hasan sahih) · 40 Hadith Nawawi (11)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ»",
-    "en": "Part of the perfection of one's Islam is his leaving that which does not concern him.",
-    "source": {
-      "ar": "رواه الترمذي (حسن) · الأربعون النووية (١٢)",
-      "en": "Tirmidhi (hasan) · 40 Hadith Nawawi (12)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«لَا تَغْضَبْ»",
-    "en": "Do not become angry.",
-    "source": {
-      "ar": "رواه البخاري · الأربعون النووية (١٦)",
-      "en": "Sahih al-Bukhari · 40 Hadith Nawawi (16)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«إِذَا لَمْ تَسْتَحِ فَاصْنَعْ مَا شِئْتَ»",
-    "en": "If you feel no shame, then do as you wish.",
-    "source": {
-      "ar": "رواه البخاري · الأربعون النووية (٢٠)",
-      "en": "Sahih al-Bukhari · 40 Hadith Nawawi (20)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«قُلْ: آمَنْتُ بِاللَّهِ ثُمَّ اسْتَقِمْ»",
-    "en": "Say: ‘I believe in Allah’ – and then be steadfast.",
-    "source": {
-      "ar": "رواه مسلم · الأربعون النووية (٢١)",
-      "en": "Muslim · 40 Hadith Nawawi (21)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«ازْهَدْ فِي الدُّنْيَا يُحِبَّكَ اللَّهُ، وَازْهَدْ فِيمَا عِنْدَ النَّاسِ يُحِبَّكَ النَّاسُ»",
-    "en": "Renounce the world and Allah will love you; renounce what people possess and the people will love you.",
-    "source": {
-      "ar": "رواه ابن ماجه (حسن) · الأربعون النووية (٣١)",
-      "en": "Ibn Majah (hasan) · 40 Hadith Nawawi (31)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«لَا ضَرَرَ وَلَا ضِرَارَ»",
-    "en": "There should be neither harming nor reciprocating harm.",
-    "source": {
-      "ar": "رواه ابن ماجه والدارقطني (حسن) · الأربعون النووية (٣٢)",
-      "en": "Ibn Majah & Daraqutni (hasan) · 40 Hadith Nawawi (32)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«الْبَيِّنَةُ عَلَى الْمُدَّعِي، وَالْيَمِينُ عَلَى مَنْ أَنْكَرَ»",
-    "en": "The onus of proof is upon the claimant, and the oath is upon him who denies.",
-    "source": {
-      "ar": "رواه البيهقي وأصله في الصحيحين · الأربعون النووية (٣٣)",
-      "en": "Bayhaqi; its basis is in the two Sahihs · 40 Hadith Nawawi (33)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«مَنْ رَأَى مِنْكُمْ مُنْكَرًا فَلْيُغَيِّرْهُ بِيَدِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِلِسَانِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِقَلْبِهِ، وَذَلِكَ أَضْعَفُ الْإِيمَانِ»",
-    "en": "Whoever of you sees an evil, let him change it with his hand; if he is not able, then with his tongue; if he is not able, then with his heart – and that is the weakest of faith.",
-    "source": {
-      "ar": "رواه مسلم · الأربعون النووية (٣٤)",
-      "en": "Muslim · 40 Hadith Nawawi (34)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«إِنَّ اللَّهَ تَجَاوَزَ لِي عَنْ أُمَّتِي الْخَطَأَ وَالنِّسْيَانَ وَمَا اسْتُكْرِهُوا عَلَيْهِ»",
-    "en": "Allah has pardoned for me my Ummah: their mistakes, their forgetfulness, and that which they are forced to do.",
-    "source": {
-      "ar": "رواه ابن ماجه والبيهقي (حسن) · الأربعون النووية (٣٩)",
-      "en": "Ibn Majah & Bayhaqi (hasan) · 40 Hadith Nawawi (39)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ»",
-    "en": "Be in this world as though you were a stranger or a wayfarer.",
-    "source": {
-      "ar": "رواه البخاري · الأربعون النووية (٤٠)",
-      "en": "Sahih al-Bukhari · 40 Hadith Nawawi (40)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يَكُونَ هَوَاهُ تَبَعًا لِمَا جِئْتُ بِهِ»",
-    "en": "None of you [truly] believes until his desire is subservient to that which I have brought.",
-    "source": {
-      "ar": "حديث حسن صحيح · الأربعون النووية (٤١)",
-      "en": "Hasan sahih · 40 Hadith Nawawi (41)"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«الْبِرُّ حُسْنُ الْخُلُقِ، وَالْإِثْمُ مَا حَاكَ فِي صَدْرِكَ وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ»",
-    "en": "Righteousness is good character, and sin is that which wavers in your heart and which you dislike people finding out about.",
-    "source": {
-      "ar": "رواه مسلم · الأربعون النووية (٢٧)",
-      "en": "Muslim · 40 Hadith Nawawi (27)"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ الْحَمْدُ لِلَّهِ الَّذِي أَنْزَلَ عَلَى عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَلْ لَهُ عِوَجًا ﴾",
-    "en": "[All] praise is [due] to Allah, who has sent down upon His Servant the Book and has not made therein any deviance.",
-    "source": {
-      "ar": "الكهف: ١",
-      "en": "Al-Kahf 1 · Sahih International"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ هُدًى لِلْمُتَّقِينَ ﴾",
-    "en": "This is the Book about which there is no doubt, a guidance for those conscious of Allah.",
-    "source": {
-      "ar": "البقرة: ٢",
-      "en": "Al-Baqarah 2 · Sahih International"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ أُولَٰئِكَ عَلَىٰ هُدًى مِنْ رَبِّهِمْ وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ ﴾",
-    "en": "Those are upon [right] guidance from their Lord, and it is those who are successful.",
-    "source": {
-      "ar": "البقرة: ٥",
-      "en": "Al-Baqarah 5 · Sahih International"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ فَمَنْ زُحْزِحَ عَنِ النَّارِ وَأُدْخِلَ الْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ ﴾",
-    "en": "So he who is drawn away from the Fire and admitted to Paradise has attained [his desire]. And what is the life of this world except the enjoyment of delusion.",
-    "source": {
-      "ar": "آل عمران: ١٨٥",
-      "en": "Aal 'Imran 185 · Sahih International"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ أَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ اللَّطِيفُ الْخَبِيرُ ﴾",
-    "en": "Does He who created not know, while He is the Subtle, the Acquainted?",
-    "source": {
-      "ar": "الملك: ١٤",
-      "en": "Al-Mulk 14 · Sahih International"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ وَمَا أُوتِيتُمْ مِنَ الْعِلْمِ إِلَّا قَلِيلًا ﴾",
-    "en": "And mankind have not been given of knowledge except a little.",
-    "source": {
-      "ar": "الإسراء: ٨٥",
-      "en": "Al-Isra 85 · Sahih International"
-    }
-  },
-  {
-    "type": "ayah",
-    "ar": "﴿ وَالْفَجْرِ ۝ وَلَيَالٍ عَشْرٍ ﴾",
-    "en": "By the dawn. And [by] the ten nights.",
-    "source": {
-      "ar": "الفجر: ١-٢",
-      "en": "Al-Fajr 1-2 · Sahih International"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«مَا مِنْ أَيَّامٍ الْعَمَلُ الصَّالِحُ فِيهِنَّ أَحَبُّ إِلَى اللَّهِ مِنْ هَٰذِهِ الْأَيَّامِ الْعَشْرِ»",
-    "en": "There are no days on which righteous deeds are more beloved to Allah than these ten days (of Dhul-Hijjah).",
-    "source": {
-      "ar": "رواه البخاري",
-      "en": "Sahih al-Bukhari 969"
-    }
-  },
-  {
-    "type": "hadith",
-    "ar": "«صِيَامُ يَوْمِ عَرَفَةَ أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ وَالسَّنَةَ الَّتِي بَعْدَهُ»",
-    "en": "Fasting the Day of 'Arafah — I anticipate from Allah that it expiates the year before it and the year after it.",
-    "source": {
-      "ar": "رواه مسلم",
-      "en": "Sahih Muslim 1162"
-    }
+ {
+  "type": "ayah",
+  "ar": "﴿ أَمَّنْ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيْلِ سَاجِدًا وَقَآئِمًا يَحْذَرُ ٱلْأٓخِرَةَ وَيَرْجُواْ رَحْمَةَ رَبِّهِۦۗ قُلْ هَلْ يَسْتَوِي ٱلَّذِينَ يَعْلَمُونَ وَٱلَّذِينَ لَا يَعْلَمُونَۗ إِنَّمَا يَتَذَكَّرُ أُوْلُواْ ٱلْأَلْبَٰبِ ﴾",
+  "en": "Is one who is devoutly obedient during periods of the night, prostrating and standing [in prayer], fearing the Hereafter and hoping for the mercy of his Lord, [like one who does not]? Say, \"Are those who know equal to those who do not know?\" Only they will remember [who are] people of understanding.",
+  "source": {
+   "ar": "الزمر: ٩",
+   "en": "Az-Zumar 9 · Saheeh International"
   }
+ },
+ {
+  "type": "hadith",
+  "ar": "«أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ، فَأَكْثِرُوا الدُّعَاءَ»",
+  "en": "The nearest a slave to his Lord is while he is prostrating, so increase supplication.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ فَمَنْ زُحْزِحَ عَنِ النَّارِ وَأُدْخِلَ الْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ ﴾",
+  "en": "So he who is drawn away from the Fire and admitted to Paradise has attained [his desire]. And what is the life of this world except the enjoyment of delusion.",
+  "source": {
+   "ar": "آل عمران: ١٨٥",
+   "en": "Aal 'Imran 185 · Sahih International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ نَبِّئْ عِبَادِيٓ أَنِّيٓ أَنَا ٱلْغَفُورُ ٱلرَّحِيمُ ۝ وَأَنَّ عَذَابِي هُوَ ٱلْعَذَابُ ٱلْأَلِيمُ ﴾",
+  "en": "[O Muḥammad], inform My servants that it is I who am the Forgiving, the Merciful, And that it is My punishment which is the painful punishment.",
+  "source": {
+   "ar": "الحجر: ٤٩-٥٠",
+   "en": "Al-Hijr 49-50 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّ فِيكَ خَصْلَتَيْنِ يُحِبُّهُمَا اللهُ: الْحِلْمُ، وَالْأَنَاةُ»",
+  "en": "Indeed you possess two traits that Allah loves: prudence and deliberation.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ إِن يَنصُرْكُمُ ٱللَّهُ فَلَا غَالِبَ لَكُمْۖ وَإِن يَخْذُلْكُمْ فَمَن ذَا ٱلَّذِي يَنصُرُكُم مِّنۢ بَعْدِهِۦۗ وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ ﴾",
+  "en": "If Allāh should aid you, no one can overcome you; but if He should forsake you, who is there that can aid you after Him? And upon Allāh let the believers rely.",
+  "source": {
+   "ar": "آل عمران: ١٦٠",
+   "en": "Al-'Imran 160 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ: إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ»",
+  "en": "When a person dies, his deeds come to an end except for three things: ongoing charity, beneficial knowledge, or a pious child who supplicates for him.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ»",
+  "en": "Two words are light on the tongue, heavy on the scale, and beloved to the Most Merciful: ‘SubhanAllahi wa bihamdih, SubhanAllahil-ʿAzim.’",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Bukhari 6406 & Muslim 2694"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَٱبْتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلْأٓخِرَةَۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنْيَاۖ وَأَحْسِن كَمَآ أَحْسَنَ ٱللَّهُ إِلَيْكَۖ وَلَا تَبْغِ ٱلْفَسَادَ فِي ٱلْأَرْضِۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُفْسِدِينَ ﴾",
+  "en": "But seek, through that which Allāh has given you, the home of the Hereafter; and [yet], do not forget your share of the world. And do good as Allāh has done good to you. And desire not corruption in the land. Indeed, Allāh does not like corrupters.\"",
+  "source": {
+   "ar": "القصص: ٧٧",
+   "en": "Al-Qasas 77 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّ اللَّهَ تَجَاوَزَ عَنْ أُمَّتِي مَا حَدَّثَتْ بِهِ أَنْفُسَهَا، مَا لَمْ تَعْمَلْ أَوْ تَتَكَلَّمْ»",
+  "en": "Allah has forgiven my Ummah for the thoughts that come to their minds, unless they act upon them or utter them.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَيُطْعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا ۝ إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ ٱللَّهِ لَا نُرِيدُ مِنكُمْ جَزَآءً وَلَا شُكُورًا ﴾",
+  "en": "And they give food in spite of love for it to the needy, the orphan, and the captive, [Saying], \"We feed you only for the face [i.e., approval] of Allāh. We wish not from you reward or gratitude.",
+  "source": {
+   "ar": "الإنسان: ٨-٩",
+   "en": "Al-Insan 8-9 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ وَلَا هَمٍّ وَلَا حُزْنٍ وَلَا أَذًى وَلَا غَمٍّ حَتَّى الشَّوْكَةِ يُشَاكُهَا إِلَّا كَفَّرَ اللهُ بِهَا مِنْ خَطَايَاهُ»",
+  "en": "No fatigue, disease, sorrow, sadness, harm, or distress befalls a Muslim, even if it were a prick of a thorn, but Allah will expiate some of his sins thereby.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَمَا أُوتِيتُمْ مِنَ الْعِلْمِ إِلَّا قَلِيلًا ﴾",
+  "en": "And mankind have not been given of knowledge except a little.",
+  "source": {
+   "ar": "الإسراء: ٨٥",
+   "en": "Al-Isra 85 · Sahih International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ ۝ ٱرْجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً ۝ فَٱدْخُلِي فِي عِبَٰدِي ۝ وَٱدْخُلِي جَنَّتِي ﴾",
+  "en": "[To the righteous it will be said], \"O reassured soul, Return to your Lord, well-pleased and pleasing [to Him], And enter among My [righteous] servants And enter My Paradise.\"",
+  "source": {
+   "ar": "الفجر: ٢٧-٣٠",
+   "en": "Al-Fajr 27-30 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَو أَنَّكُمْ تَتَوَكَّلُونَ عَلَى اللهِ حَقَّ تَوَكُّلِهِ، لَرَزَقَكُمْ كَمَا يَرْزُقُ الطَّيْرَ، تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا»",
+  "en": "If only you rely upon Allah the way you should, He will provide for you as He provides for birds: They set out hungry in the morning and return with full bellies in the evening.",
+  "source": {
+   "ar": "رواه الترمذي وابن ماجه وأحمد (صحيح)",
+   "en": "At-Tirmidhi, Ibn Majah & Ahmad (authentic)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَأَوْفُواْ ٱلْكَيْلَ إِذَا كِلْتُمْ وَزِنُواْ بِٱلْقِسْطَاسِ ٱلْمُسْتَقِيمِۚ ذَٰلِكَ خَيْرٌ وَأَحْسَنُ تَأْوِيلًا ﴾",
+  "en": "And give full measure when you measure, and weigh with an even [i.e., honest] balance. That is the best [way] and best in result.",
+  "source": {
+   "ar": "الإسراء: ٣٥",
+   "en": "Al-Isra' 35 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«دَعْوَةُ الْمَرْءِ الْمُسْلِمِ لِأَخِيهِ بِظَهْرِ الْغَيْبِ مُسْتَجَابَةٌ، عِنْدَ رَأْسِهِ مَلَكٌ مُوَكَّلٌ كُلَّمَا دَعَا لِأَخِيهِ بِخَيْرٍ، قَالَ الْمَلَكُ الْمُوَكَّلُ بِهِ: آمِينَ وَلَكَ بِمِثْلٍ»",
+  "en": "The supplication of a Muslim for a fellow Muslim in his absence is answered. At his head, there is an entrusted angel. Whenever he invokes good for his brother, the entrusted angel says: Amen, and likewise to you.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ أُولَٰئِكَ عَلَىٰ هُدًى مِنْ رَبِّهِمْ وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ ﴾",
+  "en": "Those are upon [right] guidance from their Lord, and it is those who are successful.",
+  "source": {
+   "ar": "البقرة: ٥",
+   "en": "Al-Baqarah 5 · Sahih International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَقُلِ ٱعْمَلُواْ فَسَيَرَى ٱللَّهُ عَمَلَكُمْ وَرَسُولُهُۥ وَٱلْمُؤْمِنُونَۖ وَسَتُرَدُّونَ إِلَىٰ عَٰلِمِ ٱلْغَيْبِ وَٱلشَّهَٰدَةِ فَيُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ ﴾",
+  "en": "And say, \"Do [as you will], for Allāh will see your deeds, and [so will] His Messenger and the believers. And you will be returned to the Knower of the unseen and the witnessed, and He will inform you of what you used to do.\"",
+  "source": {
+   "ar": "التوبة: ١٠٥",
+   "en": "At-Taubah 105 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَيْسَ الْمُؤْمِنُ بِالطَّعَّانِ وَلاَ اللَّعَّانِ وَلاَ الفَاحِشِ وَلاَ البَذِيءِ»",
+  "en": "A believer is not a slanderer, nor a curser, nor a person who speaks obscenely, nor a person who uses foul language.",
+  "source": {
+   "ar": "رواه الترمذي (صحيح)",
+   "en": "At-Tirmidhi (authentic)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ لَهُۥ مُعَقِّبَٰتٌ مِّنۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِۦ يَحْفَظُونَهُۥ مِنْ أَمْرِ ٱللَّهِۗ إِنَّ ٱللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُواْ مَا بِأَنفُسِهِمْۗ وَإِذَآ أَرَادَ ٱللَّهُ بِقَوْمٍ سُوٓءًا فَلَا مَرَدَّ لَهُۥۚ وَمَا لَهُم مِّن دُونِهِۦ مِن وَالٍ ﴾",
+  "en": "For him [i.e., each one] are successive [angels] before and behind him who protect him by the decree of Allāh. Indeed, Allāh will not change the condition of a people until they change what is in themselves. And when Allāh intends for a people ill, there is no repelling it. And there is not for them besides Him any patron.",
+  "source": {
+   "ar": "الرعد: ١١",
+   "en": "Ar-Ra'd 11 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا، وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ»",
+  "en": "Do not belittle any good deed, even if it be meeting your brother with a cheerful face.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ ﴾",
+  "en": "Indeed, Allah is with the patient.",
+  "source": {
+   "ar": "البقرة: ١٥٣",
+   "en": "Al-Baqarah 153 · Sahih International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ قُلْ إِنَّ رَبِّي يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ مِنْ عِبَادِهِۦ وَيَقْدِرُ لَهُۥۚ وَمَآ أَنفَقْتُم مِّن شَيْءٍ فَهُوَ يُخْلِفُهُۥۖ وَهُوَ خَيْرُ ٱلرَّٰزِقِينَ ﴾",
+  "en": "Say, \"Indeed, my Lord extends provision for whom He wills of His servants and restricts [it] for him. But whatever thing you spend [in His cause] - He will compensate it; and He is the best of providers.\"",
+  "source": {
+   "ar": "سبإ: ٣٩",
+   "en": "Saba' 39 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ»",
+  "en": "The best of you are those who learn the Qur’an and teach it.",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Al-Bukhari"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوْلَىٰنَاۚ وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ ﴾",
+  "en": "Say, \"Never will we be struck except by what Allāh has decreed for us; He is our protector.\" And upon Allāh let the believers rely.",
+  "source": {
+   "ar": "التوبة: ٥١",
+   "en": "At-Taubah 51 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِيَّاكُمْ وَالظَّنَّ؛ فَإِنَّ الظَّنَّ أَكْذَبُ الْحَدِيثِ، وَلَا تَحَسَّسُوا، وَلَا تَجَسَّسُوا، وَلَا تَحَاسَدُوا، وَلَا تَدَابَرُوا، وَلَا تَبَاغَضُوا، وَكُونُوا عِبَادَ اللهِ إِخْوَانًا»",
+  "en": "Beware of false thought, for false thought is the most untruth speech. Do not search for the faults of one another, do not spy on one another, do not envy one another, do not turn your backs on one another, do not harbor hatred for one another, and be, O slaves of Allah, brothers.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ»",
+  "en": "Part of the perfection of one's Islam is his leaving that which does not concern him.",
+  "source": {
+   "ar": "رواه الترمذي (حسن) · الأربعون النووية (١٢)",
+   "en": "Tirmidhi (hasan) · 40 Hadith Nawawi (12)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِي ٱلْأَرْضِ مَرَحًاۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ ۝ وَٱقْصِدْ فِي مَشْيِكَ وَٱغْضُضْ مِن صَوْتِكَۚ إِنَّ أَنكَرَ ٱلْأَصْوَٰتِ لَصَوْتُ ٱلْحَمِيرِ ﴾",
+  "en": "And do not turn your cheek [in contempt] toward people and do not walk through the earth exultantly. Indeed, Allāh does not like everyone self-deluded and boastful. And be moderate in your pace and lower your voice; indeed, the most disagreeable of sounds is the voice of donkeys.\"",
+  "source": {
+   "ar": "لقمان: ١٨-١٩",
+   "en": "Luqman 18-19 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَا يَشْكُرُ اللَّهَ مَنْ لَا يَشْكُرُ النَّاسَ»",
+  "en": "He who does not thank people in fact does not thank Allah.",
+  "source": {
+   "ar": "رواه أبو داود والترمذي وأحمد (صحيح)",
+   "en": "Abu Dawud, At-Tirmidhi & Ahmad (authentic)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ ﴾",
+  "en": "And your Lord is going to give you, and you will be satisfied.",
+  "source": {
+   "ar": "الضحى: ٥",
+   "en": "Ad-Duha 5 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ ظَلَم قِيدَ شِبْرٍ مِن الأرْضِ؛ طُوِّقَهُ مِن سَبْعِ أَرَضِين»",
+  "en": "Whoever unjustly usurps even one handspan of land, his neck will be encircled with it down the seven earths.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ قُلْ إِنَّمَآ أَنَا۠ بَشَرٌ مِّثْلُكُمْ يُوحَىٰٓ إِلَيَّ أَنَّمَآ إِلَٰهُكُمْ إِلَٰهٌ وَٰحِدٌۖ فَمَن كَانَ يَرْجُواْ لِقَآءَ رَبِّهِۦ فَلْيَعْمَلْ عَمَلًا صَٰلِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِۦٓ أَحَدَۢا ﴾",
+  "en": "Say, \"I am only a man like you, to whom has been revealed that your god is one God. So whoever would hope for the meeting with his Lord - let him do righteous work and not associate in the worship of his Lord anyone.\"",
+  "source": {
+   "ar": "الكهف: ١١٠",
+   "en": "Al-Kahf 110 · Saheeh International"
+  }
+ },
+ {
+  "type": "dua",
+  "ar": "«اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى»",
+  "en": "O Allah, I ask You for guidance, piety (taqwa), chastity and self-sufficiency.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Sahih Muslim 2721"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ يُرِدِ اللهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ، وَإِنَّمَا أَنَا قَاسِمٌ، وَاللهُ يُعْطِي، وَلَنْ تَزَالَ هَذِهِ الْأُمَّةُ قَائِمَةً عَلَى أَمْرِ اللهِ، لَا يَضُرُّهُمْ مَنْ خَالَفَهُمْ، حَتَّى يَأْتِيَ أَمْرُ اللهِ»",
+  "en": "When Allah intends good for someone, He grants him the understanding of the religion. Indeed, I am only a distributor, and Allah is the Giver. This Ummah will continue to follow Allah's laws, not being harmed by those who oppose them, until Allah's command comes to pass.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَٱعْتَصِمُواْ بِحَبْلِ ٱللَّهِ جَمِيعًا وَلَا تَفَرَّقُواْۚ وَٱذْكُرُواْ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءً فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَاۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ ﴾",
+  "en": "And hold firmly to the rope of Allāh all together and do not become divided. And remember the favor of Allāh upon you - when you were enemies and He brought your hearts together and you became, by His favor, brothers. And you were on the edge of a pit of the Fire, and He saved you from it. Thus does Allāh make clear to you His verses that you may be guided.",
+  "source": {
+   "ar": "آل عمران: ١٠٣",
+   "en": "Al-'Imran 103 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَا شَيْءٌ أَثْقَلُ فِي مِيزَانِ الْمُؤْمِنِ يَوْمَ القِيَامَةِ مِنْ خُلُقٍ حَسَنٍ، وَإِنَّ اللَّهَ لَيُبْغِضُ الفَاحِشَ البَذِيءَ»",
+  "en": "There is nothing heavier on the believer's scale on the Day of Judgment than good morals. Indeed, Allah detests the one who is indecent and foulmouthed.",
+  "source": {
+   "ar": "رواه أبو داود والترمذي (صحيح)",
+   "en": "Abu Dawud & At-Tirmidhi (authentic)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُۥ سَوْفَ يُرَىٰ ۝ ثُمَّ يُجْزَىٰهُ ٱلْجَزَآءَ ٱلْأَوْفَىٰ ﴾",
+  "en": "And that there is not for man except that [good] for which he strives And that his effort is going to be seen - Then he will be recompensed for it with the fullest recompense -",
+  "source": {
+   "ar": "النجم: ٣٩-٤١",
+   "en": "An-Najm 39-41 · Saheeh International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ أَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ اللَّطِيفُ الْخَبِيرُ ﴾",
+  "en": "Does He who created not know, while He is the Subtle, the Acquainted?",
+  "source": {
+   "ar": "الملك: ١٤",
+   "en": "Al-Mulk 14 · Sahih International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«كُلُّ مَعْرُوفٍ صَدَقَةٌ»",
+  "en": "Every act of goodness is charity.",
+  "source": {
+   "ar": "رواه البخاري ومسلم",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ ٱلَّذِينَ ءَامَنُواْ وَلَمْ يَلْبِسُوٓاْ إِيمَٰنَهُم بِظُلْمٍ أُوْلَٰٓئِكَ لَهُمُ ٱلْأَمْنُ وَهُم مُّهْتَدُونَ ﴾",
+  "en": "They who believe and do not mix their belief with injustice - those will have security, and they are [rightly] guided.",
+  "source": {
+   "ar": "الأنعام: ٨٢",
+   "en": "Al-An'am 82 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«حَقُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ خَمْسٌ: رَدُّ السَّلَامِ، وَعِيَادَةُ الْمَرِيضِ، وَاتِّبَاعُ الْجَنَائِزِ، وَإِجَابَةُ الدَّعْوَةِ، وَتَشْمِيتُ الْعَاطِسِ»",
+  "en": "A Muslim owes another Muslim five rights: returning the greeting of peace, visiting the sick, following the funeral processions, accepting invitations, and saying tashmīt (yarhamuk Allah) (may Allah show mercy to you) to the person who sneezes.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُلُواْ مِن طَيِّبَٰتِ مَا رَزَقْنَٰكُمْ وَٱشْكُرُواْ لِلَّهِ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ ﴾",
+  "en": "O you who have believed, eat from the good [i.e., lawful] things which We have provided for you and be grateful to Allāh if it is [indeed] Him that you worship.",
+  "source": {
+   "ar": "البقرة: ١٧٢",
+   "en": "Al-Baqarah 172 · Saheeh International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ هُدًى لِلْمُتَّقِينَ ﴾",
+  "en": "This is the Book about which there is no doubt, a guidance for those conscious of Allah.",
+  "source": {
+   "ar": "البقرة: ٢",
+   "en": "Al-Baqarah 2 · Sahih International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«حُجِبَتِ النَّارُ بِالشَّهَوَاتِ، وَحُجِبَتِ الْجَنَّةُ بِالْمَكَارِهِ»",
+  "en": "Hellfire is surrounded by lusts, and Paradise is surrounded by adversities.",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Al-Bukhari"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُونُواْ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُواْۚ ٱعْدِلُواْ هُوَ أَقْرَبُ لِلتَّقْوَىٰۖ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ خَبِيرُۢ بِمَا تَعْمَلُونَ ﴾",
+  "en": "O you who have believed, be persistently standing firm for Allāh, witnesses in justice, and do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness. And fear Allāh; indeed, Allāh is [fully] Aware of what you do.",
+  "source": {
+   "ar": "المائدة: ٨",
+   "en": "Al-Ma'idah 8 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّ اللهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ»",
+  "en": "Indeed, Allah does not look at your appearance and wealth, but He looks at your hearts and deeds.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَٰبَنِيَّ ٱذْهَبُواْ فَتَحَسَّسُواْ مِن يُوسُفَ وَأَخِيهِ وَلَا تَاْيْـَٔسُواْ مِن رَّوْحِ ٱللَّهِۖ إِنَّهُۥ لَا يَاْيْـَٔسُ مِن رَّوْحِ ٱللَّهِ إِلَّا ٱلْقَوْمُ ٱلْكَٰفِرُونَ ﴾",
+  "en": "O my sons, go and find out about Joseph and his brother and despair not of relief from Allāh. Indeed, no one despairs of relief from Allāh except the disbelieving people.\"",
+  "source": {
+   "ar": "يوسف: ٨٧",
+   "en": "Yusuf 87 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ»",
+  "en": "A good word is charity.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Bukhari 2989 & Muslim 1009"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ، وَمَا زَادَ اللهُ عَبْدًا بِعَفْوٍ إِلَّا عِزًّا، وَمَا تَوَاضَعَ أَحَدٌ لِلهِ إِلَّا رَفَعَهُ اللهُ»",
+  "en": "Charity does not diminish wealth, and Allah does not increase a servant, on account of his forgiveness, except in honor, and no one humbles himself seeking the pleasure of Allah except that Allah will elevate him.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَسْـَٔلُونَكَ مَاذَا يُنفِقُونَۖ قُلْ مَآ أَنفَقْتُم مِّنْ خَيْرٍ فَلِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱبْنِ ٱلسَّبِيلِۗ وَمَا تَفْعَلُواْ مِنْ خَيْرٍ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ ﴾",
+  "en": "They ask you, [O Muḥammad], what they should spend. Say, \"Whatever you spend of good is [to be] for parents and relatives and orphans and the needy and the traveler. And whatever you do of good - indeed, Allāh is Knowing of it.\"",
+  "source": {
+   "ar": "البقرة: ٢١٥",
+   "en": "Al-Baqarah 215 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«نَضَّرَ اللَّهُ امْرَأً سَمِعَ مِنَّا شَيْئًا فَبَلَّغَهُ كَمَا سَمِعَ، فَرُبَّ مُبَلِّغٍ أَوْعَى مِنْ سَامِعٍ»",
+  "en": "May Allah brighten the person who hears something from us and conveys it as he heard it, for perhaps the one to whom it is conveyed is more mindful than the hearer.",
+  "source": {
+   "ar": "رواه الترمذي وابن ماجه وأحمد (صحيح)",
+   "en": "At-Tirmidhi, Ibn Majah & Ahmad (authentic)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ أَحَسِبَ ٱلنَّاسُ أَن يُتْرَكُوٓاْ أَن يَقُولُوٓاْ ءَامَنَّا وَهُمْ لَا يُفْتَنُونَ ﴾",
+  "en": "Do the people think that they will be left to say, \"We believe\" and they will not be tried?",
+  "source": {
+   "ar": "العنكبوت: ٢",
+   "en": "Al-'Ankabut 2 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«ازْهَدْ فِي الدُّنْيَا يُحِبَّكَ اللَّهُ، وَازْهَدْ فِيمَا عِنْدَ النَّاسِ يُحِبَّكَ النَّاسُ»",
+  "en": "Renounce the world and Allah will love you; renounce what people possess and the people will love you.",
+  "source": {
+   "ar": "رواه ابن ماجه (حسن) · الأربعون النووية (٣١)",
+   "en": "Ibn Majah (hasan) · 40 Hadith Nawawi (31)"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«من أصابته فَاقَة فأنْزَلها بالناس لم تُسَدَّ فَاقَتُهُ، ومن أنْزَلها بالله، فَيُوشِكُ الله له بِرزق عاجل أو آجل»",
+  "en": "He who is inflicted with poverty and seeks relief from people, he will not be relieved; whereras he who seeks relief from Allah, he will be given sustenance from Allah sooner or later.",
+  "source": {
+   "ar": "رواه أبو داود والترمذي وأحمد (صحيح)",
+   "en": "Abu Dawud, At-Tirmidhi & Ahmad (authentic)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ قُلْ يَٰعِبَادِيَ ٱلَّذِينَ أَسْرَفُواْ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُواْ مِن رَّحْمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ ﴾",
+  "en": "Say, \"O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allāh. Indeed, Allāh forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.\"",
+  "source": {
+   "ar": "الزمر: ٥٣",
+   "en": "Az-Zumar 53 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«ذَاقَ طَعْمَ الْإِيمَانِ مَنْ رَضِيَ بِاللهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ رَسُولًا»",
+  "en": "He finds the taste of Imān who is pleased with Allah as Lord, with Islam as religion, and with Muhammad as Messenger.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَعِبَادُ ٱلرَّحْمَٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ ٱلْجَٰهِلُونَ قَالُواْ سَلَٰمًا ﴾",
+  "en": "And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace,",
+  "source": {
+   "ar": "الفرقان: ٦٣",
+   "en": "Al-Furqan 63 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«قُلْ: آمَنْتُ بِاللَّهِ ثُمَّ اسْتَقِمْ»",
+  "en": "Say: ‘I believe in Allah’ – and then be steadfast.",
+  "source": {
+   "ar": "رواه مسلم · الأربعون النووية (٢١)",
+   "en": "Muslim · 40 Hadith Nawawi (21)"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِذَا أَحَبَّ الرَّجُلُ أَخَاهُ فَلْيُخْبِرْهُ أَنَّهُ يُحِبُّهُ»",
+  "en": "When a man loves his brother, he should tell him that he loves him.",
+  "source": {
+   "ar": "رواه أبو داود والترمذي والنسائي في الكبرى وأحمد (صحيح)",
+   "en": "Abu Dawud, At-Tirmidhi, Ahmad & An-Nasa'i (al-Kubra) (authentic)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ إِنَّ ٱللَّهَ يَأْمُرُ بِٱلْعَدْلِ وَٱلْإِحْسَٰنِ وَإِيتَآيِٕ ذِي ٱلْقُرْبَىٰ وَيَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ وَٱلْبَغْيِۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ ﴾",
+  "en": "Indeed, Allāh orders justice and good conduct and giving [help] to relatives and forbids immorality and bad conduct and oppression. He admonishes you that perhaps you will be reminded.",
+  "source": {
+   "ar": "النحل: ٩٠",
+   "en": "An-Nahl 90 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ يَضْمَنْ لِي مَا بَيْنَ لَحْيَيْهِ وَمَا بَيْنَ رِجْلَيْهِ أَضْمَنْ لَهُ الْجَنَّةَ»",
+  "en": "Whoever gives me a guarantee to safeguard what is between his jaws and what is between his legs, I will guarantee him Paradise.",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Al-Bukhari"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍۖ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ خَبِيرُۢ بِمَا تَعْمَلُونَ ﴾",
+  "en": "O you who have believed, fear Allāh. And let every soul look to what it has put forth for tomorrow - and fear Allāh. Indeed, Allāh is Aware of what you do.",
+  "source": {
+   "ar": "الحشر: ١٨",
+   "en": "Al-Hashr 18 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ»",
+  "en": "He who treads a path in search of knowledge, Allah will make that path easy, leading to Paradise for him.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Sahih Muslim 2699"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«يَا أَيُّهَا النَّاسُ تُوبُوا إِلَى اللهِ، فَإِنِّي أَتُوبُ فِي الْيَوْمِ إِلَيْهِ مِائَةَ مَرَّةٍ»",
+  "en": "O people, repent to Allah, for I repent to Him one hundred times a day.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًاۚ إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا ۝ وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا ﴾",
+  "en": "And your Lord has decreed that you worship not except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], \"uff,\" and do not repel them but speak to them a noble word. And lower to them the wing of humility out of mercy and say, \"My Lord, have mercy upon them as they brought me up [when I was] small.\"",
+  "source": {
+   "ar": "الإسراء: ٢٣-٢٤",
+   "en": "Al-Isra' 23-24 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَا يَمُوتَنَّ أَحَدُكُمْ إِلَّا وَهُوَ يُحْسِنُ بِاللهِ الظَّنَّ»",
+  "en": "Let none of you die except while having good expectations of Allah.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ مَّا يَلْفِظُ مِن قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ ﴾",
+  "en": "He [i.e., man] utters no word except that with him is an observer prepared [to record].",
+  "source": {
+   "ar": "ق: ١٨",
+   "en": "Qaf 18 · Saheeh International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ فَاذْكُرُونِي أَذْكُرْكُمْ ﴾",
+  "en": "So remember Me; I will remember you.",
+  "source": {
+   "ar": "البقرة: ١٥٢",
+   "en": "Al-Baqarah 152 · Sahih International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«يَتْبَعُ الميتَ ثلاثةٌ: أهْلُه ومَالُه وعَمَلُه، فيرجع اثنان ويَبْقى واحد: يرجع أهْلُه ومَالُه، ويبقى عَمَلُه»",
+  "en": "The dead person is followed by three: His family, his wealth and his deeds. Then two of them return: His family and his wealth, and there remain only his deeds.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةً لِّلْعَٰلَمِينَ ﴾",
+  "en": "And We have not sent you, [O Muḥammad], except as a mercy to the worlds.",
+  "source": {
+   "ar": "الأنبياء: ١٠٧",
+   "en": "Al-Anbiya' 107 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّ اللهَ لَيَرْضَى عَنِ الْعَبْدِ أَنْ يَأْكُلَ الْأَكْلَةَ فَيَحْمَدَهُ عَلَيْهَا، أَوْ يَشْرَبَ الشَّرْبَةَ فَيَحْمَدَهُ عَلَيْهَا»",
+  "en": "Allah is pleased with one who eats some food and praises Him for it, or drinks some drink and praises Him for it.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ ﴾",
+  "en": "And indeed, you are of a great moral character.",
+  "source": {
+   "ar": "القلم: ٤",
+   "en": "Al-Qalam 4 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يَكُونَ هَوَاهُ تَبَعًا لِمَا جِئْتُ بِهِ»",
+  "en": "None of you [truly] believes until his desire is subservient to that which I have brought.",
+  "source": {
+   "ar": "حديث حسن صحيح · الأربعون النووية (٤١)",
+   "en": "Hasan sahih · 40 Hadith Nawawi (41)"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«يقول الله تعالى : ما لِعَبدِي المُؤمن عِندِي جَزَاء إِذَا قَبَضتُ صَفِيَّه مِنْ أَهلِ الدُّنيَا ثُمَّ احْتَسَبَه إِلاَّ الجنَّة»",
+  "en": "Allah, the Exalted, said: 'My reward shall be nothing less than Paradise for My faithful servant who, if I take the life of his beloved one from the inhabitants of the world, he bears it patiently in expectation of My reward.'",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Al-Bukhari"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُۚ وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمْرِهِۦۚ قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَيْءٍ قَدْرًا ﴾",
+  "en": "And will provide for him from where he does not expect. And whoever relies upon Allāh - then He is sufficient for him. Indeed, Allāh will accomplish His purpose. Allāh has already set for everything a [decreed] extent.",
+  "source": {
+   "ar": "الطلاق: ٣",
+   "en": "At-Talaq 3 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّ الْمُقْسِطِينَ عِنْدَ اللهِ عَلَى مَنَابِرَ مِنْ نُورٍ، عَنْ يَمِينِ الرَّحْمَنِ عَزَّ وَجَلَّ، وَكِلْتَا يَدَيْهِ يَمِينٌ، الَّذِينَ يَعْدِلُونَ فِي حُكْمِهِمْ وَأَهْلِيهِمْ وَمَا وَلُوا»",
+  "en": "Those who act justly will be with Allah on pulpits of light at the right Hand of the Most Compassionate, Exalted be He, and both His Hands are right. They are those who are just in their judgment and towards their people and what is under their charge.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُواْ بَيْنَ أَخَوَيْكُمْۚ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ ﴾",
+  "en": "The believers are but brothers, so make settlement between your brothers. And fear Allāh that you may receive mercy.",
+  "source": {
+   "ar": "الحجرات: ١٠",
+   "en": "Al-Hujurat 10 · Saheeh International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ ﴾",
+  "en": "And Allah loves the doers of good.",
+  "source": {
+   "ar": "آل عمران: ١٣٤",
+   "en": "Aal 'Imran 134 · Sahih International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«ليس الغِنَى عن كَثرَة العَرَض، ولكن الغِنَى غنى النفس»",
+  "en": "Richness is not the abundance of wealth. Rather, true richness is self-sufficiency.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَهُوَ ٱلَّذِي يَقْبَلُ ٱلتَّوْبَةَ عَنْ عِبَادِهِۦ وَيَعْفُواْ عَنِ ٱلسَّيِّـَٔاتِ وَيَعْلَمُ مَا تَفْعَلُونَ ﴾",
+  "en": "And it is He who accepts repentance from His servants and pardons misdeeds, and He knows what you do.",
+  "source": {
+   "ar": "الشوري: ٢٥",
+   "en": "Ash-Shura 25 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«يَسِّرُوا وَلَا تُعَسِّرُوا، وَبَشِّرُوا وَلَا تُنَفِّرُوا»",
+  "en": "Make matters easy and do not make them difficult, and give people glad tidings and do not drive them away.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَمَنْ أَحْسَنُ قَوْلًا مِّمَّن دَعَآ إِلَى ٱللَّهِ وَعَمِلَ صَٰلِحًا وَقَالَ إِنَّنِي مِنَ ٱلْمُسْلِمِينَ ﴾",
+  "en": "And who is better in speech than one who invites to Allāh and does righteousness and says, \"Indeed, I am of the Muslims.\"",
+  "source": {
+   "ar": "فصلت: ٣٣",
+   "en": "Fussilat 33 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِذَا لَمْ تَسْتَحِ فَاصْنَعْ مَا شِئْتَ»",
+  "en": "If you feel no shame, then do as you wish.",
+  "source": {
+   "ar": "رواه البخاري · الأربعون النووية (٢٠)",
+   "en": "Sahih al-Bukhari · 40 Hadith Nawawi (20)"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ دَعَا إِلَى هُدًى كَانَ لَهُ مِنَ الْأَجْرِ مِثْلُ أُجُورِ مَنْ تَبِعَهُ، لَا يَنْقُصُ ذَلِكَ مِنْ أُجُورِهِمْ شَيْئًا، وَمَنْ دَعَا إِلَى ضَلَالَةٍ كَانَ عَلَيْهِ مِنَ الْإِثْمِ مِثْلُ آثَامِ مَنْ تَبِعَهُ، لَا يَنْقُصُ ذَلِكَ مِنْ آثَامِهِمْ شَيْئًا»",
+  "en": "Whoever calls to guidance shall receive a reward similar to the rewards obtained by those who followed him without diminishing anything from their rewards. And whoever calls to misguidance shall incur a sin similar to the sins incurred by those who followed him without diminishing anything from their sins.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ لَن تَنَالُواْ ٱلْبِرَّ حَتَّىٰ تُنفِقُواْ مِمَّا تُحِبُّونَۚ وَمَا تُنفِقُواْ مِن شَيْءٍ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ ﴾",
+  "en": "Never will you attain the good [reward] until you spend [in the way of Allāh] from that which you love. And whatever you spend - indeed, Allāh is Knowing of it.",
+  "source": {
+   "ar": "آل عمران: ٩٢",
+   "en": "Al-'Imran 92 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«الْجَنَّةُ أَقْرَبُ إِلَى أَحَدِكُمْ مِنْ شِرَاكِ نَعْلِهِ، وَالنَّارُ مِثْلُ ذَلِكَ»",
+  "en": "Paradise is nearer to one of you than his shoelaces, and so is Hellfire.",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Al-Bukhari"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَلَا تَهِنُواْ وَلَا تَحْزَنُواْ وَأَنتُمُ ٱلْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ ﴾",
+  "en": "So do not weaken and do not grieve, and you will be superior if you are [true] believers.",
+  "source": {
+   "ar": "آل عمران: ١٣٩",
+   "en": "Al-'Imran 139 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«قُلِ اللهُمَّ اهْدِنِي وَسَدِّدْنِي، وَاذْكُرْ بِالْهُدَى هِدَايَتَكَ الطَّرِيقَ، وَالسَّدَادِ سَدَادَ السَّهْمِ»",
+  "en": "Say: O Allah, guide me and make me adhere to the straight path, and when asking for Huda (guidance), think of your being guided to the right path, and Sadād (adherence to the straight path) is the straightness of the arrow.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "dua",
+  "ar": "«اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ»",
+  "en": "O Allah, help me in remembering You, in giving You thanks, and in worshipping You well.",
+  "source": {
+   "ar": "رواه أبو داود (صحيح)",
+   "en": "Abu Dawud 1522 (Sahih)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَوَصَّيْنَا ٱلْإِنسَٰنَ بِوَٰلِدَيْهِ حَمَلَتْهُ أُمُّهُۥ وَهْنًا عَلَىٰ وَهْنٍ وَفِصَٰلُهُۥ فِي عَامَيْنِ أَنِ ٱشْكُرْ لِي وَلِوَٰلِدَيْكَ إِلَيَّ ٱلْمَصِيرُ ﴾",
+  "en": "And We have enjoined upon man [care] for his parents. His mother carried him, [increasing her] in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents; to Me is the [final] destination.",
+  "source": {
+   "ar": "لقمان: ١٤",
+   "en": "Luqman 14 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّ اللهَ يُحِبُّ الْعَبْدَ التَّقِيَّ الْغَنِيَّ الْخَفِيَّ»",
+  "en": "Verily, Allah loves the servant who is pious, free of wants, and inconspicuous.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ فَقُلْتُ ٱسْتَغْفِرُواْ رَبَّكُمْ إِنَّهُۥ كَانَ غَفَّارًا ۝ يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًا ۝ وَيُمْدِدْكُم بِأَمْوَٰلٍ وَبَنِينَ وَيَجْعَل لَّكُمْ جَنَّٰتٍ وَيَجْعَل لَّكُمْ أَنْهَٰرًا ﴾",
+  "en": "And said, 'Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers And give you increase in wealth and children and provide for you gardens and provide for you rivers.",
+  "source": {
+   "ar": "نوح: ١٠-١٢",
+   "en": "Nuh 10-12 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّ الله تَعَالى يَقُول يَوْمَ القِيَامَة: أَيْنَ المُتَحَابُّونَ بِجَلاَلِي؟ اليَوم أُظِلُّهُم فِي ظِلِّي يَوْمَ لاَ ظِلَّ إِلاَّ ظِلِّي»",
+  "en": "Allah, the Almighty, will say on the Day of Judgment: 'Where are those who loved each other for My glory? Today, I will shelter them under My shade the day when there is no shade but My shade.'",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَقُلْ رَبِّ زِدْنِي عِلْمًا ﴾",
+  "en": "And say, “My Lord, increase me in knowledge.”",
+  "source": {
+   "ar": "طه: ١١٤",
+   "en": "Ta-Ha 114 · Sahih International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّواْ ٱلْأَمَٰنَٰتِ إِلَىٰٓ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ ٱلنَّاسِ أَن تَحْكُمُواْ بِٱلْعَدْلِۚ إِنَّ ٱللَّهَ نِعِمَّا يَعِظُكُم بِهِۦٓۗ إِنَّ ٱللَّهَ كَانَ سَمِيعَۢا بَصِيرًا ﴾",
+  "en": "Indeed, Allāh commands you to render trusts to whom they are due and when you judge between people to judge with justice. Excellent is that which Allāh instructs you. Indeed, Allāh is ever Hearing and Seeing.",
+  "source": {
+   "ar": "النساء: ٥٨",
+   "en": "An-Nisa' 58 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالفَرَاغُ»",
+  "en": "There are two blessings in which many people incur loss: health and free time.",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Al-Bukhari"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَقُل لِّعِبَادِي يَقُولُواْ ٱلَّتِي هِيَ أَحْسَنُۚ إِنَّ ٱلشَّيْطَٰنَ يَنزَغُ بَيْنَهُمْۚ إِنَّ ٱلشَّيْطَٰنَ كَانَ لِلْإِنسَٰنِ عَدُوًّا مُّبِينًا ﴾",
+  "en": "And tell My servants to say that which is best. Indeed, Satan induces [dissension] among them. Indeed Satan is ever, to mankind, a clear enemy.",
+  "source": {
+   "ar": "الإسراء: ٥٣",
+   "en": "Al-Isra' 53 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَا يَدْخُلُ الْجَنَّةَ قَاطِعُ رَحِمٍ»",
+  "en": "The one who severs the ties of kinship will not enter Paradise.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«صِيَامُ يَوْمِ عَرَفَةَ أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ وَالسَّنَةَ الَّتِي بَعْدَهُ»",
+  "en": "Fasting the Day of 'Arafah — I anticipate from Allah that it expiates the year before it and the year after it.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Sahih Muslim 1162"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَإِن تَعُدُّواْ نِعْمَةَ ٱللَّهِ لَا تُحْصُوهَآۗ إِنَّ ٱللَّهَ لَغَفُورٌ رَّحِيمٌ ﴾",
+  "en": "And if you should count the favors of Allāh, you could not enumerate them. Indeed, Allāh is Forgiving and Merciful.",
+  "source": {
+   "ar": "النحل: ١٨",
+   "en": "An-Nahl 18 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«الرَّاحِمُونَ يَرْحَمُهمُ الرَّحمنُ، ارحَمُوا أهلَ الأرضِ يَرْحْمْكُم مَن في السّماء»",
+  "en": "Those who are merciful are shown mercy by the Most Merciful. Be merciful to the inhabitants of earth and the One in the heaven will be merciful to you.",
+  "source": {
+   "ar": "رواه أبو داود والترمذي وأحمد (صحيح)",
+   "en": "Abu Dawud, At-Tirmidhi & Ahmad (authentic)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ ٱلْخَوْفِ وَٱلْجُوعِ وَنَقْصٍ مِّنَ ٱلْأَمْوَٰلِ وَٱلْأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّٰبِرِينَ ۝ ٱلَّذِينَ إِذَآ أَصَٰبَتْهُم مُّصِيبَةٌ قَالُوٓاْ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ ۝ أُوْلَٰٓئِكَ عَلَيْهِمْ صَلَوَٰتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌۖ وَأُوْلَٰٓئِكَ هُمُ ٱلْمُهْتَدُونَ ﴾",
+  "en": "And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient, Who, when disaster strikes them, say, \"Indeed we belong to Allāh, and indeed to Him we will return.\" Those are the ones upon whom are blessings from their Lord and mercy. And it is those who are the [rightly] guided.",
+  "source": {
+   "ar": "البقرة: ١٥٥-١٥٧",
+   "en": "Al-Baqarah 155-157 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَا مِنْ يَوْمٍ يُصْبِحُ العِبَادُ فِيهِ إِلَّا مَلَكَانِ يَنْزِلاَنِ، فَيَقُولُ أَحَدُهُمَا: اللَّهُمَّ أَعْطِ مُنْفِقًا خَلَفًا، وَيَقُولُ الآخَرُ: اللَّهُمَّ أَعْطِ مُمْسِكًا تَلَفًا»",
+  "en": "There is no day wherein the slaves reach the morning except that two angels descend. One of them says: O Allah, give the spender compensation; whereas the other one says: O Allah, give the withholder damage.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ»",
+  "en": "None of you [truly] believes until he loves for his brother that which he loves for himself.",
+  "source": {
+   "ar": "متفق عليه · الأربعون النووية (١٣)",
+   "en": "Bukhari & Muslim · 40 Hadith Nawawi (13)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُونُواْ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَۚ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًا فَٱللَّهُ أَوْلَىٰ بِهِمَاۖ فَلَا تَتَّبِعُواْ ٱلْهَوَىٰٓ أَن تَعْدِلُواْۚ وَإِن تَلْوُۥٓاْ أَوْ تُعْرِضُواْ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا ﴾",
+  "en": "O you who have believed, be persistently standing firm in justice, witnesses for Allāh, even if it be against yourselves or parents and relatives. Whether one is rich or poor, Allāh is more worthy of both. So follow not [personal] inclination, lest you not be just. And if you distort [your testimony] or refuse [to give it], then indeed Allāh is ever, of what you do, Aware.",
+  "source": {
+   "ar": "النساء: ١٣٥",
+   "en": "An-Nisa' 135 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«يا أيها الناس، ارْبَعُوا على أنفسكم، فإنكم لا تدعون أصمَّ ولا غائباً، إنَّه معكم، إنَّه سميع قريب»",
+  "en": "O people, do not trouble yourselves too much. He Whom you are calling is not deaf or absent. Verily, He is with you, He is All-Hearing and Ever Near.",
+  "source": {
+   "ar": "متفق عليه، واللفظ للبخاري",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَٱسْتَغْفِرُواْ رَبَّكُمْ ثُمَّ تُوبُوٓاْ إِلَيْهِۚ إِنَّ رَبِّي رَحِيمٌ وَدُودٌ ﴾",
+  "en": "And ask forgiveness of your Lord and then repent to Him. Indeed, my Lord is Merciful and Affectionate.\"",
+  "source": {
+   "ar": "هود: ٩٠",
+   "en": "Hud 90 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَوْ كَانَ لِابْنِ آدَمَ وَادِيَانِ مِنْ مَالٍ لَابْتَغَى وَادِيًا ثَالِثًا، وَلَا يَمْلَأُ جَوْفَ ابْنِ آدَمَ إِلَّا التُّرَابُ، وَيَتُوبُ اللهُ عَلَى مَنْ تَابَ»",
+  "en": "If the son of Adam were to possess two valleys full of wealth, he would seek the third. Nothing can fill his belly except dust, and Allah accepts the repentance of whoever repents.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ»",
+  "en": "Let him who believes in Allah and the Last Day speak good or keep silent.",
+  "source": {
+   "ar": "متفق عليه · الأربعون النووية (١٥)",
+   "en": "Bukhari & Muslim · 40 Hadith Nawawi (15)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ مَّا يَفْتَحِ ٱللَّهُ لِلنَّاسِ مِن رَّحْمَةٍ فَلَا مُمْسِكَ لَهَاۖ وَمَا يُمْسِكْ فَلَا مُرْسِلَ لَهُۥ مِنۢ بَعْدِهِۦۚ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ ﴾",
+  "en": "Whatever Allāh grants to people of mercy - none can withhold it; and whatever He withholds - none can release it thereafter. And He is the Exalted in Might, the Wise.",
+  "source": {
+   "ar": "فاطر: ٢",
+   "en": "Fatir 2 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ سَأَلَ اللهَ الشَّهَادَةَ بِصِدْقٍ بَلَّغَهُ اللهُ مَنَازِلَ الشُّهَدَاءِ، وَإِنْ مَاتَ عَلَى فِرَاشِهِ»",
+  "en": "Whoever sincerely asks Allah for martyrdom, Allah will make him reach the status of martyrs even if he dies on his bed.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ أَمَّن يُجِيبُ ٱلْمُضْطَرَّ إِذَا دَعَاهُ وَيَكْشِفُ ٱلسُّوٓءَ وَيَجْعَلُكُمْ خُلَفَآءَ ٱلْأَرْضِۗ أَءِلَٰهٌ مَّعَ ٱللَّهِۚ قَلِيلًا مَّا تَذَكَّرُونَ ﴾",
+  "en": "Is He [not best] who responds to the desperate one when he calls upon Him and removes evil and makes you inheritors of the earth? Is there a deity with Allāh? Little do you remember.",
+  "source": {
+   "ar": "النمل: ٦٢",
+   "en": "An-Naml 62 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَا يَسْتُرُ عَبْدٌ عَبْدًا فِي الدُّنْيَا إِلَّا سَتَرَهُ اللهُ يَوْمَ الْقِيَامَةِ»",
+  "en": "No slave covers another slave in this world except that Allah would cover him on the Day of Judgment.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ رَأَى مِنْكُمْ مُنْكَرًا فَلْيُغَيِّرْهُ بِيَدِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِلِسَانِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِقَلْبِهِ، وَذَلِكَ أَضْعَفُ الْإِيمَانِ»",
+  "en": "Whoever of you sees an evil, let him change it with his hand; if he is not able, then with his tongue; if he is not able, then with his heart – and that is the weakest of faith.",
+  "source": {
+   "ar": "رواه مسلم · الأربعون النووية (٣٤)",
+   "en": "Muslim · 40 Hadith Nawawi (34)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَٱصْبِرْ فَإِنَّ ٱللَّهَ لَا يُضِيعُ أَجْرَ ٱلْمُحْسِنِينَ ﴾",
+  "en": "And be patient, for indeed, Allāh does not allow to be lost the reward of those who do good.",
+  "source": {
+   "ar": "هود: ١١٥",
+   "en": "Hud 115 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إن اللهَ يَرفعُ بهذا الكِتابِ أقْواماً ويَضَعُ به آخَرِينَ»",
+  "en": "Indeed, Allah elevates some people with this Book and degrades others.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذْنِ ٱللَّهِۗ وَمَن يُؤْمِنۢ بِٱللَّهِ يَهْدِ قَلْبَهُۥۚ وَٱللَّهُ بِكُلِّ شَيْءٍ عَلِيمٌ ﴾",
+  "en": "No disaster strikes except by permission of Allāh. And whoever believes in Allāh - He will guide his heart. And Allāh is Knowing of all things.",
+  "source": {
+   "ar": "التغابن: ١١",
+   "en": "At-Taghabun 11 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَا إِلَهَ إِلَّا اللهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ»",
+  "en": "There is no god but Allah, the Most Great, the Forbearing. There is no god but Allah, the Lord of the Mighty Throne. There is no god but Allah, the Lord of the heavens, the Lord of the earth, and the Lord of the Noble Throne.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ»",
+  "en": "Be in this world as though you were a stranger or a wayfarer.",
+  "source": {
+   "ar": "رواه البخاري · الأربعون النووية (٤٠)",
+   "en": "Sahih al-Bukhari · 40 Hadith Nawawi (40)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ فَبِمَا رَحْمَةٍ مِّنَ ٱللَّهِ لِنتَ لَهُمْۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّواْ مِنْ حَوْلِكَۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِي ٱلْأَمْرِۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ ﴾",
+  "en": "So by mercy from Allāh, [O Muḥammad], you were lenient with them. And if you had been rude [in speech] and harsh in heart, they would have disbanded from about you. So pardon them and ask forgiveness for them and consult them in the matter. And when you have decided, then rely upon Allāh. Indeed, Allāh loves those who rely [upon Him].",
+  "source": {
+   "ar": "آل عمران: ١٥٩",
+   "en": "Al-'Imran 159 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«وَإِنَّ اللهَ أَوْحَى إِلَيَّ أَنْ تَوَاضَعُوا حَتَّى لَا يَفْخَرَ أَحَدٌ عَلَى أَحَدٍ، وَلَا يَبْغِي أَحَدٌ عَلَى أَحَدٍ»",
+  "en": "And verily, Allah revealed to me that you must be humble, so that no one boasts of oneself before another or oppresses another.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُوْلَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًا ﴾",
+  "en": "And do not pursue that of which you have no knowledge. Indeed, the hearing, the sight and the heart - about all those [one] will be questioned.",
+  "source": {
+   "ar": "الإسراء: ٣٦",
+   "en": "Al-Isra' 36 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«قَدْ أَفْلَحَ مَن أَسْلَمَ، وَرُزِقَ كَفَافًا، وَقَنَّعَهُ اللَّهُ بما آتَاهُ»",
+  "en": "Successful is the one who embraces Islam, is provided with mere subsistence, and Allah makes him content with what He has given him.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ»",
+  "en": "Actions are but by intentions.",
+  "source": {
+   "ar": "متفق عليه · الأربعون النووية (١)",
+   "en": "Bukhari & Muslim · 40 Hadith Nawawi (1)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَءَاتِ ذَا ٱلْقُرْبَىٰ حَقَّهُۥ وَٱلْمِسْكِينَ وَٱبْنَ ٱلسَّبِيلِ وَلَا تُبَذِّرْ تَبْذِيرًا ﴾",
+  "en": "And give the relative his right, and [also] the poor and the traveler, and do not spend wastefully.",
+  "source": {
+   "ar": "الإسراء: ٢٦",
+   "en": "Al-Isra' 26 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«من تصدق بعدل تمرة من كسب طيب، ولا يقبل الله إلا الطيب، فإن الله يقبلها بيمينه، ثم يُرَبِّيها لصاحبها كما يُرَبِّي أحدكم فَلُوَّه حتى تكون مثل الجبل»",
+  "en": "He who gives in charity the value of a date which was lawfully earned, and Allah only accepts that which has been lawfully earned, then Allah will accept it with His right hand and nurture it for him, just as one of you nurtures his foal, until it becomes like a mountain.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُۥ ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًا رَّحِيمًا ﴾",
+  "en": "And whoever does a wrong or wrongs himself but then seeks forgiveness of Allāh will find Allāh Forgiving and Merciful.",
+  "source": {
+   "ar": "النساء: ١١٠",
+   "en": "An-Nisa' 110 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إذا تَقَرَّبَ العبدُ إليَّ شِبْرًا تَقَرَّبْتُ إليه ذِرَاعًا، وإذا تَقَرَّبَ إليَّ ذِرَاعًا تَقَرَّبْتُ مِنْهُ بَاعًا، وإذا أتاني يمشي أَتَيْتُهُ هَرْوَلَةً»",
+  "en": "If the slave draws closer to Me by a hand-span, I shall draw closer to him by a cubit; and if he draws closer to Me by a cubit, I shall draw closer to him by the span of two outstretched arms. If he comes to Me walking, I shall come to him running.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَا تَغْضَبْ»",
+  "en": "Do not become angry.",
+  "source": {
+   "ar": "رواه البخاري · الأربعون النووية (١٦)",
+   "en": "Sahih al-Bukhari · 40 Hadith Nawawi (16)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ ﴾",
+  "en": "Say, \"Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allāh, Lord of the worlds.",
+  "source": {
+   "ar": "الأنعام: ١٦٢",
+   "en": "Al-An'am 162 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«يُبْعَثُ كلُّ عبدٍ على ما مات عليه»",
+  "en": "Every person will be resurrected in the same state he died in.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ قَوْلٌ مَّعْرُوفٌ وَمَغْفِرَةٌ خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَآ أَذًىۗ وَٱللَّهُ غَنِيٌّ حَلِيمٌ ﴾",
+  "en": "Kind speech and forgiveness are better than charity followed by injury. And Allāh is Free of need and Forbearing.",
+  "source": {
+   "ar": "البقرة: ٢٦٣",
+   "en": "Al-Baqarah 263 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«اتَّقُوا الظُّلْمَ، فَإِنَّ الظُّلْمَ ظُلُمَاتٌ يَوْمَ الْقِيَامَةِ، وَاتَّقُوا الشُّحَّ، فَإِنَّ الشُّحَّ أَهْلَكَ مَنْ كَانَ قَبْلَكُمْ، حَمَلَهُمْ عَلَى أَنْ سَفَكُوا دِمَاءَهُمْ وَاسْتَحَلُّوا مَحَارِمَهُمْ»",
+  "en": "Beware of oppression, for oppression will be layers of darkness on the Day of Judgment; beware of stinginess, as stinginess ruined those before you. It incited them to shed their blood and regard the unlawful as lawful.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ»",
+  "en": "He who innovates something in this matter of ours that is not of it will have it rejected.",
+  "source": {
+   "ar": "متفق عليه · الأربعون النووية (٥)",
+   "en": "Bukhari & Muslim · 40 Hadith Nawawi (5)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱصْبِرُواْ وَصَابِرُواْ وَرَابِطُواْ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ ﴾",
+  "en": "O you who have believed, persevere and endure and remain stationed and fear Allāh that you may be successful.",
+  "source": {
+   "ar": "آل عمران: ٢٠٠",
+   "en": "Al-'Imran 200 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«الْحَيَاءُ مِنَ الْإِيمَانِ»",
+  "en": "Modesty is part of faith.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ ﴾",
+  "en": "But as for the favor of your Lord, report [it].",
+  "source": {
+   "ar": "الضحى: ١١",
+   "en": "Ad-Duha 11 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ رَدَّ عَنْ عِرْضِ أَخِيهِ رَدَّ اللهُ عَنْ وَجْهِهِ النَّارَ يَوْمَ الْقِيَامَةِ»",
+  "en": "Whoever protects the honor of his brother in his absence, Allah will protect his face from the Fire on the Day of Judgment.",
+  "source": {
+   "ar": "رواه الترمذي وأحمد (صحيح)",
+   "en": "At-Tirmidhi & Ahmad (authentic)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾",
+  "en": "Unquestionably, by the remembrance of Allah hearts are assured.",
+  "source": {
+   "ar": "الرعد: ٢٨",
+   "en": "Ar-Ra'd 28 · Sahih International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ لَقَدْ جَآءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِٱلْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ ﴾",
+  "en": "There has certainly come to you a Messenger from among yourselves. Grievous to him is what you suffer; [he is] concerned over you [i.e., your guidance] and to the believers is kind and merciful.",
+  "source": {
+   "ar": "التوبة: ١٢٨",
+   "en": "At-Taubah 128 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِذَا أَنْفَقَ الرَّجُلُ عَلَى أَهْلِهِ يَحْتَسِبُهَا فَهُوَ لَهُ صَدَقَةٌ»",
+  "en": "If a man spends something on his family, seeking reward from Allah for it, it will be recorded for him as charity.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَإِنِّي لَغَفَّارٌ لِّمَن تَابَ وَءَامَنَ وَعَمِلَ صَٰلِحًا ثُمَّ ٱهْتَدَىٰ ﴾",
+  "en": "But indeed, I am the Perpetual Forgiver of whoever repents and believes and does righteousness and then continues in guidance.",
+  "source": {
+   "ar": "طه: ٨٢",
+   "en": "Ta-Ha 82 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«ما يَكُنْ عندي من خيرٍ فلن أَدَّخِرَهُ عَنْكُم، ومَنْ يَسْتَعْفِفْ يُعِفِّهُ اللهُ، ومَنْ يَسْتَغْنِ يُغْنِهِ اللهُ، ومَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللهُ. وما أُعْطِيَ أَحَدٌ عطاءً خَيرًا وأَوسع من الصبرِ»",
+  "en": "Whatever good I have, I will not withhold from you. Whoever tries to be chaste, Allah will make him chaste; whoever tries to be self-sufficient, Allah will make him self-sufficient; whoever tries to be patient, Allah will make him patient. No one is granted a gift better and ampler than patience.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ ۝ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُۥ ﴾",
+  "en": "So whoever does an atom's weight of good will see it, And whoever does an atom's weight of evil will see it.",
+  "source": {
+   "ar": "الزلزلة: ٧-٨",
+   "en": "Az-Zalzalah 7-8 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَا نَهَيْتُكُمْ عَنْهُ فَاجْتَنِبُوهُ، وَمَا أَمَرْتُكُمْ بِهِ فَأْتُوا مِنْهُ مَا اسْتَطَعْتُمْ»",
+  "en": "What I have forbidden you, avoid; and what I have ordered you [to do], do as much of it as you can.",
+  "source": {
+   "ar": "متفق عليه · الأربعون النووية (٩)",
+   "en": "Bukhari & Muslim · 40 Hadith Nawawi (9)"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّ الدِّينَ يُسْرٌ، وَلَنْ يُشَادَّ الدِّينَ أَحَدٌ إِلَّا غَلَبَهُ، فَسَدِّدُوا وَقَارِبُوا، وَأَبْشِرُوا، وَاسْتَعِينُوا بِالْغَدْوَةِ وَالرَّوْحَةِ وَشَيْءٍ مِنَ الدُّلْجَةِ»",
+  "en": "Indeed, the religion is easy. No one overburdens himself in the religion except that he will be overwhelmed by it. So, seek uprightness (be moderate) and try to be close to it and receive the glad tidings. Seek help by worship in the Ghadwah (early morning), Rawhah (afternoon), and part of the Duljah (night).",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Al-Bukhari"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَقُولُواْ قَوْلًا سَدِيدًا ۝ يُصْلِحْ لَكُمْ أَعْمَٰلَكُمْ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْۗ وَمَن يُطِعِ ٱللَّهَ وَرَسُولَهُۥ فَقَدْ فَازَ فَوْزًا عَظِيمًا ﴾",
+  "en": "O you who have believed, fear Allāh and speak words of appropriate justice. He will [then] amend for you your deeds and forgive you your sins. And whoever obeys Allāh and His Messenger has certainly attained a great attainment.",
+  "source": {
+   "ar": "الأحزاب: ٧٠-٧١",
+   "en": "Al-Ahzab 70-71 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِذَا مَرِضَ الْعَبْدُ أَوْ سَافَرَ كُتِبَ لَهُ مِثْلُ مَا كَانَ يَعْمَلُ مُقِيمًا صَحِيحًا»",
+  "en": "If a person falls ill or travels, he shall be credited with whatever good deeds he used to perform while being at home and in good health.",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Al-Bukhari"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَلَا تَسْتَوِي ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُۚ ٱدْفَعْ بِٱلَّتِي هِيَ أَحْسَنُ فَإِذَا ٱلَّذِي بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌ كَأَنَّهُۥ وَلِيٌّ حَمِيمٌ ﴾",
+  "en": "And not equal are the good deed and the bad. Repel [evil] by that [deed] which is better; and thereupon, the one whom between you and him is enmity [will become] as though he was a devoted friend.",
+  "source": {
+   "ar": "فصلت: ٣٤",
+   "en": "Fussilat 34 · Saheeh International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ ﴾",
+  "en": "Sufficient for us is Allah, and [He is] the best Disposer of affairs.",
+  "source": {
+   "ar": "آل عمران: ١٧٣",
+   "en": "Aal 'Imran 173 · Sahih International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَيْسَ الْوَاصِلُ بِالْمُكَافِئِ، وَلَكِنِ الْوَاصِلُ الَّذِي إِذَا قُطِعَتْ رَحِمُهُ وَصَلَهَا»",
+  "en": "The one who maintains ties of kinship is not the one who recompenses the good done to him by his relatives; rather, he is the one who keeps good relations with those relatives who severs the bond of kinship with him.",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Al-Bukhari"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ ﴾",
+  "en": "And [remember] when your Lord proclaimed, 'If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe.'\"",
+  "source": {
+   "ar": "إبراهيم: ٧",
+   "en": "Ibrahim 7 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ أَنْظَرَ مُعْسِرًا، أَوْ وَضَعَ لَهُ، أَظَلَّهُ اللهُ يَوْمَ الْقِيَامَةِ تَحْتَ ظِلِّ عَرْشِهِ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّهُ»",
+  "en": "Whoever gives respite to an insolvent person or remits part of his debt, Allah will shade him on the Day of Judgment in the shade of His Throne, on a day when there will be no shade but His shade.",
+  "source": {
+   "ar": "رواه الترمذي وأحمد (صحيح)",
+   "en": "At-Tirmidhi & Ahmad (authentic)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَٰسِرِينَ ﴾",
+  "en": "They said, \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.\"",
+  "source": {
+   "ar": "الأعراف: ٢٣",
+   "en": "Al-A'raf 23 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَا ضَرَرَ وَلَا ضِرَارَ»",
+  "en": "There should be neither harming nor reciprocating harm.",
+  "source": {
+   "ar": "رواه ابن ماجه والدارقطني (حسن) · الأربعون النووية (٣٢)",
+   "en": "Ibn Majah & Daraqutni (hasan) · 40 Hadith Nawawi (32)"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«قَالَ اللهُ تَبَارَكَ وَتَعَالَى: أَنَا أَغْنَى الشُّرَكَاءِ عَنِ الشِّرْكِ، مَنْ عَمِلَ عَمَلًا أَشْرَكَ فِيهِ مَعِي غَيْرِي تَرَكْتُهُ وَشِرْكَهُ»",
+  "en": "Allah Almighty said: 'I am the One Who is most free from want of partners. So, he who does something for the sake of someone else beside Me, I discard him and his polytheism.'",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَهُوَ ٱلَّذِي يُنَزِّلُ ٱلْغَيْثَ مِنۢ بَعْدِ مَا قَنَطُواْ وَيَنشُرُ رَحْمَتَهُۥۚ وَهُوَ ٱلْوَلِيُّ ٱلْحَمِيدُ ﴾",
+  "en": "And it is He who sends down the rain after they had despaired and spreads His mercy. And He is the Protector, the Praiseworthy.",
+  "source": {
+   "ar": "الشوري: ٢٨",
+   "en": "Ash-Shura 28 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مَثَلُ الْجَسَدِ، إِذَا اشْتَكَى مِنْهُ عُضْوٌ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَّى»",
+  "en": "The believers, in their mutual love, compassion, and sympathy, are like a single body; if one of its organs suffers, the whole body will respond with sleeplessness and fever.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ ٱللَّهِ أُسْوَةٌ حَسَنَةٌ لِّمَن كَانَ يَرْجُواْ ٱللَّهَ وَٱلْيَوْمَ ٱلْأٓخِرَ وَذَكَرَ ٱللَّهَ كَثِيرًا ﴾",
+  "en": "There has certainly been for you in the Messenger of Allāh an excellent pattern for anyone whose hope is in Allāh and the Last Day and [who] remembers Allāh often.",
+  "source": {
+   "ar": "الأحزاب: ٢١",
+   "en": "Al-Ahzab 21 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ»",
+  "en": "A Muslim is the one from whose tongue and hand the Muslims are safe.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Bukhari 10 & Muslim 40"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«والذي نفسي بيده، لو لم تذنبوا، لذهب الله بكم، وجاء بقوم يُذْنِبُونَ، فيستغفرون اللهَ تعالى، فيغفر لهم»",
+  "en": "By the One in Whose hand my soul is, if you were not to commit sins, Allah would replace you with people who would commit sins and then seek forgiveness from Allah, the Almighty, who would then forgive them.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ إِنَّ ٱلَّذِينَ قَالُواْ رَبُّنَا ٱللَّهُ ثُمَّ ٱسْتَقَٰمُواْ تَتَنَزَّلُ عَلَيْهِمُ ٱلْمَلَٰٓئِكَةُ أَلَّا تَخَافُواْ وَلَا تَحْزَنُواْ وَأَبْشِرُواْ بِٱلْجَنَّةِ ٱلَّتِي كُنتُمْ تُوعَدُونَ ﴾",
+  "en": "Indeed, those who have said, \"Our Lord is Allāh\" and then remained on a right course - the angels will descend upon them, [saying], \"Do not fear and do not grieve but receive good tidings of Paradise, which you were promised.",
+  "source": {
+   "ar": "فصلت: ٣٠",
+   "en": "Fussilat 30 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«السَّاعِي عَلَى الأَرْمَلَةِ وَالمِسْكِينِ، كَالْمُجَاهِدِ فِي سَبِيلِ اللَّهِ، أَوِ القَائِمِ اللَّيْلَ الصَّائِمِ النَّهَارَ»",
+  "en": "The one who looks after a widow or a needy person is like one who performs Jihad in the cause of Allah, or one who regularly observes voluntary prayer at night and fasting during the day.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًا وَقَبَآئِلَ لِتَعَارَفُوٓاْۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌ ﴾",
+  "en": "O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allāh is the most righteous of you. Indeed, Allāh is Knowing and Aware.",
+  "source": {
+   "ar": "الحجرات: ١٣",
+   "en": "Al-Hujurat 13 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّ اللَّهَ تَجَاوَزَ لِي عَنْ أُمَّتِي الْخَطَأَ وَالنِّسْيَانَ وَمَا اسْتُكْرِهُوا عَلَيْهِ»",
+  "en": "Allah has pardoned for me my Ummah: their mistakes, their forgetfulness, and that which they are forced to do.",
+  "source": {
+   "ar": "رواه ابن ماجه والبيهقي (حسن) · الأربعون النووية (٣٩)",
+   "en": "Ibn Majah & Bayhaqi (hasan) · 40 Hadith Nawawi (39)"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«عَجَبًا لِأَمْرِ الْمُؤْمِنِ، إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ، وَلَيْسَ ذَاكَ لِأَحَدٍ إِلَّا لِلْمُؤْمِنِ، إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ، فَكَانَ خَيْرًا لَهُ، وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ، فَكَانَ خَيْرًا لَهُ»",
+  "en": "How astonishing the believer's affair is! Indeed, all of his affairs are good, and this is for none but the believer. If something good happens to him, he is grateful, which is good for him; and if something bad happens to him, he shows patience, which is good for him.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ خُذِ ٱلْعَفْوَ وَأْمُرْ بِٱلْعُرْفِ وَأَعْرِضْ عَنِ ٱلْجَٰهِلِينَ ﴾",
+  "en": "Take what is given freely, enjoin what is good, and turn away from the ignorant.",
+  "source": {
+   "ar": "الأعراف: ١٩٩",
+   "en": "Al-A'raf 199 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّ مِنْ خِيَارِكُمْ أَحْسَنَكُمْ أَخْلَاقًا»",
+  "en": "Verily, the best of you are those who have the best manners.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَمَثَلُ ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ وَتَثْبِيتًا مِّنْ أَنفُسِهِمْ كَمَثَلِ جَنَّةِۭ بِرَبْوَةٍ أَصَابَهَا وَابِلٌ فَـَٔاتَتْ أُكُلَهَا ضِعْفَيْنِ فَإِن لَّمْ يُصِبْهَا وَابِلٌ فَطَلٌّۗ وَٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ ﴾",
+  "en": "And the example of those who spend their wealth seeking means to the approval of Allāh and assuring [reward for] themselves is like a garden on high ground which is hit by a downpour - so it yields its fruits in double. And [even] if it is not hit by a downpour, then a drizzle [is sufficient]. And Allāh, of what you do, is Seeing.",
+  "source": {
+   "ar": "البقرة: ٢٦٥",
+   "en": "Al-Baqarah 265 · Saheeh International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَمَنْ يَتَّقِ اللَّهَ يَجْعَلْ لَهُ مَخْرَجًا ﴾",
+  "en": "And whoever fears Allah – He will make for him a way out.",
+  "source": {
+   "ar": "الطلاق: ٢",
+   "en": "At-Talaq 2 · Sahih International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«ما الدنيا في الآخرة إلا مِثْل ما يجعل أحدكم أُصْبُعَهُ في اليَمِّ، فلينظر بِمَ يَرْجع!»",
+  "en": "This world in comparison with the Hereafter is like the amount of water one of you gets when he dips his finger in the sea. Let him see what his finger returns with.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ رَبَّنَا ٱغْفِرْ لِي وَلِوَٰلِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ ﴾",
+  "en": "Our Lord, forgive me and my parents and the believers the Day the account is established.\"",
+  "source": {
+   "ar": "إبراهيم: ٤١",
+   "en": "Ibrahim 41 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«اللهم من وَلِيَ من أمر أمتي شيئًا فَشَقَّ عليهم، فَاشْقُقْ عليه، ومن وَلِيَ من أمر أمتي شيئًا فَرَفَقَ بهم، فَارْفُقْ به»",
+  "en": "O Allah, treat harshly those who rule over my nation with harshness and treat gently those who rule over my nation with gentleness.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ قُلْ هُوَ ٱلَّذِيٓ أَنشَأَكُمْ وَجَعَلَ لَكُمُ ٱلسَّمْعَ وَٱلْأَبْصَٰرَ وَٱلْأَفْـِٔدَةَۚ قَلِيلًا مَّا تَشْكُرُونَ ﴾",
+  "en": "Say, \"It is He who has produced you and made for you hearing and vision and hearts [i.e., intellect]; little are you grateful.\"",
+  "source": {
+   "ar": "الملك: ٢٣",
+   "en": "Al-Mulk 23 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَا مِنْ أَيَّامٍ الْعَمَلُ الصَّالِحُ فِيهِنَّ أَحَبُّ إِلَى اللَّهِ مِنْ هَٰذِهِ الْأَيَّامِ الْعَشْرِ»",
+  "en": "There are no days on which righteous deeds are more beloved to Allah than these ten days (of Dhul-Hijjah).",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Sahih al-Bukhari 969"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَا تَدْخُلُونَ الْجَنَّةَ حَتَّى تُؤْمِنُوا، وَلَا تُؤْمِنُوا حَتَّى تَحَابُّوا، أَوَلَا أَدُلُّكُمْ عَلَى شَيْءٍ إِذَا فَعَلْتُمُوهُ تَحَابَبْتُمْ؟ أَفْشُوا السَّلَامَ بَيْنَكُمْ»",
+  "en": "You will not enter Paradise until you believe and you will not believe until you love one another. Shall I guide you to something which, if you do, you will love one another? Spread the greeting of peace among yourselves.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱجْتَنِبُواْ كَثِيرًا مِّنَ ٱلظَّنِّ إِنَّ بَعْضَ ٱلظَّنِّ إِثْمٌۖ وَلَا تَجَسَّسُواْ وَلَا يَغْتَب بَّعْضُكُم بَعْضًاۚ أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا فَكَرِهْتُمُوهُۚ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ تَوَّابٌ رَّحِيمٌ ﴾",
+  "en": "O you who have believed, avoid much [negative] assumption. Indeed, some assumption is sin. And do not spy or backbite each other. Would one of you like to eat the flesh of his brother when dead? You would detest it. And fear Allāh; indeed, Allāh is Accepting of Repentance and Merciful.",
+  "source": {
+   "ar": "الحجرات: ١٢",
+   "en": "Al-Hujurat 12 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«ليس منا من لم يَرحمْ صغيرنا، ويَعرفْ شَرَفَ كبيرنا»",
+  "en": "He does not belong to us who does not show mercy to our young and honor our old.",
+  "source": {
+   "ar": "رواه أبو داود والترمذي وأحمد (صحيح)",
+   "en": "Abu Dawud, At-Tirmidhi & Ahmad (authentic)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَتْكُم مَّوْعِظَةٌ مِّن رَّبِّكُمْ وَشِفَآءٌ لِّمَا فِي ٱلصُّدُورِ وَهُدًى وَرَحْمَةٌ لِّلْمُؤْمِنِينَ ﴾",
+  "en": "O mankind, there has come to you instruction from your Lord and healing for what is in the breasts and guidance and mercy for the believers.",
+  "source": {
+   "ar": "يونس: ٥٧",
+   "en": "Yunus 57 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«الْبَيِّنَةُ عَلَى الْمُدَّعِي، وَالْيَمِينُ عَلَى مَنْ أَنْكَرَ»",
+  "en": "The onus of proof is upon the claimant, and the oath is upon him who denies.",
+  "source": {
+   "ar": "رواه البيهقي وأصله في الصحيحين · الأربعون النووية (٣٣)",
+   "en": "Bayhaqi; its basis is in the two Sahihs · 40 Hadith Nawawi (33)"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ أَحَبَّ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ، وَيُنْسَأَ لَهُ فِي أَثَرِهِ، فَلْيَصِلْ رَحِمَهُ»",
+  "en": "Whoever loves to have his sustenance expanded and his term of life prolonged should maintain his kinship ties.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ مَنْ عَمِلَ صَٰلِحًا مِّن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَلَنُحْيِيَنَّهُۥ حَيَوٰةً طَيِّبَةًۖ وَلَنَجْزِيَنَّهُمْ أَجْرَهُم بِأَحْسَنِ مَا كَانُواْ يَعْمَلُونَ ﴾",
+  "en": "Whoever does righteousness, whether male or female, while he is a believer - We will surely cause him to live a good life, and We will surely give them their reward [in the Hereafter] according to the best of what they used to do.",
+  "source": {
+   "ar": "النحل: ٩٧",
+   "en": "An-Nahl 97 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«انْظُرُوا إِلَى مَنْ أَسْفَلَ مِنْكُمْ، وَلَا تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ، فَهُوَ أَجْدَرُ أَلَّا تَزْدَرُوا نِعْمَةَ اللهِ عَلَيْكُمْ»",
+  "en": "Look at those who are below you, and do not look at those who are above you, for that is more likely to hold you back from belittling the blessing of Allah upon you.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ لِيُنفِقْ ذُو سَعَةٍ مِّن سَعَتِهِۦۖ وَمَن قُدِرَ عَلَيْهِ رِزْقُهُۥ فَلْيُنفِقْ مِمَّآ ءَاتَىٰهُ ٱللَّهُۚ لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا مَآ ءَاتَىٰهَاۚ سَيَجْعَلُ ٱللَّهُ بَعْدَ عُسْرٍ يُسْرًا ﴾",
+  "en": "Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend from what Allāh has given him. Allāh does not charge a soul except [according to] what He has given it. Allāh will bring about, after hardship, ease [i.e., relief].",
+  "source": {
+   "ar": "الطلاق: ٧",
+   "en": "At-Talaq 7 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ، وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا، وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ»",
+  "en": "Have taqwa of Allah wherever you are; follow a bad deed with a good deed which will wipe it out; and behave well towards people.",
+  "source": {
+   "ar": "رواه الترمذي (حسن) · الأربعون النووية (١٨)",
+   "en": "Tirmidhi (hasan) · 40 Hadith Nawawi (18)"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لا يُلْدَغُ المؤمنُ من جُحْرٍ واحد مرتين»",
+  "en": "The believer should not be stung twice from the same hole.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُم بِٱلَّيْلِ وَٱلنَّهَارِ سِرًّا وَعَلَانِيَةً فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ﴾",
+  "en": "Those who spend their wealth [in Allāh's way] by night and by day, secretly and publicly - they will have their reward with their Lord. And no fear will there be concerning them, nor will they grieve.",
+  "source": {
+   "ar": "البقرة: ٢٧٤",
+   "en": "Al-Baqarah 274 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ يُرِدِ اللهُ بِهِ خَيْرًا يُصِبْ مِنْهُ»",
+  "en": "If Allah wills good for someone, He makes him suffer from afflictions.",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Al-Bukhari"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَتَوَكَّلْ عَلَى ٱللَّهِۚ وَكَفَىٰ بِٱللَّهِ وَكِيلًا ﴾",
+  "en": "And rely upon Allāh; and sufficient is Allāh as Disposer of affairs.",
+  "source": {
+   "ar": "الأحزاب: ٣",
+   "en": "Al-Ahzab 3 · Saheeh International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ الْحَمْدُ لِلَّهِ الَّذِي أَنْزَلَ عَلَى عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَلْ لَهُ عِوَجًا ﴾",
+  "en": "[All] praise is [due] to Allah, who has sent down upon His Servant the Book and has not made therein any deviance.",
+  "source": {
+   "ar": "الكهف: ١",
+   "en": "Al-Kahf 1 · Sahih International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«اللهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ دِقَّهُ، وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ وَعَلَانِيَتَهُ وَسِرَّهُ»",
+  "en": "Allāhumma ighfir li dhambi kullahu, diqqahu wa jillahu, wa awwalahu wa ākhirahu, wa ‘alāniyatahu wa sirrahu (O Allah, forgive me all my sins, the small and the great, the first and the last, the public and the private).",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَٱعْبُدُواْ ٱللَّهَ وَلَا تُشْرِكُواْ بِهِۦ شَيْـًٔاۖ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا وَبِذِي ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱلْجَارِ ذِي ٱلْقُرْبَىٰ وَٱلْجَارِ ٱلْجُنُبِ وَٱلصَّاحِبِ بِٱلْجَنۢبِ وَٱبْنِ ٱلسَّبِيلِ وَمَا مَلَكَتْ أَيْمَٰنُكُمْۗ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخْتَالًا فَخُورًا ﴾",
+  "en": "Worship Allāh and associate nothing with Him, and to parents do good, and to relatives, orphans, the needy, the near neighbor, the neighbor farther away, the companion at your side, the traveler, and those whom your right hands possess. Indeed, Allāh does not like those who are self-deluding and boastful,",
+  "source": {
+   "ar": "النساء: ٣٦",
+   "en": "An-Nisa' 36 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«بَيْنَمَا رَجُلٌ يَمْشِي بِطَرِيقٍ وَجَدَ غُصْنَ شَوْكٍ عَلَى الطَّرِيقِ فَأَخَّرَهُ، فَشَكَرَ اللَّهُ لَهُ فَغَفَرَ لَهُ»",
+  "en": "While a man was walking on a path, he found a thorn branch on the road, so he put it aside. Allah, thus, thanked him and forgave him.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَمَآ أُمِرُوٓاْ إِلَّا لِيَعْبُدُواْ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُواْ ٱلصَّلَوٰةَ وَيُؤْتُواْ ٱلزَّكَوٰةَۚ وَذَٰلِكَ دِينُ ٱلْقَيِّمَةِ ﴾",
+  "en": "And they were not commanded except to worship Allāh, [being] sincere to Him in religion, inclining to truth, and to establish prayer and to give zakāh. And that is the correct religion.",
+  "source": {
+   "ar": "البينة: ٥",
+   "en": "Al-Bayyinah 5 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«الْبِرُّ حُسْنُ الْخُلُقِ، وَالْإِثْمُ مَا حَاكَ فِي صَدْرِكَ وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ»",
+  "en": "Righteousness is good character, and sin is that which wavers in your heart and which you dislike people finding out about.",
+  "source": {
+   "ar": "رواه مسلم · الأربعون النووية (٢٧)",
+   "en": "Muslim · 40 Hadith Nawawi (27)"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«بَلِّغُوا عَنِّي وَلَوْ آيَةً، وَحَدِّثُوا عَنْ بَنِي إِسْرَائِيلَ وَلَا حَرَجَ، وَمَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ»",
+  "en": "Convey from me even if one verse, and narrate from the Children of Israel, and there is no sin in doing that. And whoever intentionally tells a lie about me, let him occupy his seat in Hellfire.",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Al-Bukhari"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ هُوَ ٱلَّذِيٓ أَنزَلَ ٱلسَّكِينَةَ فِي قُلُوبِ ٱلْمُؤْمِنِينَ لِيَزْدَادُوٓاْ إِيمَٰنًا مَّعَ إِيمَٰنِهِمْۗ وَلِلَّهِ جُنُودُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًا ﴾",
+  "en": "It is He who sent down tranquility into the hearts of the believers that they would increase in faith along with their [present] faith. And to Allāh belong the soldiers of the heavens and the earth, and ever is Allāh Knowing and Wise.",
+  "source": {
+   "ar": "الفتح: ٤",
+   "en": "Al-Fath 4 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّ اللهَ عَزَّ وَجَلَّ يَبْسُطُ يَدَهُ بِاللَّيْلِ لِيَتُوبَ مُسِيءُ النَّهَارِ، وَيَبْسُطُ يَدَهُ بِالنَّهَارِ لِيَتُوبَ مُسِيءُ اللَّيْلِ، حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا»",
+  "en": "Verily, Allah Almighty extends His Hand during the night so the sinner of the day may repent, and He extends His Hand during the day so the sinner of the night may repent until the sun rises from its west.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَكَأَيِّن مِّن دَآبَّةٍ لَّا تَحْمِلُ رِزْقَهَا ٱللَّهُ يَرْزُقُهَا وَإِيَّاكُمْۚ وَهُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ ﴾",
+  "en": "And how many a creature carries not its [own] provision. Allāh provides for it and for you. And He is the Hearing, the Knowing.",
+  "source": {
+   "ar": "العنكبوت: ٦٠",
+   "en": "Al-'Ankabut 60 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إن العبد ليتكلم بالكلمة ما يتبين فيها يزلُّ بها إلى النار أبعدَ مما بين المشرق والمغرب»",
+  "en": "One may utter a word thoughtlessly and, as a result of this, he will fall down into Hellfire for a distance greater than the distance between the east and the west.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَالْفَجْرِ ۝ وَلَيَالٍ عَشْرٍ ﴾",
+  "en": "By the dawn. And [by] the ten nights.",
+  "source": {
+   "ar": "الفجر: ١-٢",
+   "en": "Al-Fajr 1-2 · Sahih International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلْيَسْتَجِيبُواْ لِي وَلْيُؤْمِنُواْ بِي لَعَلَّهُمْ يَرْشُدُونَ ﴾",
+  "en": "And when My servants ask you, [O Muḥammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me. So let them respond to Me [by obedience] and believe in Me that they may be [rightly] guided.",
+  "source": {
+   "ar": "البقرة: ١٨٦",
+   "en": "Al-Baqarah 186 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ، وَلَا يُنْزَعُ مِنْ شَيْءٍ إِلَّا شَانَهُ»",
+  "en": "Verily, lenience is not found in anything but it adorns it, and it is not removed from anything but it makes it defective.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَمَنْ أَحْسَنُ دِينًا مِّمَّنْ أَسْلَمَ وَجْهَهُۥ لِلَّهِ وَهُوَ مُحْسِنٌ وَٱتَّبَعَ مِلَّةَ إِبْرَٰهِيمَ حَنِيفًاۗ وَٱتَّخَذَ ٱللَّهُ إِبْرَٰهِيمَ خَلِيلًا ﴾",
+  "en": "And who is better in religion than one who submits himself to Allāh while being a doer of good and follows the religion of Abraham, inclining toward truth? And Allāh took Abraham as an intimate friend.",
+  "source": {
+   "ar": "النساء: ١٢٥",
+   "en": "An-Nisa' 125 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«المؤمن الذي يخالط الناس، ويصبر على أذاهم خير من الذي لا يخالط الناس ولا يصبر على أذاهم»",
+  "en": "The believer who mixes with people and patiently bears their annoyance is better than the believer who does not mix with people or patiently bear their annoyance.",
+  "source": {
+   "ar": "رواه الترمذي وابن ماجه وأحمد (صحيح)",
+   "en": "At-Tirmidhi, Ibn Majah & Ahmad (authentic)"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«الدِّينُ النَّصِيحَةُ»",
+  "en": "The religion is sincere advice (naseehah).",
+  "source": {
+   "ar": "رواه مسلم · الأربعون النووية (٧)",
+   "en": "Muslim · 40 Hadith Nawawi (7)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَلَا تَأْكُلُوٓاْ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ وَتُدْلُواْ بِهَآ إِلَى ٱلْحُكَّامِ لِتَأْكُلُواْ فَرِيقًا مِّنْ أَمْوَٰلِ ٱلنَّاسِ بِٱلْإِثْمِ وَأَنتُمْ تَعْلَمُونَ ﴾",
+  "en": "And do not consume one another's wealth unjustly or send it [in bribery] to the rulers in order that [they might aid] you [to] consume a portion of the wealth of the people in sin, while you know [it is unlawful].",
+  "source": {
+   "ar": "البقرة: ١٨٨",
+   "en": "Al-Baqarah 188 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَا زَالَ يُوصِينِي جِبْرِيلُ بِالْجَارِ، حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ»",
+  "en": "Jibrīl kept enjoining me regarding the good treatment of the neighbor to the extent that I thought he would inherit him.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِذَا قِيلَ لَكُمْ تَفَسَّحُواْ فِي ٱلْمَجَٰلِسِ فَٱفْسَحُواْ يَفْسَحِ ٱللَّهُ لَكُمْۖ وَإِذَا قِيلَ ٱنشُزُواْ فَٱنشُزُواْ يَرْفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ مِنكُمْ وَٱلَّذِينَ أُوتُواْ ٱلْعِلْمَ دَرَجَٰتٍۚ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ ﴾",
+  "en": "O you who have believed, when you are told, \"Space yourselves\" in assemblies, then make space; Allāh will make space for you. And when you are told, \"Arise,\" then arise; Allāh will raise those who have believed among you and those who were given knowledge, by degrees. And Allāh is Aware of what you do.",
+  "source": {
+   "ar": "المجادلة: ١١",
+   "en": "Al-Mujadilah 11 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«اللهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ»",
+  "en": "O Allah, I seek refuge with You from the removal of Your favor, the change of Your well-being, the suddenness of Your calamity, and all of Your wrath.",
+  "source": {
+   "ar": "رواه مسلم",
+   "en": "Muslim"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«دَعْ مَا يُرِيبُكَ إِلَى مَا لَا يُرِيبُكَ»",
+  "en": "Leave that which makes you doubt for that which does not make you doubt.",
+  "source": {
+   "ar": "رواه الترمذي والنسائي (حسن صحيح) · الأربعون النووية (١١)",
+   "en": "Tirmidhi & Nasa'i (hasan sahih) · 40 Hadith Nawawi (11)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ أَلَمْ يَعْلَمُوٓاْ أَنَّ ٱللَّهَ هُوَ يَقْبَلُ ٱلتَّوْبَةَ عَنْ عِبَادِهِۦ وَيَأْخُذُ ٱلصَّدَقَٰتِ وَأَنَّ ٱللَّهَ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ ﴾",
+  "en": "Do they not know that it is Allāh who accepts repentance from His servants and receives charities and that it is Allāh who is the Accepting of Repentance, the Merciful?",
+  "source": {
+   "ar": "التوبة: ١٠٤",
+   "en": "At-Taubah 104 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ»",
+  "en": "The strong man is not the one who can overpower others; rather, the strong man is the one who controls himself when he is angry.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ مَّثَلُ ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمْ فِي سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنۢبُلَةٍ مِّاْئَةُ حَبَّةٍۗ وَٱللَّهُ يُضَٰعِفُ لِمَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ ﴾",
+  "en": "The example of those who spend their wealth in the way of Allāh is like a seed [of grain] which grows seven spikes; in each spike is a hundred grains. And Allāh multiplies [His reward] for whom He wills. And Allāh is all-Encompassing and Knowing.",
+  "source": {
+   "ar": "البقرة: ٢٦١",
+   "en": "Al-Baqarah 261 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«رَحِمَ اللهُ رَجُلًا سَمْحًا إِذَا بَاعَ، وَإِذَا اشْتَرَى، وَإِذَا اقْتَضَى»",
+  "en": "May Allah have mercy on a man who is lenient when he sells, when he buys, and when he asks for repayment of the debt.",
+  "source": {
+   "ar": "رواه البخاري",
+   "en": "Al-Bukhari"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾",
+  "en": "Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.",
+  "source": {
+   "ar": "البقرة: ٢٠١",
+   "en": "Al-Baqarah 201 · Sahih International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ قُلْ إِن تُخْفُواْ مَا فِي صُدُورِكُمْ أَوْ تُبْدُوهُ يَعْلَمْهُ ٱللَّهُۗ وَيَعْلَمُ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلْأَرْضِۗ وَٱللَّهُ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ ﴾",
+  "en": "Say, \"Whether you conceal what is in your breasts or reveal it, Allāh knows it. And He knows that which is in the heavens and that which is on the earth. And Allāh is over all things competent.",
+  "source": {
+   "ar": "آل عمران: ٢٩",
+   "en": "Al-'Imran 29 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«مَنْ يَلِي مِنْ هَذِهِ البَنَاتِ شَيْئًا، فَأَحْسَنَ إِلَيْهِنَّ، كُنَّ لَهُ سِتْرًا مِنَ النَّارِ»",
+  "en": "Whoever takes care of daughters and treats them kindly, they will be a screen for him from Hellfire.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَۖ وَإِن يَمْسَسْكَ بِخَيْرٍ فَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ ﴾",
+  "en": "And if Allāh should touch you with adversity, there is no remover of it except Him. And if He touches you with good - then He is over all things competent.",
+  "source": {
+   "ar": "الأنعام: ١٧",
+   "en": "Al-An'am 17 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لاَ يَزَالُ لِسَانُكَ رَطْبًا مِنْ ذِكْرِ اللَّهِ»",
+  "en": "Keep your tongue moist with the remembrance of Allah.",
+  "source": {
+   "ar": "رواه الترمذي وابن ماجه وأحمد (صحيح)",
+   "en": "At-Tirmidhi, Ibn Majah & Ahmad (authentic)"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ﴾",
+  "en": "For indeed, with hardship [will be] ease.",
+  "source": {
+   "ar": "الشرح: ٥",
+   "en": "Ash-Sharh 5 · Sahih International"
+  }
+ },
+ {
+  "type": "ayah",
+  "ar": "﴿ وَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنْ عَزْمِ ٱلْأُمُورِ ﴾",
+  "en": "And whoever is patient and forgives - indeed, that is of the matters [worthy] of resolve.",
+  "source": {
+   "ar": "الشوري: ٤٣",
+   "en": "Ash-Shura 43 · Saheeh International"
+  }
+ },
+ {
+  "type": "hadith",
+  "ar": "«لَا يَحِلُّ لِرَجُلٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلَاثِ لَيَالٍ، يَلْتَقِيَانِ، فَيُعْرِضُ هَذَا وَيُعْرِضُ هَذَا، وَخَيْرُهُمَا الَّذِي يَبْدَأُ بِالسَّلَامِ»",
+  "en": "It is unlawful for a Muslim to desert his fellow Muslim for more than three nights. As they meet, both of them turn their backs on each other. But the best of them is the one who starts by greeting the other.",
+  "source": {
+   "ar": "متفق عليه",
+   "en": "Al-Bukhari & Muslim"
+  }
+ }
 ]

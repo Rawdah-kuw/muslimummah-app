@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 import '../config.dart';
+import '../data/content.dart';
 
 class AskSource {
   final String title;
@@ -24,7 +25,11 @@ class AskService {
     final resp = await http.post(
       Uri.parse(Config.askEndpoint),
       headers: {'Content-Type': 'application/json'},
-      body: jsonEncode({'q': question, 'lang': lang}),
+      body: jsonEncode({
+        'q': question,
+        'lang': lang,
+        if (ContentRepo.openBooksOnly) 'openOnly': true,
+      }),
     );
 
     if (resp.statusCode == 429) {

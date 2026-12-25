@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 import '../app_state.dart';
@@ -24,7 +25,10 @@ class _InAppBrowserState extends State<InAppBrowser> {
     final u = Uri.tryParse(url);
     if (u == null || u.scheme == 'about') return true;
     if (u.scheme != 'https' && u.scheme != 'http') return false;
-    return [...Config.approvedSites, 'google.com']
+    return [
+      ...Config.approvedSites,
+      if (defaultTargetPlatform != TargetPlatform.iOS) 'google.com',
+    ]
         .any((d) => u.host == d || u.host.endsWith('.$d'));
   }
 

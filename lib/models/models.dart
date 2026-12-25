@@ -11,6 +11,7 @@ class Cat {
 class Book {
   final int id;
   final String cat;
+  final bool open; // the book itself, or its author, allows sharing it
   final bool bilingual;
   final String? lang; // "en" for English-only books
   final int pages;
@@ -24,6 +25,7 @@ class Book {
   Book({
     required this.id,
     required this.cat,
+    this.open = false,
     required this.bilingual,
     required this.lang,
     required this.pages,
@@ -41,6 +43,7 @@ class Book {
   factory Book.fromJson(Map j) => Book(
         id: j['id'] as int,
         cat: j['cat'] as String,
+        open: j['open'] == true,
         bilingual: j['bilingual'] == true,
         lang: j['lang'] as String?,
         pages: (j['pages'] ?? 0) as int,

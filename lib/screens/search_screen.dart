@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import '../app_state.dart';
 import '../config.dart';
@@ -5,6 +6,7 @@ import '../data/content.dart';
 import '../services/ask_service.dart';
 import '../services/prefs.dart';
 import '../theme.dart';
+import '../widgets/common.dart';
 import 'book_detail_screen.dart';
 import 'in_app_browser.dart';
 
@@ -243,6 +245,12 @@ class _TrustedTabState extends State<_TrustedTab> {
     final sites = Config.approvedSites.map((s) => 'site:$s').join(' OR ');
     final url =
         'https://www.google.com/search?q=${Uri.encodeComponent('$q ($sites)')}';
+    // On iPhone the search page opens in Safari, so the app itself never shows
+    // the open web (App Store age rating).
+    if (defaultTargetPlatform == TargetPlatform.iOS) {
+      openUrl(context, url);
+      return;
+    }
     _open(url, q);
   }
 

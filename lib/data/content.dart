@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import '../models/models.dart';
 
@@ -23,11 +24,19 @@ class ContentRepo {
   static late List<Dhikr> adhkarMorning;
   static late List<Dhikr> adhkarEvening;
 
+  /// The App Store asks us to confirm the rights to everything we show, so the
+  /// iPhone app lists only books that allow sharing until publishers reply.
+  static bool get openBooksOnly => defaultTargetPlatform == TargetPlatform.iOS;
+
   static Future<void> load() async {
     final booksJson =
         jsonDecode(await rootBundle.loadString('assets/data/books.json'));
     bookCats = (booksJson['cats'] as List).map((e) => Cat.fromJson(e)).toList();
     books = (booksJson['books'] as List).map((e) => Book.fromJson(e)).toList();
+    if (openBooksOnly) {
+      books = books.where((b) => b.open).toList();
+      bookCats = bookCats.where((c) => booksByCat(c.key).isNotEmpty).toList();
+    }
 
     final cur =
         jsonDecode(await rootBundle.loadString('assets/data/curriculum.json'));

@@ -9,7 +9,9 @@ workflows:
       groups:
         - ios_signing
       flutter: 3.29.3
-      xcode: latest
+      # Not "latest": apps built with Xcode 27 close at launch unless they use
+      # Apple's UIScene life cycle, which needs Flutter 3.41 or newer.
+      xcode: 26.6
       cocoapods: default
       vars:
         BUNDLE_ID: "app.muslimummah"

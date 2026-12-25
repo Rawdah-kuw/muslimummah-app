@@ -4,7 +4,7 @@ name: iOS build check
 # there shows up here first. Only the signing is left out.
 on:
   push:
-    branches: [main]
+    branches: [main, claude/ios-launch-fix]
   workflow_dispatch:
 
 jobs:
@@ -15,11 +15,10 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           flutter-version: 3.29.3
-      - name: Use the newest installed Xcode
+      - name: Use the Xcode version Codemagic uses
         run: |
-          ls -d /Applications/Xcode*.app
-          X=$(ls -d /Applications/Xcode_[0-9]*.app | grep -vi beta | sort -V | tail -1)
-          sudo xcode-select -s "$X"
+          V=$(ruby -ryaml -e 'puts YAML.load_file("codemagic.yaml", aliases: true)["workflows"]["ios-testflight"]["environment"]["xcode"]')
+          sudo xcode-select -s "/Applications/Xcode_$V.app"
           xcodebuild -version
       - name: Prepare the iOS project (Codemagic script)
         run: |
@@ -35,3 +34,21 @@ jobs:
           ! grep -hE "IPHONEOS_DEPLOYMENT_TARGET = ([0-9]|1[0-4])\.[0-9]" ios/Pods/Pods.xcodeproj/project.pbxproj ios/Runner.xcodeproj/project.pbxproj
       - name: Build unsigned iPhone app
         run: flutter build ios --release --no-codesign
+      - name: Open the app on an iPhone simulator
+        run: |
+          flutter build ios --simulator --debug
+          D=$(xcrun simctl list devices available | grep -E "iPhone" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          xcrun simctl list devices | grep "$D"
+          xcrun simctl bootstatus "$D" -b
+          xcrun simctl install "$D" build/ios/iphonesimulator/Runner.app
+          BID=$(/usr/libexec/PlistBuddy -c "Print CFBundleIdentifier" build/ios/iphonesimulator/Runner.app/Info.plist)
+          PID=$(xcrun simctl launch "$D" "$BID" | awk '{print $NF}')
+          sleep 45
+          xcrun simctl io "$D" screenshot launch.png
+          ps -p "$PID" || { echo "The app closed after launch"; exit 1; }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: launch-screenshot
+          path: launch.png
+          if-no-files-found: ignore

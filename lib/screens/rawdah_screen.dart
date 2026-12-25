@@ -355,17 +355,17 @@ class _LessonCard extends StatelessWidget {
               style: const TextStyle(fontSize: 12.5)),
         ));
       }
-    } else {
-      // No Zoom link set → send people straight to the organizer (da‘iyah /
+    } else if (RawdahService.canAskForLink(l)) {
+      // Online lesson with no Zoom link set → send people straight to the organizer (da‘iyah /
       // sponsor) to request it, with a ready WhatsApp message, instead of the
       // lesson channel where the link is hard to find. Falls back to Instagram,
       // then the lesson channel, then the general group.
-      final digits = l.phone.replaceAll(RegExp(r'\D'), '');
+      final digits = RawdahService.waNumber(l.phone);
       final askMsg = Uri.encodeComponent(
           'السلام عليكم، أرجو تزويدي برابط زوم لدرس «${l.title.isNotEmpty ? l.title : 'الدرس'}»'
           '${l.day.isNotEmpty ? ' (${l.day}${l.time.isNotEmpty ? ' ${l.time}' : ''})' : ''}. جزاكم الله خيرًا.');
-      final askUrl = digits.isNotEmpty
-          ? 'https://wa.me/965$digits?text=$askMsg'
+      final askUrl = digits != null
+          ? 'https://wa.me/$digits?text=$askMsg'
           : l.telegramLink.isNotEmpty
               ? _tgUrl(l.telegramLink)
               : l.instagram.isNotEmpty
@@ -385,10 +385,10 @@ class _LessonCard extends StatelessWidget {
       buttons.add(_outlined(context, Icons.camera_alt_outlined,
           '@${l.instagram}', 'https://instagram.com/${l.instagram}'));
     }
-    if (l.phone.isNotEmpty) {
-      final digits = l.phone.replaceAll(RegExp(r'\D'), '');
+    final wa = RawdahService.waNumber(l.phone);
+    if (wa != null) {
       buttons.add(_outlined(context, Icons.chat_bubble_outline,
-          tr('واتساب', 'WhatsApp'), 'https://wa.me/965$digits'));
+          tr('واتساب', 'WhatsApp'), 'https://wa.me/$wa'));
     }
     if (l.telegramLink.isNotEmpty) {
       buttons.add(_outlined(

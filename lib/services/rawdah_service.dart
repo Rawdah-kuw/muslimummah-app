@@ -75,6 +75,26 @@ class RawdahService {
     return out;
   }
 
+  // ── Contact ─────────────────────────────────────────────────────
+  /// WhatsApp number in international form (same rules as the website's
+  /// lib/lessonFormat.js): adds 965 only when it is missing.
+  static String? waNumber(String phone) {
+    const ar = '٠١٢٣٤٥٦٧٨٩';
+    var d = phone
+        .replaceAllMapped(RegExp('[٠-٩]'), (m) => '${ar.indexOf(m[0]!)}')
+        .replaceAll(RegExp(r'[^0-9]'), '')
+        .replaceFirst(RegExp(r'^00'), '');
+    while (RegExp(r'^965965\d{8}$').hasMatch(d)) {
+      d = d.substring(3);
+    }
+    if (d.length == 8) return '965$d';
+    return d.length >= 10 && d.length <= 15 ? d : null;
+  }
+
+  /// Asking for a Zoom link makes sense only for lessons with an online side.
+  static bool canAskForLink(Lesson l) =>
+      l.types.contains('اونلاين') || (l.types.isEmpty && l.location.isEmpty);
+
   // ── Gender ──────────────────────────────────────────────────────
   /// Resolved gender: explicit field wins, otherwise inferred, else "نساء".
   static String genderOf(Lesson l) {

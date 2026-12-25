@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 import '../app_state.dart';
+import '../config.dart';
 import '../widgets/common.dart';
 
 /// A simple in-app web view so search results and trusted sites open inside
-/// the app instead of bouncing out to an external browser.
+/// the app instead of bouncing out to an external browser. It stays on the
+/// approved sites and Google; any other link opens in the phone's browser.
 class InAppBrowser extends StatefulWidget {
   final String url;
   final String title;
@@ -18,12 +20,27 @@ class _InAppBrowserState extends State<InAppBrowser> {
   late final WebViewController _controller;
   bool _loading = true;
 
+  static bool _allowed(String url) {
+    final u = Uri.tryParse(url);
+    if (u == null || u.scheme == 'about') return true;
+    if (u.scheme != 'https' && u.scheme != 'http') return false;
+    return [...Config.approvedSites, 'google.com']
+        .any((d) => u.host == d || u.host.endsWith('.$d'));
+  }
+
   @override
   void initState() {
     super.initState();
     _controller = WebViewController()
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
       ..setNavigationDelegate(NavigationDelegate(
+        onNavigationRequest: (r) {
+          if (!r.isMainFrame || _allowed(r.url)) {
+            return NavigationDecision.navigate;
+          }
+          if (mounted) openUrl(context, r.url);
+          return NavigationDecision.prevent;
+        },
         onPageStarted: (_) {
           if (mounted) setState(() => _loading = true);
         },

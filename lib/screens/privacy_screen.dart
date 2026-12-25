@@ -35,8 +35,8 @@ class PrivacyScreen extends StatelessWidget {
           )),
           _h(tr('البحث الذكي', 'Smart search')),
           _p(tr(
-            'يُرسَل نصّ سؤالك في «اسأل المكتبة» إلى خادمنا للإجابة عنه من نصوص الكتب فقط، ولا يُربط بهويتك.',
-            'The text of your question in "Ask the Library" is sent to our server to be answered from the book texts only, and is not linked to your identity.',
+            'يُرسَل نصّ سؤالك في «اسأل المكتبة» إلى خادمنا ثم إلى خدمة Google Gemini لصياغة إجابة من نصوص الكتب، ولا نربطه بهويتك. لا تكتب معلومات شخصية في السؤال.',
+            'The text of your question in "Ask the Library" is sent to our server and then to Google Gemini to write an answer from the book texts. We do not link it to your identity. Please do not include personal information.',
           )),
           _h(tr('التواصل', 'Contact')),
           _p(tr('لأي استفسار حول الخصوصية:', 'For any privacy question:')),

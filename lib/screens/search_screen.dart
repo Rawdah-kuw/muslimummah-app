@@ -3,6 +3,7 @@ import '../app_state.dart';
 import '../config.dart';
 import '../data/content.dart';
 import '../services/ask_service.dart';
+import '../services/prefs.dart';
 import '../theme.dart';
 import 'book_detail_screen.dart';
 import 'in_app_browser.dart';
@@ -53,8 +54,33 @@ class _AskTabState extends State<_AskTab> {
     ['ما فضل العشر من ذي الحجة؟', 'What is the virtue of the ten days of Dhul-Hijjah?'],
   ];
 
+  /// The question goes to an outside AI service, so ask once before the first.
+  Future<bool> _consent() async {
+    if (Prefs.getBool('ask_ai_ok', false)) return true;
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        title: Text(tr('قبل أن تسأل', 'Before you ask')),
+        content: Text(tr(
+            'يُرسل نصّ سؤالك إلى خادمنا ثم إلى خدمة الذكاء الاصطناعي Google Gemini لصياغة الإجابة من كتب المكتبة. لا نربطه بهويتك. لا تكتب معلومات شخصية في السؤال.',
+            'The text of your question is sent to our server and then to the AI service Google Gemini, which writes the answer from the library books. We do not link it to your identity. Please do not include personal information.')),
+        actions: [
+          TextButton(
+              onPressed: () => Navigator.pop(c, false),
+              child: Text(tr('إلغاء', 'Cancel'))),
+          FilledButton(
+              onPressed: () => Navigator.pop(c, true),
+              child: Text(tr('موافق', 'Agree'))),
+        ],
+      ),
+    );
+    if (ok == true) await Prefs.setBool('ask_ai_ok', true);
+    return ok == true;
+  }
+
   Future<void> _run(String q) async {
     if (q.trim().isEmpty) return;
+    if (!await _consent() || !mounted) return;
     _c.text = q;
     setState(() {
       _loading = true;
@@ -107,8 +133,8 @@ class _AskTabState extends State<_AskTab> {
           const SizedBox(width: 6),
           Expanded(
             child: Text(
-              tr('إجابات استرشادية من نصوص الكتب — ليست فتوى. (Beta)',
-                  'Guidance drawn from the books — not a fatwa. (Beta)'),
+              tr('إجابات استرشادية من نصوص الكتب بالذكاء الاصطناعي — ليست فتوى. (Beta)',
+                  'AI-written guidance drawn from the books — not a fatwa. (Beta)'),
               style: TextStyle(
                   fontSize: 12,
                   color: Theme.of(context)

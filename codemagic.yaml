@@ -115,6 +115,19 @@ workflows:
       vars:
         PACKAGE_NAME: "app.muslimummah.twa"
     scripts:
+      - name: Check the signing key (fails in seconds if an entry is wrong)
+        script: |
+          set -e
+          if ! keytool -list -keystore "$CM_KEYSTORE_PATH" -storepass:env CM_KEYSTORE_PASSWORD >/dev/null 2>&1; then
+            echo "WRONG: Keystore password"; exit 1
+          fi
+          if ! keytool -list -keystore "$CM_KEYSTORE_PATH" -storepass:env CM_KEYSTORE_PASSWORD -alias "$CM_KEY_ALIAS" >/dev/null 2>&1; then
+            echo "WRONG: Key alias"; exit 1
+          fi
+          if ! keytool -certreq -keystore "$CM_KEYSTORE_PATH" -storepass:env CM_KEYSTORE_PASSWORD -keypass:env CM_KEY_PASSWORD -alias "$CM_KEY_ALIAS" >/dev/null 2>&1; then
+            echo "WRONG: Key password"; exit 1
+          fi
+          echo "Keystore, alias and passwords are correct."
       - name: Create key.properties from the uploaded keystore
         script: |
           set -e
@@ -128,7 +141,15 @@ workflows:
       - name: Get Flutter packages
         script: flutter pub get
       - name: Build signed release App Bundle (.aab for Google Play)
-        script: flutter build appbundle --release
+        script: |
+          set -e
+          # The build machine has 8 GB in total, so Gradle must not ask for all of it.
+          sed -i '' 's/-Xmx8G/-Xmx4G/' android/gradle.properties
+          if ! flutter build appbundle --release; then
+            # Run the failed step again to print its real cause.
+            cd android && ./gradlew :app:bundleRelease --stacktrace 2>&1 | grep -E "Caused by|What went wrong|^>" | head -30
+            exit 1
+          fi
       - name: Build signed release APK (for direct install / testing)
         script: flutter build apk --release
     artifacts:

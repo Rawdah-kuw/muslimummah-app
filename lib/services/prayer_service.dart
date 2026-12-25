@@ -89,15 +89,21 @@ class PrayerService {
       pos = await _position();
     } catch (_) {/* fall back to Kuwait */}
 
+    // Ask for the phone's own date: without one the service may still be on
+    // yesterday just after midnight.
+    final n = DateTime.now();
+    final day =
+        '${n.day.toString().padLeft(2, '0')}-${n.month.toString().padLeft(2, '0')}-${n.year}';
     final Uri url;
     if (pos != null) {
       // Two decimals (about 1 km) is enough for prayer times and keeps the
-      // exact location on the phone.
+      // exact location on the phone. No method is named, so the service uses
+      // the one followed in that country (Kuwait's in Kuwait, and so on).
       url = Uri.parse(
-          'https://api.aladhan.com/v1/timings?latitude=${pos.latitude.toStringAsFixed(2)}&longitude=${pos.longitude.toStringAsFixed(2)}&method=3');
+          'https://api.aladhan.com/v1/timings/$day?latitude=${pos.latitude.toStringAsFixed(2)}&longitude=${pos.longitude.toStringAsFixed(2)}');
     } else {
       url = Uri.parse(
-          'https://api.aladhan.com/v1/timingsByCity?city=$_city&country=$_country&method=$_method');
+          'https://api.aladhan.com/v1/timingsByCity/$day?city=$_city&country=$_country&method=$_method');
     }
     final resp = await http.get(url).timeout(const Duration(seconds: 20));
     if (resp.statusCode != 200) {
@@ -149,7 +155,8 @@ class PrayerService {
 
   static String _dateKey() {
     final n = DateTime.now();
-    return '${n.year}-${n.month}-${n.day}';
+    // "b" drops times saved by versions that used one method everywhere.
+    return '${n.year}-${n.month}-${n.day}b';
   }
 
   /// Minutes-since-midnight for an "HH:MM" string.

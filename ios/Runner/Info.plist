@@ -46,11 +46,11 @@
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>يُستخدم موقعك لتحديد اتجاه القبلة فقط، ولا يُخزَّن ولا يُشارَك.</string>
+	<string>يُستخدم موقعك التقريبي لحساب مواقيت الصلاة في مدينتك، ويُرسل لخدمة المواقيت لهذا الغرض فقط.</string>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
-	<string>يُستخدم موقعك لتحديد اتجاه القبلة فقط، ولا يُخزَّن ولا يُشارَك.</string>
+	<string>يُستخدم موقعك التقريبي لحساب مواقيت الصلاة في مدينتك، ويُرسل لخدمة المواقيت لهذا الغرض فقط.</string>
 	<key>NSLocationAlwaysUsageDescription</key>
-	<string>يُستخدم موقعك لتحديد اتجاه القبلة فقط، ولا يُخزَّن ولا يُشارَك.</string>
+	<string>يُستخدم موقعك التقريبي لحساب مواقيت الصلاة في مدينتك، ويُرسل لخدمة المواقيت لهذا الغرض فقط.</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 </dict>

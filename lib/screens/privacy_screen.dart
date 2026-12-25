@@ -23,6 +23,11 @@ class PrivacyScreen extends StatelessWidget {
             'يُحفظ تقدّمك في المنهج واختيارك للّغة والوضع الليلي على جهازك فقط (تخزين محلي)، ولا يُرسل إلى أي خادم.',
             'Your curriculum progress, language choice, and dark-mode preference are saved only on your device (local storage) and are never sent to any server.',
           )),
+          _h(tr('الموقع الجغرافي', 'Location')),
+          _p(tr(
+            'إذا سمحت بذلك، يُرسل موقعك التقريبي إلى خدمة Aladhan لحساب مواقيت الصلاة في مدينتك. لا نحفظه لدينا ولا نربطه بهويتك. وإذا لم تسمح، تظهر مواقيت مدينة الكويت.',
+            'If you allow it, your approximate location is sent to the Aladhan service to calculate prayer times for your city. We do not store it or link it to your identity. If you do not allow it, Kuwait City times are shown.',
+          )),
           _h(tr('المحتوى الخارجي', 'External content')),
           _p(tr(
             'عند فتح كتاب أو مقطع، قد يتصل التطبيق بموقعنا muslimummah.app أو بخدمات مثل يوتيوب وإنستغرام لعرض المحتوى. تخضع تلك الخدمات لسياساتها الخاصة.',

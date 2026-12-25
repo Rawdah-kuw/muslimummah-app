@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        case: [right, wrong-store-password, wrong-key-password, wrong-alias]
+        case: [heap-4g, wrong-alias, empty-key-password, empty-all]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -26,7 +26,8 @@ jobs:
         run: |
           keytool -genkeypair -keystore $RUNNER_TEMP/t.keystore -storetype JKS -storepass test1234 -keypass test5678 -alias demo -keyalg RSA -keysize 2048 -validity 30 -dname CN=test
           S=test1234; K=test5678; A=demo
-          case "${{ matrix.case }}" in wrong-store-password) S=nope1234;; wrong-key-password) K=nope1234;; wrong-alias) A=nope;; esac
-          printf 'storePassword=%s\nkeyPassword=%s\nkeyAlias=%s\nstoreFile=%s\n' $S $K $A $RUNNER_TEMP/t.keystore > android/key.properties
+          case "${{ matrix.case }}" in wrong-store-password) S=nope1234;; wrong-key-password) K=nope1234;; wrong-alias) A=nope;; empty-key-password) K=;; empty-all) S=; K=; A=;; esac
+          if [ ${{ matrix.case }} = heap-4g ]; then sed -i 's/-Xmx8G/-Xmx4G/' android/gradle.properties; fi
+          printf 'storePassword=%s\nkeyPassword=%s\nkeyAlias=%s\nstoreFile=%s\n' "$S" "$K" "$A" $RUNNER_TEMP/t.keystore > android/key.properties
       - run: flutter pub get
       - run: flutter build appbundle --release

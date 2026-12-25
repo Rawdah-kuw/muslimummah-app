@@ -5,6 +5,7 @@ import '../data/content.dart';
 import '../models/models.dart';
 import '../theme.dart';
 import '../services/adhkar_image.dart';
+import '../widgets/quran_text.dart';
 
 class AdhkarScreen extends StatelessWidget {
   final int initialTab;
@@ -73,7 +74,6 @@ class _AdhkarPagerState extends State<_AdhkarPager> {
   Widget build(BuildContext context) {
     final ar = AppState.I.lang != 'en';
     final total = widget.items.length;
-    final onSurface = Theme.of(context).colorScheme.onSurface;
     return Column(
       children: [
         Padding(
@@ -84,7 +84,7 @@ class _AdhkarPagerState extends State<_AdhkarPager> {
                 : '👆 Tap to count · swipe or use the arrow for the next',
             textAlign: TextAlign.center,
             style: TextStyle(
-                fontSize: 12.5, color: onSurface.withValues(alpha: 0.55)),
+                fontSize: 12.5, color: softText(context, 0.55)),
           ),
         ),
         Expanded(
@@ -108,7 +108,7 @@ class _AdhkarPagerState extends State<_AdhkarPager> {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               _NavArrow(
-                icon: ar ? Icons.chevron_right : Icons.chevron_left,
+                icon: Icons.chevron_left,
                 filled: false,
                 onTap: _page > 0 ? () => _go(_page - 1) : null,
               ),
@@ -119,10 +119,10 @@ class _AdhkarPagerState extends State<_AdhkarPager> {
                     style: TextStyle(
                         fontSize: 14,
                         fontWeight: FontWeight.w700,
-                        color: onSurface.withValues(alpha: 0.55))),
+                        color: softText(context, 0.55))),
               ),
               _NavArrow(
-                icon: ar ? Icons.chevron_left : Icons.chevron_right,
+                icon: Icons.chevron_right,
                 filled: true,
                 onTap: _page < total - 1 ? () => _go(_page + 1) : null,
               ),
@@ -134,7 +134,7 @@ class _AdhkarPagerState extends State<_AdhkarPager> {
   }
 }
 
-/// A round navigation arrow. `filled` = the prominent "next" button.
+/// A round navigation arrow (chevrons flip by themselves in Arabic). `filled` = the prominent "next" button.
 class _NavArrow extends StatelessWidget {
   final IconData icon;
   final bool filled;
@@ -197,7 +197,6 @@ class _DhikrCardState extends State<_DhikrCard> {
     final complete = countable && _done >= d.count;
     final benefit = english && d.noteEn.isNotEmpty ? d.noteEn : d.note;
     final src = english && d.sourceEn.isNotEmpty ? d.sourceEn : d.source;
-    final onSurface = Theme.of(context).colorScheme.onSurface;
     final counterLabel = _done == 0
         ? '${d.count}×'
         : (complete ? '✓ ${d.count}' : '$_done / ${d.count}');
@@ -225,7 +224,7 @@ class _DhikrCardState extends State<_DhikrCard> {
                       style: TextStyle(
                           fontSize: 13,
                           fontWeight: FontWeight.w600,
-                          color: onSurface.withValues(alpha: 0.4))),
+                          color: softText(context, 0.4))),
                   const Spacer(),
                   if (countable)
                     Container(
@@ -256,21 +255,24 @@ class _DhikrCardState extends State<_DhikrCard> {
                         fontSize: 18,
                         height: 1.9,
                         fontFamily: 'Amiri',
-                        color: onSurface.withValues(alpha: 0.7))),
+                        color: softText(context, 0.7))),
                 if (english && d.prefixEn.isNotEmpty)
                   Text(d.prefixEn,
                       textAlign: TextAlign.center,
                       style: TextStyle(
                           fontSize: 12.5,
                           fontStyle: FontStyle.italic,
-                          color: onSurface.withValues(alpha: 0.6))),
+                          color: softText(context, 0.6))),
                 const SizedBox(height: 4),
               ],
               // Dhikr text — centred, matching the website.
-              Text(d.ar,
+              Text.rich(
+                  quranSpan(
+                      d.ar,
+                      const TextStyle(
+                          fontSize: 22, height: 2.1, fontFamily: 'Amiri')),
                   textAlign: TextAlign.center,
-                  style: const TextStyle(
-                      fontSize: 22, height: 2.1, fontFamily: 'Amiri')),
+                  textDirection: TextDirection.rtl),
               if (english && d.en.isNotEmpty) ...[
                 const SizedBox(height: 10),
                 Text(d.en,
@@ -280,7 +282,7 @@ class _DhikrCardState extends State<_DhikrCard> {
                         fontSize: 15,
                         height: 1.55,
                         fontStyle: FontStyle.italic,
-                        color: onSurface.withValues(alpha: 0.82))),
+                        color: softText(context, 0.82))),
               ],
               if (src.isNotEmpty || benefit.isNotEmpty) ...[
                 const SizedBox(height: 10),
@@ -294,7 +296,7 @@ class _DhikrCardState extends State<_DhikrCard> {
                       textAlign: TextAlign.center,
                       style: TextStyle(
                           fontSize: 12,
-                          color: onSurface.withValues(alpha: 0.55))),
+                          color: softText(context, 0.55))),
               ],
               const SizedBox(height: 14),
               // Share-as-image button, centred, like the website.

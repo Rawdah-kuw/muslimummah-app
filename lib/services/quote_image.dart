@@ -73,7 +73,7 @@ class QuoteImage {
           ..color = _sage.withValues(alpha: 0.5));
 
     const cx = s / 2;
-    const maxW = s - 324;
+    const maxW = s - 384;
 
     // Opening quotation mark.
     _draw(canvas, '❝',

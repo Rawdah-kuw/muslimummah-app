@@ -45,10 +45,7 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
             tr('فعّل التذكيرات اليومية التي تريدها، واختر وقت كل منها.',
                 'Turn on the daily reminders you want, and pick a time for each.'),
             style: TextStyle(
-                color: Theme.of(context)
-                    .colorScheme
-                    .onSurface
-                    .withValues(alpha: 0.65)),
+                color: softText(context, 0.65)),
           ),
           const SizedBox(height: 10),
           OutlinedButton.icon(

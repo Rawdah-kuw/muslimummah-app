@@ -6,6 +6,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 import '../app_state.dart';
 import '../models/models.dart';
+import '../widgets/quran_text.dart';
 
 /// Renders a single dhikr as a 1080×1080 shareable card (cream background,
 /// matching the wird card), then opens the native share sheet. In English mode
@@ -59,7 +60,7 @@ class AdhkarImage {
           ..color = const Color(0xFFD7E4DD));
 
     const cx = s / 2;
-    const maxW = s - 340;
+    const maxW = s - 384;
     final prefix = ar ? d.prefix : (d.prefixEn.isNotEmpty ? d.prefixEn : '');
     final en = (!ar && d.en.isNotEmpty) ? d.en : '';
     final src = ar ? d.source : (d.sourceEn.isNotEmpty ? d.sourceEn : d.source);
@@ -172,8 +173,16 @@ class AdhkarImage {
           fontSize: fontSize,
           fontWeight: weight,
           fontFamily: family,
-          height: height))
-      ..addText(text);
+          height: height));
+    for (final r in waqfRuns(text)) {
+      if (r.waqf) {
+        pb.pushStyle(ui.TextStyle(fontFamily: 'WaqfMarks'));
+        pb.addText(r.text);
+        pb.pop();
+      } else {
+        pb.addText(r.text);
+      }
+    }
     return pb.build()..layout(ui.ParagraphConstraints(width: maxWidth));
   }
 

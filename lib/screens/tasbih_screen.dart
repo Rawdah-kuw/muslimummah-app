@@ -145,10 +145,7 @@ class _TasbihScreenState extends State<TasbihScreen> {
                             style: TextStyle(
                                 color: reached
                                     ? Colors.white70
-                                    : Theme.of(context)
-                                        .colorScheme
-                                        .onSurface
-                                        .withValues(alpha: 0.5))),
+                                    : softText(context, 0.5))),
                       ],
                     ),
                   ),

@@ -66,7 +66,9 @@ class _LibraryScreenState extends State<LibraryScreen> {
             ),
           ),
         ),
-        const _LibraryNotice(),
+        // Not const: it must rebuild when the language is switched.
+        // ignore: prefer_const_constructors
+        _LibraryNotice(),
         SizedBox(
           height: 48,
           child: ListView(
@@ -147,16 +149,15 @@ class _BookTile extends StatelessWidget {
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
                             fontSize: 12.5,
-                            color: Theme.of(context)
-                                .colorScheme
-                                .onSurface
-                                .withValues(alpha: 0.6))),
+                            color: softText(context, 0.6))),
                     const SizedBox(height: 6),
                     Wrap(
                       spacing: 6,
+                      runSpacing: 6,
                       children: [
-                        _tag('${book.pages} ${tr('صفحة', 'pp')}'),
-                        _tag(book.size),
+                        _tag(tr(arCount(book.pages, 'صفحة', 'صفحتان', 'صفحات'),
+                            '${book.pages} pp')),
+                        _tag('\u200e${book.size}\u200e'),
                         if (book.bilingual) _tag(tr('عربي/إنجليزي', 'AR/EN')),
                       ],
                     ),

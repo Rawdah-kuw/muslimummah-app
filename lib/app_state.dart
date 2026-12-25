@@ -40,3 +40,10 @@ class AppState extends ChangeNotifier {
 
 /// Inline bilingual string helper: tr('عربي', 'English').
 String tr(String ar, String en) => AppState.I.lang == 'ar' ? ar : en;
+
+/// Arabic counted nouns: 2 → قائمتان, 3–10 → قوائم, 11+ → قائمة.
+String arCount(int n, String one, String two, String few) {
+  if (n == 2) return two;
+  final r = n % 100;
+  return '$n ${r >= 3 && r <= 10 ? few : one}';
+}

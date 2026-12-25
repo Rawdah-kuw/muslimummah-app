@@ -45,10 +45,7 @@ class BookDetailScreen extends StatelessWidget {
           Text(AppState.I.loc(book.author),
               style: TextStyle(
                   fontSize: 14,
-                  color: Theme.of(context)
-                      .colorScheme
-                      .onSurface
-                      .withValues(alpha: 0.7))),
+                  color: softText(context, 0.7))),
           const SizedBox(height: 14),
           Wrap(spacing: 8, runSpacing: 8, children: [
             _meta('${book.pages} ${tr('صفحة', 'pages')}'),

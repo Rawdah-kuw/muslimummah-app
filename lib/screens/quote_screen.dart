@@ -62,7 +62,8 @@ class _QuoteScreenState extends State<QuoteScreen> {
         elevation: 0,
         // The global AppBar theme forces a dark-green title colour, which is
         // invisible on this dark-green screen — override it to a light cream.
-        titleTextStyle: const TextStyle(
+        titleTextStyle: TextStyle(
+          fontFamily: ar ? 'Tajawal' : null,
           fontSize: 19,
           fontWeight: FontWeight.w700,
           color: AppColors.pearl50,

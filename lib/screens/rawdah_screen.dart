@@ -155,10 +155,7 @@ class _RawdahScreenState extends State<RawdahScreen> {
                                     'All times are Kuwait time (GMT+3)'),
                             style: TextStyle(
                                 fontSize: 11.5,
-                                color: Theme.of(context)
-                                    .colorScheme
-                                    .onSurface
-                                    .withValues(alpha: 0.6)),
+                                color: softText(context, 0.6)),
                           ),
                         ),
                       ],
@@ -301,10 +298,7 @@ class _LessonCard extends StatelessWidget {
                 const SizedBox(width: 6),
                 Text('— ${RawdahService.fmtDate(l.lessonDate)}',
                     style: TextStyle(
-                        color: Theme.of(context)
-                            .colorScheme
-                            .onSurface
-                            .withValues(alpha: 0.5))),
+                        color: softText(context, 0.5))),
               ],
               if (l.isRecurring) ...[
                 const SizedBox(width: 6),
@@ -383,7 +377,7 @@ class _LessonCard extends StatelessWidget {
 
     if (l.instagram.isNotEmpty) {
       buttons.add(_outlined(context, Icons.camera_alt_outlined,
-          '@${l.instagram}', 'https://instagram.com/${l.instagram}'));
+          '\u200e@${l.instagram}', 'https://instagram.com/${l.instagram}'));
     }
     final wa = RawdahService.waNumber(l.phone);
     if (wa != null) {

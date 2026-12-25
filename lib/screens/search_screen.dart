@@ -139,10 +139,7 @@ class _AskTabState extends State<_AskTab> {
                   'AI-written guidance drawn from the books — not a fatwa. (Beta)'),
               style: TextStyle(
                   fontSize: 12,
-                  color: Theme.of(context)
-                      .colorScheme
-                      .onSurface
-                      .withValues(alpha: 0.6)),
+                  color: softText(context, 0.6)),
             ),
           ),
         ]),

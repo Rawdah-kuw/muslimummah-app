@@ -27,10 +27,7 @@ class _BookmarksScreenState extends State<BookmarksScreen> {
                       'No saved books yet. Tap the bookmark icon on any book.'),
                   textAlign: TextAlign.center,
                   style: TextStyle(
-                      color: Theme.of(context)
-                          .colorScheme
-                          .onSurface
-                          .withValues(alpha: 0.6)),
+                      color: softText(context, 0.6)),
                 ),
               ),
             )

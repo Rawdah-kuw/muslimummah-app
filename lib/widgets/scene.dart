@@ -9,9 +9,9 @@ class CardScene {
   const CardScene(this.colors, this.dark);
 
   Color get onColor => dark ? AppColors.pearl50 : AppColors.pine900;
-  Color get subColor => dark
-      ? AppColors.pearl50.withValues(alpha: 0.82)
-      : AppColors.pine800.withValues(alpha: 0.7);
+  // Solid, for the same reason as softText.
+  Color get subColor => Color.lerp(Color.lerp(colors.first, colors.last, 0.5),
+      dark ? AppColors.pearl50 : AppColors.pine800, dark ? 0.82 : 0.75)!;
   Color get ringColor => dark
       ? AppColors.pearl50.withValues(alpha: 0.11)
       : AppColors.pine800.withValues(alpha: 0.07);

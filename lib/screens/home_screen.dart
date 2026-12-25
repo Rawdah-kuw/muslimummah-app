@@ -89,10 +89,7 @@ class HomeScreen extends StatelessWidget {
             tr('وقل ربِّ زدني علمًا', 'And say: My Lord, increase me in knowledge'),
             style: TextStyle(
                 fontStyle: FontStyle.italic,
-                color: Theme.of(context)
-                    .colorScheme
-                    .onSurface
-                    .withValues(alpha: 0.5)),
+                color: softText(context, 0.5)),
           ),
         ),
       ],
@@ -139,9 +136,9 @@ class HomeScreen extends StatelessWidget {
               ],
             ),
           ),
-          Icon(Icons.chevron_left,
+          Icon(Icons.chevron_right, // flips by itself in Arabic
               color:
-                  Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.4)),
+                  softText(context, 0.4)),
         ]),
       ),
     );
@@ -195,10 +192,7 @@ class HomeScreen extends StatelessWidget {
                   fontSize: 16,
                   height: 1.6,
                   fontWeight: FontWeight.w500,
-                  color: Theme.of(context)
-                      .colorScheme
-                      .onSurface
-                      .withValues(alpha: 0.9))),
+                  color: softText(context, 0.9))),
         const SizedBox(height: 8),
         Align(
           alignment: AlignmentDirectional.centerEnd,
@@ -206,7 +200,7 @@ class HomeScreen extends StatelessWidget {
               style: TextStyle(
                   fontSize: 12.5,
                   color:
-                      Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.6))),
+                      softText(context, 0.6))),
         ),
       ]),
     );
@@ -271,7 +265,7 @@ class HomeScreen extends StatelessWidget {
     final id = Prefs.lastBook();
     final book = id < 0 ? null : ContentRepo.bookById(id);
     if (book == null) return const SizedBox.shrink();
-    return Column(children: [
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
       _label(tr('تابع القراءة', 'Continue reading')),
       GestureDetector(
         onTap: () => _push(context, BookDetailScreen(book: book)),
@@ -312,10 +306,7 @@ class HomeScreen extends StatelessWidget {
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
                           fontSize: 12,
-                          color: Theme.of(context)
-                              .colorScheme
-                              .onSurface
-                              .withValues(alpha: 0.6))),
+                          color: softText(context, 0.6))),
                 ],
               ),
             ),
@@ -451,12 +442,15 @@ class _PrayerMiniState extends State<_PrayerMini> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     if (next != null)
-                      Text(
+                      FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
                         '${tr('الصلاة القادمة', 'Next')}: ${tr(PrayerData.labelAr[next.key]!, PrayerData.labelEn[next.key]!)} — ${PrayerData.time12(next.value, AppState.I.lang == 'ar')}',
                         style: const TextStyle(
                             color: AppColors.pearl50,
                             fontSize: 15,
                             fontWeight: FontWeight.w800),
+                      ),
                       ),
                     const SizedBox(height: 2),
                     Text(

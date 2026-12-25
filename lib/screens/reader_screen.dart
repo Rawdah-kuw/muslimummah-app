@@ -172,10 +172,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                   'Saved for offline reading afterwards.'),
               style: TextStyle(
                   fontSize: 12,
-                  color: Theme.of(context)
-                      .colorScheme
-                      .onSurface
-                      .withValues(alpha: 0.6)),
+                  color: softText(context, 0.6)),
             ),
           ],
         ),

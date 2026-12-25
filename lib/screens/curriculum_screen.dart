@@ -54,7 +54,7 @@ class CurriculumScreen extends StatelessWidget {
                               color: scene.onColor)),
                       const SizedBox(height: 4),
                       Text(
-                          tr('$count قائمة',
+                          tr(arCount(count, 'قائمة', 'قائمتان', 'قوائم'),
                               '$count playlist${count == 1 ? '' : 's'}'),
                           style:
                               TextStyle(fontSize: 12.5, color: scene.subColor)),

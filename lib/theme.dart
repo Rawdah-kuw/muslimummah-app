@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'app_state.dart';
 
@@ -35,7 +36,37 @@ class AppColors {
   static const menBadge = Color(0xFF5A7A8A);
 }
 
+/// Text in a softer shade of the normal colour. Solid on purpose: joined Arabic
+/// letters overlap, so see-through text shows dark lines where they meet.
+Color softText(BuildContext context, double strength) {
+  final t = Theme.of(context);
+  return Color.alphaBlend(t.colorScheme.onSurface.withValues(alpha: strength),
+      t.scaffoldBackgroundColor);
+}
+
 class AppTheme {
+  /// Letter spacing pulls joined Arabic letters apart, so Arabic gets none.
+  static TextTheme _unspaced(TextTheme t) {
+    TextStyle? z(TextStyle? s) => s?.copyWith(letterSpacing: 0);
+    return TextTheme(
+      displayLarge: z(t.displayLarge),
+      displayMedium: z(t.displayMedium),
+      displaySmall: z(t.displaySmall),
+      headlineLarge: z(t.headlineLarge),
+      headlineMedium: z(t.headlineMedium),
+      headlineSmall: z(t.headlineSmall),
+      titleLarge: z(t.titleLarge),
+      titleMedium: z(t.titleMedium),
+      titleSmall: z(t.titleSmall),
+      bodyLarge: z(t.bodyLarge),
+      bodyMedium: z(t.bodyMedium),
+      bodySmall: z(t.bodySmall),
+      labelLarge: z(t.labelLarge),
+      labelMedium: z(t.labelMedium),
+      labelSmall: z(t.labelSmall),
+    );
+  }
+
   static ThemeData light() {
     const seed = AppColors.pine800;
     final scheme = ColorScheme.fromSeed(
@@ -64,12 +95,22 @@ class AppTheme {
   static ThemeData _base(ColorScheme scheme, Color bg, Color text) {
     final dark = scheme.brightness == Brightness.dark;
     final ar = AppState.I.lang == 'ar';
+    final family = ar ? 'Tajawal' : null;
+    // The platform matters: without it the styles name Android's font, which an
+    // iPhone does not have.
+    final texts = Typography.material2021(platform: defaultTargetPlatform)
+        .black
+        .apply(
+          fontFamily: family,
+          bodyColor: text,
+          displayColor: dark ? AppColors.darkHeading : AppColors.pine800,
+        );
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
       // Arabic → Tajawal; English → clean default sans, with Tajawal as a
       // fallback so any Arabic glyphs still render well.
-      fontFamily: ar ? 'Tajawal' : null,
+      fontFamily: family,
       fontFamilyFallback: ar ? null : const ['Tajawal'],
       scaffoldBackgroundColor: bg,
       appBarTheme: AppBarTheme(
@@ -78,6 +119,7 @@ class AppTheme {
         elevation: 0,
         centerTitle: true,
         titleTextStyle: TextStyle(
+          fontFamily: family,
           fontSize: 19,
           fontWeight: FontWeight.w700,
           color: dark ? AppColors.darkHeading : AppColors.pine800,
@@ -107,16 +149,17 @@ class AppTheme {
       chipTheme: ChipThemeData(
         backgroundColor: dark ? const Color(0xFF1F2E25) : AppColors.sage100,
         selectedColor: AppColors.sage600,
-        labelStyle: TextStyle(color: text),
+        checkmarkColor: Colors.white,
+        labelStyle: TextStyle(
+            fontFamily: family,
+            color: WidgetStateColor.resolveWith((s) =>
+                s.contains(WidgetState.selected) ? Colors.white : text)),
         side: BorderSide(color: AppColors.sage300.withValues(alpha: 0.6)),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(20),
         ),
       ),
-      textTheme: Typography.material2021().black.apply(
-            bodyColor: text,
-            displayColor: dark ? AppColors.darkHeading : AppColors.pine800,
-          ),
+      textTheme: ar ? _unspaced(texts) : texts,
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: dark ? const Color(0xFF16211B) : Colors.white,
         indicatorColor: AppColors.sage100,

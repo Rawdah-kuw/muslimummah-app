@@ -179,10 +179,7 @@ class _QiblaScreenState extends State<QiblaScreen> {
           textAlign: TextAlign.center,
           style: TextStyle(
               fontSize: 12.5,
-              color: Theme.of(context)
-                  .colorScheme
-                  .onSurface
-                  .withValues(alpha: 0.6)),
+              color: softText(context, 0.6)),
         ),
         Expanded(
           child: Center(
@@ -231,10 +228,7 @@ class _QiblaScreenState extends State<QiblaScreen> {
             textAlign: TextAlign.center,
             style: TextStyle(
                 fontSize: 11.5,
-                color: Theme.of(context)
-                    .colorScheme
-                    .onSurface
-                    .withValues(alpha: 0.5)),
+                color: softText(context, 0.5)),
           ),
         ),
       ],

@@ -130,10 +130,7 @@ class EntryCard extends StatelessWidget {
                     Text(subtitle,
                         style: TextStyle(
                             fontSize: 13,
-                            color: Theme.of(context)
-                                .colorScheme
-                                .onSurface
-                                .withValues(alpha: 0.65))),
+                            color: softText(context, 0.65))),
                   ],
                 ),
               ),

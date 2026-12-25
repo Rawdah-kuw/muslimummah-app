@@ -74,10 +74,7 @@ class _PrayerScreenState extends State<PrayerScreen> {
                   '${d.city} · ${tr('بتوقيت الكويت', 'Kuwait time')}',
                   style: TextStyle(
                       fontSize: 12,
-                      color: Theme.of(context)
-                          .colorScheme
-                          .onSurface
-                          .withValues(alpha: 0.55)),
+                      color: softText(context, 0.55)),
                 ),
               ),
             ],

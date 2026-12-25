@@ -30,6 +30,20 @@ workflows:
           /usr/libexec/PlistBuddy -c "Set :MinimumOSVersion 15.0" ios/Flutter/AppFrameworkInfo.plist || true
           sed -i '' "s/^# *platform :ios.*/platform :ios, '15.0'/" ios/Podfile
           sed -i '' "s/^platform :ios.*/platform :ios, '15.0'/" ios/Podfile
+          # Plugins declare their own older minimums (9.0, 12.0); current Xcode refuses
+          # anything below 15.0, so raise every pod to match the app.
+          python3 - <<'PY'
+          p = 'ios/Podfile'
+          s = open(p, encoding='utf-8').read()
+          hook = '    flutter_additional_ios_build_settings(target)\n'
+          assert s.count(hook) == 1, 'Podfile template changed'
+          s = s.replace(hook, hook +
+                        '    target.build_configurations.each do |config|\n'
+                        "      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'\n"
+                        '    end\n')
+          open(p, 'w', encoding='utf-8').write(s)
+          print('Podfile patched')
+          PY
           # iPhone only for now: iPad support would need its own screenshots.
           sed -i '' 's/TARGETED_DEVICE_FAMILY = "1,2";/TARGETED_DEVICE_FAMILY = "1";/g' ios/Runner.xcodeproj/project.pbxproj
           # Restore the pearl app icons.

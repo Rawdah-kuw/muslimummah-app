@@ -61,7 +61,7 @@ class HomeScreen extends StatelessWidget {
               child: _foundation(
                   Scenes.curCard,
                   tr('المنهج', 'Curriculum'),
-                  tr('${ContentRepo.playlists.length} قائمة · ٩ علوم',
+                  tr('${ContentRepo.playlists.length} قائمة · 9 علوم',
                       '${ContentRepo.playlists.length} lists · 9 sciences'),
                   () => onTab(2))),
         ]),

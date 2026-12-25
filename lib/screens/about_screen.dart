@@ -61,7 +61,7 @@ const _stations = <_Station>[
       Icons.nightlight_round,
       'الوداع',
       'Farewell',
-      'رحيلٌ عن ٢١ عامًا',
+      'رحيلٌ عن 21 عامًا',
       'Departing at 21',
       'توفّاه الله قبل أن يكتمل المشروع، عن عمرٍ ناهز الواحد والعشرين عامًا، رحمه الله.',
       'Allah took him before the project was complete, at around twenty-one years of age, may Allah have mercy on him.',

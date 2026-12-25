@@ -106,9 +106,7 @@ class ScheduleImage {
       d = DateTime.utc(now.year, now.month, now.day)
           .add(Duration(days: (i - now.weekday % 7 + 7) % 7));
     }
-    const ar = '٠١٢٣٤٥٦٧٨٩';
-    final n = '${d.day}'.split('').map((x) => ar[int.parse(x)]).join();
-    return '$n ${_months[d.month - 1]}';
+    return '${d.day} ${_months[d.month - 1]}';
   }
 
   static void _header(Canvas c, String day, String date) {

@@ -226,7 +226,7 @@ class _QiblaScreenState extends State<QiblaScreen> {
         Padding(
           padding: const EdgeInsets.only(bottom: 24, left: 24, right: 24),
           child: Text(
-            tr('بوصلة مغناطيسية — قد تتأثّر بالمعادن. للمعايرة حرّك الجهاز على شكل رقم ٨.',
+            tr('بوصلة مغناطيسية — قد تتأثّر بالمعادن. للمعايرة حرّك الجهاز على شكل رقم 8.',
                 'Magnetic compass — may be affected by metal. To calibrate, move the device in a figure-8.'),
             textAlign: TextAlign.center,
             style: TextStyle(

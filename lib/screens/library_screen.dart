@@ -7,6 +7,7 @@ import '../services/prefs.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import 'book_detail_screen.dart';
+import 'bookmarks_screen.dart';
 
 class LibraryScreen extends StatefulWidget {
   const LibraryScreen({super.key});
@@ -46,6 +47,18 @@ class _LibraryScreenState extends State<LibraryScreen> {
               isDense: true,
               hintText: tr('ابحث بالعنوان أو المؤلف…', 'Search title or author…'),
               prefixIcon: const Icon(Icons.search, size: 20),
+              // The only way to the saved books, now that Tools has no tile for them.
+              suffixIcon: IconButton(
+                tooltip: tr('المحفوظات', 'Saved'),
+                icon: const Icon(Icons.bookmarks_outlined, size: 20),
+                onPressed: () async {
+                  await Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                          builder: (_) => const BookmarksScreen()));
+                  if (mounted) setState(() {});
+                },
+              ),
               filled: true,
               border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),

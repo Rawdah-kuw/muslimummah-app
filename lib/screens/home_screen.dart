@@ -14,7 +14,6 @@ import 'privacy_screen.dart';
 import 'prayer_screen.dart';
 import 'adhkar_screen.dart';
 import 'tasbih_screen.dart';
-import 'bookmarks_screen.dart';
 import 'notifications_screen.dart';
 import 'accounts_screen.dart';
 import 'book_detail_screen.dart';
@@ -72,8 +71,7 @@ class HomeScreen extends StatelessWidget {
         _foundation(
             Scenes.pine,
             tr('القرآن الكريم', 'The Holy Quran'),
-            tr('مصحف المدينة النبوية · يعمل بدون إنترنت',
-                'Madinah Mushaf · works offline'),
+            '',
             () => QuranScreen.open(context)),
         const SizedBox(height: 12),
         _foundation(
@@ -262,11 +260,13 @@ class HomeScreen extends StatelessWidget {
                             fontWeight: FontWeight.w800)),
                   ),
                 ),
-                const SizedBox(height: 3),
-                Text(subtitle,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: TextStyle(color: scene.subColor, fontSize: 11.5)),
+                if (subtitle.isNotEmpty) ...[
+                  const SizedBox(height: 3),
+                  Text(subtitle,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(color: scene.subColor, fontSize: 11.5)),
+                ],
               ],
             ),
           ),
@@ -378,14 +378,14 @@ class HomeScreen extends StatelessWidget {
       crossAxisSpacing: 10,
       childAspectRatio: 1.15,
       children: [
+        tile(tr('القرآن الكريم', 'Quran'), Scenes.pine,
+            () => QuranScreen.open(context)),
+        tile(tr('الأذكار', 'Adhkar'), Scenes.toolClay,
+            () => _push(context, AdhkarScreen(initialTab: _isMorning ? 0 : 1))),
         tile(tr('السبحة', 'Tasbih'), Scenes.toolSage,
             () => _push(context, const TasbihScreen())),
         tile(tr('ذكّرني', 'Remind me'), Scenes.toolSlate,
             () => _push(context, const NotificationsScreen())),
-        tile(tr('الأذكار', 'Adhkar'), Scenes.toolClay,
-            () => _push(context, AdhkarScreen(initialTab: _isMorning ? 0 : 1))),
-        tile(tr('المحفوظات', 'Saved'), Scenes.toolSand,
-            () => _push(context, const BookmarksScreen())),
         tile(tr('الخصوصية', 'Privacy'), Scenes.toolMoss,
             () => _push(context, const PrivacyScreen())),
         tile(tr('اقتباس اليوم', 'Quote'), Scenes.quote,

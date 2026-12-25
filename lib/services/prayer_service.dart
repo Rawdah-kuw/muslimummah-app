@@ -91,8 +91,10 @@ class PrayerService {
 
     final Uri url;
     if (pos != null) {
+      // Two decimals (about 1 km) is enough for prayer times and keeps the
+      // exact location on the phone.
       url = Uri.parse(
-          'https://api.aladhan.com/v1/timings?latitude=${pos.latitude}&longitude=${pos.longitude}&method=3');
+          'https://api.aladhan.com/v1/timings?latitude=${pos.latitude.toStringAsFixed(2)}&longitude=${pos.longitude.toStringAsFixed(2)}&method=3');
     } else {
       url = Uri.parse(
           'https://api.aladhan.com/v1/timingsByCity?city=$_city&country=$_country&method=$_method');

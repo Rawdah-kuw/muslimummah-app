@@ -19,6 +19,7 @@ import 'notifications_screen.dart';
 import 'accounts_screen.dart';
 import 'book_detail_screen.dart';
 import 'quote_screen.dart';
+import 'quran_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   final void Function(int) onTab;
@@ -41,6 +42,14 @@ class HomeScreen extends StatelessWidget {
       padding: const EdgeInsets.all(16),
       children: [
         _dedication(context, dark),
+        const SizedBox(height: 14),
+
+        _foundation(
+            Scenes.pine,
+            tr('القرآن الكريم', 'The Holy Quran'),
+            tr('مصحف المدينة النبوية · يعمل بدون إنترنت',
+                'Madinah Mushaf · works offline'),
+            () => QuranScreen.open(context)),
         const SizedBox(height: 14),
 
         _wird(context, w, dark),

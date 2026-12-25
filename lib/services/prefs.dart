@@ -63,6 +63,12 @@ class Prefs {
   static int tasbihTotal() => _p.getInt('mu_tasbih_total') ?? 0;
   static Future<void> setTasbihTotal(int n) => _p.setInt('mu_tasbih_total', n);
 
+  // Mushaf: last page read, and whether the app was closed inside it.
+  static int quranPage() => _p.getInt('mu_quran_page') ?? 1;
+  static Future<void> setQuranPage(int n) => _p.setInt('mu_quran_page', n);
+  static bool quranOpen() => _p.getBool('mu_quran_open') ?? false;
+  static Future<void> setQuranOpen(bool on) => _p.setBool('mu_quran_open', on);
+
   // Last opened book (for "continue reading").
   static int lastBook() => _p.getInt('mu_last_book') ?? -1;
   static Future<void> setLastBook(int id) => _p.setInt('mu_last_book', id);

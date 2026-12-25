@@ -5,6 +5,8 @@ import '../screens/library_screen.dart';
 import '../screens/curriculum_screen.dart';
 import '../screens/search_screen.dart';
 import '../screens/rawdah_screen.dart';
+import '../screens/quran_screen.dart';
+import '../services/prefs.dart';
 
 class RootNav extends StatefulWidget {
   const RootNav({super.key});
@@ -14,6 +16,17 @@ class RootNav extends StatefulWidget {
 
 class _RootNavState extends State<RootNav> {
   int _index = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    // Closed while reading the mushaf → reopen on the same page.
+    if (Prefs.quranOpen()) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) QuranScreen.open(context);
+      });
+    }
+  }
 
   void _goTab(int i) => setState(() => _index = i);
 

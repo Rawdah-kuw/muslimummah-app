@@ -1,0 +1,145 @@
+/// Surah and juz start pages in the Madinah Mushaf (604 pages, Hafs), copied
+/// from the website's lib/quranIndex.js. Navigation only: the Quran text itself
+/// is never typed here, it is shown as the King Fahd Complex's own page images.
+class Surah {
+  final int n;
+  final String ar;
+  final String en;
+  final int ayahs;
+  final int page;
+  const Surah(this.n, this.ar, this.en, this.ayahs, this.page);
+}
+
+class QuranIndex {
+  static const pageCount = 604;
+
+  static String asset(int page) =>
+      'assets/mushaf/hafs-1441/${page.toString().padLeft(3, '0')}.webp';
+
+  /// Last surah / juz that starts on or before [page].
+  static Surah surahAt(int page) => surahs.lastWhere((s) => s.page <= page);
+  static int juzAt(int page) => juzPages.where((p) => p <= page).length;
+
+  static const juzPages = [
+    1, 22, 42, 62, 82, 102, 121, 142, 162, 182,
+    201, 222, 242, 262, 282, 302, 322, 342, 362, 382,
+    402, 422, 442, 462, 482, 502, 522, 542, 562, 582,
+  ];
+
+  static const surahs = [
+    Surah(1, 'الفاتحة', 'Al-Fatihah', 7, 1),
+    Surah(2, 'البقرة', 'Al-Baqarah', 286, 2),
+    Surah(3, 'آل عمران', "Ali 'Imran", 200, 50),
+    Surah(4, 'النساء', 'An-Nisa', 176, 77),
+    Surah(5, 'المائدة', "Al-Ma'idah", 120, 106),
+    Surah(6, 'الأنعام', "Al-An'am", 165, 128),
+    Surah(7, 'الأعراف', "Al-A'raf", 206, 151),
+    Surah(8, 'الأنفال', 'Al-Anfal', 75, 177),
+    Surah(9, 'التوبة', 'At-Tawbah', 129, 187),
+    Surah(10, 'يونس', 'Yunus', 109, 208),
+    Surah(11, 'هود', 'Hud', 123, 221),
+    Surah(12, 'يوسف', 'Yusuf', 111, 235),
+    Surah(13, 'الرعد', "Ar-Ra'd", 43, 249),
+    Surah(14, 'إبراهيم', 'Ibrahim', 52, 255),
+    Surah(15, 'الحجر', 'Al-Hijr', 99, 262),
+    Surah(16, 'النحل', 'An-Nahl', 128, 267),
+    Surah(17, 'الإسراء', 'Al-Isra', 111, 282),
+    Surah(18, 'الكهف', 'Al-Kahf', 110, 293),
+    Surah(19, 'مريم', 'Maryam', 98, 305),
+    Surah(20, 'طه', 'Ta-Ha', 135, 312),
+    Surah(21, 'الأنبياء', 'Al-Anbiya', 112, 322),
+    Surah(22, 'الحج', 'Al-Hajj', 78, 332),
+    Surah(23, 'المؤمنون', "Al-Mu'minun", 118, 342),
+    Surah(24, 'النور', 'An-Nur', 64, 350),
+    Surah(25, 'الفرقان', 'Al-Furqan', 77, 359),
+    Surah(26, 'الشعراء', "Ash-Shu'ara", 227, 367),
+    Surah(27, 'النمل', 'An-Naml', 93, 377),
+    Surah(28, 'القصص', 'Al-Qasas', 88, 385),
+    Surah(29, 'العنكبوت', "Al-'Ankabut", 69, 396),
+    Surah(30, 'الروم', 'Ar-Rum', 60, 404),
+    Surah(31, 'لقمان', 'Luqman', 34, 411),
+    Surah(32, 'السجدة', 'As-Sajdah', 30, 415),
+    Surah(33, 'الأحزاب', 'Al-Ahzab', 73, 418),
+    Surah(34, 'سبأ', 'Saba', 54, 428),
+    Surah(35, 'فاطر', 'Fatir', 45, 434),
+    Surah(36, 'يس', 'Ya-Sin', 83, 440),
+    Surah(37, 'الصافات', 'As-Saffat', 182, 446),
+    Surah(38, 'ص', 'Sad', 88, 453),
+    Surah(39, 'الزمر', 'Az-Zumar', 75, 458),
+    Surah(40, 'غافر', 'Ghafir', 85, 467),
+    Surah(41, 'فصلت', 'Fussilat', 54, 477),
+    Surah(42, 'الشورى', 'Ash-Shura', 53, 483),
+    Surah(43, 'الزخرف', 'Az-Zukhruf', 89, 489),
+    Surah(44, 'الدخان', 'Ad-Dukhan', 59, 496),
+    Surah(45, 'الجاثية', 'Al-Jathiyah', 37, 499),
+    Surah(46, 'الأحقاف', 'Al-Ahqaf', 35, 502),
+    Surah(47, 'محمد', 'Muhammad', 38, 507),
+    Surah(48, 'الفتح', 'Al-Fath', 29, 511),
+    Surah(49, 'الحجرات', 'Al-Hujurat', 18, 515),
+    Surah(50, 'ق', 'Qaf', 45, 518),
+    Surah(51, 'الذاريات', 'Adh-Dhariyat', 60, 520),
+    Surah(52, 'الطور', 'At-Tur', 49, 523),
+    Surah(53, 'النجم', 'An-Najm', 62, 526),
+    Surah(54, 'القمر', 'Al-Qamar', 55, 528),
+    Surah(55, 'الرحمن', 'Ar-Rahman', 78, 531),
+    Surah(56, 'الواقعة', "Al-Waqi'ah", 96, 534),
+    Surah(57, 'الحديد', 'Al-Hadid', 29, 537),
+    Surah(58, 'المجادلة', 'Al-Mujadila', 22, 542),
+    Surah(59, 'الحشر', 'Al-Hashr', 24, 545),
+    Surah(60, 'الممتحنة', 'Al-Mumtahanah', 13, 549),
+    Surah(61, 'الصف', 'As-Saf', 14, 551),
+    Surah(62, 'الجمعة', "Al-Jumu'ah", 11, 553),
+    Surah(63, 'المنافقون', 'Al-Munafiqun', 11, 554),
+    Surah(64, 'التغابن', 'At-Taghabun', 18, 556),
+    Surah(65, 'الطلاق', 'At-Talaq', 12, 558),
+    Surah(66, 'التحريم', 'At-Tahrim', 12, 560),
+    Surah(67, 'الملك', 'Al-Mulk', 30, 562),
+    Surah(68, 'القلم', 'Al-Qalam', 52, 564),
+    Surah(69, 'الحاقة', 'Al-Haqqah', 52, 566),
+    Surah(70, 'المعارج', "Al-Ma'arij", 44, 568),
+    Surah(71, 'نوح', 'Nuh', 28, 570),
+    Surah(72, 'الجن', 'Al-Jinn', 28, 572),
+    Surah(73, 'المزمل', 'Al-Muzzammil', 20, 574),
+    Surah(74, 'المدثر', 'Al-Muddaththir', 56, 575),
+    Surah(75, 'القيامة', 'Al-Qiyamah', 40, 577),
+    Surah(76, 'الإنسان', 'Al-Insan', 31, 578),
+    Surah(77, 'المرسلات', 'Al-Mursalat', 50, 580),
+    Surah(78, 'النبأ', 'An-Naba', 40, 582),
+    Surah(79, 'النازعات', "An-Nazi'at", 46, 583),
+    Surah(80, 'عبس', "'Abasa", 42, 585),
+    Surah(81, 'التكوير', 'At-Takwir', 29, 586),
+    Surah(82, 'الانفطار', 'Al-Infitar', 19, 587),
+    Surah(83, 'المطففين', 'Al-Mutaffifin', 36, 587),
+    Surah(84, 'الانشقاق', 'Al-Inshiqaq', 25, 589),
+    Surah(85, 'البروج', 'Al-Buruj', 22, 590),
+    Surah(86, 'الطارق', 'At-Tariq', 17, 591),
+    Surah(87, 'الأعلى', "Al-A'la", 19, 591),
+    Surah(88, 'الغاشية', 'Al-Ghashiyah', 26, 592),
+    Surah(89, 'الفجر', 'Al-Fajr', 30, 593),
+    Surah(90, 'البلد', 'Al-Balad', 20, 594),
+    Surah(91, 'الشمس', 'Ash-Shams', 15, 595),
+    Surah(92, 'الليل', 'Al-Layl', 21, 595),
+    Surah(93, 'الضحى', 'Ad-Duha', 11, 596),
+    Surah(94, 'الشرح', 'Ash-Sharh', 8, 596),
+    Surah(95, 'التين', 'At-Tin', 8, 597),
+    Surah(96, 'العلق', "Al-'Alaq", 19, 597),
+    Surah(97, 'القدر', 'Al-Qadr', 5, 598),
+    Surah(98, 'البينة', 'Al-Bayyinah', 8, 598),
+    Surah(99, 'الزلزلة', 'Az-Zalzalah', 8, 599),
+    Surah(100, 'العاديات', "Al-'Adiyat", 11, 599),
+    Surah(101, 'القارعة', "Al-Qari'ah", 11, 600),
+    Surah(102, 'التكاثر', 'At-Takathur', 8, 600),
+    Surah(103, 'العصر', "Al-'Asr", 3, 601),
+    Surah(104, 'الهمزة', 'Al-Humazah', 9, 601),
+    Surah(105, 'الفيل', 'Al-Fil', 5, 601),
+    Surah(106, 'قريش', 'Quraysh', 4, 602),
+    Surah(107, 'الماعون', "Al-Ma'un", 7, 602),
+    Surah(108, 'الكوثر', 'Al-Kawthar', 3, 602),
+    Surah(109, 'الكافرون', 'Al-Kafirun', 6, 603),
+    Surah(110, 'النصر', 'An-Nasr', 3, 603),
+    Surah(111, 'المسد', 'Al-Masad', 5, 603),
+    Surah(112, 'الإخلاص', 'Al-Ikhlas', 4, 604),
+    Surah(113, 'الفلق', 'Al-Falaq', 5, 604),
+    Surah(114, 'الناس', 'An-Nas', 6, 604),
+  ];
+}

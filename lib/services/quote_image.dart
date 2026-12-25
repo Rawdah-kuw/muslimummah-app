@@ -73,33 +73,38 @@ class QuoteImage {
           ..color = _sage.withValues(alpha: 0.5));
 
     const cx = s / 2;
-    const maxW = s - 284;
+    const maxW = s - 324;
 
     // Opening quotation mark.
     _draw(canvas, '❝',
-        cx: cx, top: 150, maxWidth: maxW, fontSize: 120,
+        cx: cx, top: 134, maxWidth: maxW, fontSize: 120,
         color: _sage.withValues(alpha: 0.55), rtl: false);
 
+    // The text and its attribution share the space between the quotation mark
+    // and the app name, so neither can run into the other (same as the site).
+    const top = 250.0, bottom = 794.0, attrH = 104.0;
+    const maxH = bottom - top - attrH;
+
     // Arabic — auto-fit.
-    var arSize = 92.0;
+    var arSize = 84.0;
     var arPara = _para(q.ar,
         fontSize: arSize, weight: FontWeight.w700, color: _pearl,
         family: 'Amiri', rtl: true, maxWidth: maxW, height: 1.75);
-    while (arPara.height > 470 && arSize > 30) {
-      arSize -= 4;
+    while (arPara.height > maxH && arSize > 30) {
+      arSize -= 2;
       arPara = _para(q.ar,
           fontSize: arSize, weight: FontWeight.w700, color: _pearl,
           family: 'Amiri', rtl: true, maxWidth: maxW, height: 1.75);
     }
 
     // English — a touch larger for readability.
-    var enSize = 62.0;
+    var enSize = 58.0;
     var enPara = _para(q.en,
         fontSize: enSize, weight: FontWeight.w500,
         color: _pearl.withValues(alpha: 0.88), family: null, rtl: false,
         maxWidth: maxW, height: 1.45);
-    while (enPara.height > 470 && enSize > 26) {
-      enSize -= 3;
+    while (enPara.height > maxH && enSize > 26) {
+      enSize -= 2;
       enPara = _para(q.en,
           fontSize: enSize, weight: FontWeight.w500,
           color: _pearl.withValues(alpha: 0.88), family: null, rtl: false,
@@ -114,7 +119,7 @@ class QuoteImage {
     if (hasAr) blockH += arPara.height;
     if (hasAr && hasEn) blockH += gap + 2 + gap;
     if (hasEn) blockH += enPara.height;
-    var y = ((250 + 720) / 2) - blockH / 2;
+    var y = top + (maxH - blockH) / 2;
     if (hasAr) {
       canvas.drawParagraph(arPara, Offset(cx - maxW / 2, y));
       y += arPara.height;
@@ -131,7 +136,7 @@ class QuoteImage {
       canvas.drawParagraph(enPara, Offset(cx - maxW / 2, y));
       y += enPara.height;
     }
-    y += 26;
+    y += 22;
 
     final ar = AppState.I.lang == 'ar';
     final book =
@@ -170,10 +175,10 @@ class QuoteImage {
     }
 
     _draw(canvas, ar ? 'أمة الإسلام' : 'Muslim Ummah',
-        cx: cx, top: 838, maxWidth: s - 264, fontSize: 38,
+        cx: cx, top: 828, maxWidth: s - 264, fontSize: 38,
         color: _pearl, weight: FontWeight.w700, family: 'Tajawal', rtl: ar);
     _draw(canvas, 'muslimummah.app',
-        cx: cx, top: 896, maxWidth: s - 264, fontSize: 26,
+        cx: cx, top: 886, maxWidth: s - 264, fontSize: 26,
         color: _sage.withValues(alpha: 0.9), family: 'Tajawal', rtl: false);
 
     final pic = recorder.endRecording();

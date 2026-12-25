@@ -80,13 +80,13 @@ class ContentRepo {
       DateTime.utc(d.year, d.month, d.day).millisecondsSinceEpoch ~/
       Duration.millisecondsPerDay;
 
-  /// Quote of the day (from Sheikh Ali's books), rotates by day-of-year.
-  /// Offset so it does not always pair with the same wird.
+  /// Quote of the day (from Sheikh Ali's books). Same pick as the website
+  /// (components/DailyQuote.jsx): only quotes that exist in both languages, so
+  /// the site and the app show the same one in Arabic and in English.
   static Quote? quoteOfToday() {
-    if (quotes.isEmpty) return null;
-    final d = DateTime.now();
-    final dayOfYear = d.difference(DateTime(d.year, 1, 1)).inDays;
-    return quotes[(dayOfYear + 3) % quotes.length];
+    final both = quotes.where((q) => q.en.isNotEmpty).toList();
+    if (both.isEmpty) return null;
+    return both[wirdDay(DateTime.now()) % both.length];
   }
 
   static List<Book> booksByCat(String cat) =>

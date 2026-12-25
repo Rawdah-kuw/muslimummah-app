@@ -20,6 +20,7 @@ import 'accounts_screen.dart';
 import 'book_detail_screen.dart';
 import 'quote_screen.dart';
 import 'quran_screen.dart';
+import '../widgets/quran_text.dart';
 
 class HomeScreen extends StatelessWidget {
   final void Function(int) onTab;
@@ -185,14 +186,16 @@ class HomeScreen extends StatelessWidget {
         // Arabic UI shows the Arabic original; English UI shows the meaning —
         // one language per app language.
         if (ar)
-          Text(w.ar,
+          Text.rich(
+              quranSpan(
+                  w.ar,
+                  const TextStyle(
+                      fontSize: 21,
+                      height: 2.0,
+                      fontWeight: FontWeight.w600,
+                      fontFamily: 'Amiri')),
               textAlign: TextAlign.center,
-              textDirection: TextDirection.rtl,
-              style: const TextStyle(
-                  fontSize: 21,
-                  height: 2.0,
-                  fontWeight: FontWeight.w600,
-                  fontFamily: 'Amiri'))
+              textDirection: TextDirection.rtl)
         else
           Text(w.en,
               textAlign: TextAlign.center,

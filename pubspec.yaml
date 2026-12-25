@@ -54,3 +54,7 @@ flutter:
         - asset: assets/fonts/Amiri-Regular.ttf
         - asset: assets/fonts/Amiri-Bold.ttf
           weight: 700
+    # Only the Quran pause signs, cut from Scheherazade New (assets/fonts/WaqfMarks-OFL.txt).
+    - family: WaqfMarks
+      fonts:
+        - asset: assets/fonts/WaqfMarks.ttf

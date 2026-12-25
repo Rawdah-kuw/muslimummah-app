@@ -6,6 +6,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 import '../app_state.dart';
 import '../models/models.dart';
+import '../widgets/quran_text.dart';
 
 /// Renders the daily Wird as a 1080×1080 shareable image (like the website's
 /// WirdDownload card), then opens the native share sheet. Text falls back
@@ -76,7 +77,7 @@ class WirdImage {
     final text = ar ? w.ar : w.en;
     final family = ar ? 'Amiri' : null;
     final weight = ar ? FontWeight.w700 : FontWeight.w500;
-    final lineH = ar ? 1.8 : 1.5;
+    final lineH = ar ? 2.0 : 1.5;
     final minSize = ar ? 30.0 : 26.0;
     var size = ar ? 96.0 : 64.0;
     ui.Paragraph mainPara = _para(text,
@@ -168,8 +169,16 @@ class WirdImage {
           fontSize: fontSize,
           fontWeight: weight,
           fontFamily: family,
-          height: height))
-      ..addText(text);
+          height: height));
+    for (final r in waqfRuns(text)) {
+      if (r.waqf) {
+        pb.pushStyle(ui.TextStyle(fontFamily: 'WaqfMarks'));
+        pb.addText(r.text);
+        pb.pop();
+      } else {
+        pb.addText(r.text);
+      }
+    }
     return pb.build()..layout(ui.ParagraphConstraints(width: maxWidth));
   }
 

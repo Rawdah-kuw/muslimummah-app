@@ -99,7 +99,8 @@ class _AdhkarPagerState extends State<_AdhkarPager> {
         Expanded(
           child: PageView.builder(
             controller: _pc,
-            reverse: ar, // RTL: first dhikr on the right, swipe right→left
+            // Follows the text direction by itself: in Arabic the next dhikr is on
+            // the left, as on the website. (`reverse` would flip it back.)
             onPageChanged: (i) => setState(() => _page = i),
             itemCount: total,
             itemBuilder: (_, i) => Padding(

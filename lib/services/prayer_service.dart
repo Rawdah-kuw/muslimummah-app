@@ -67,6 +67,14 @@ class PrayerData {
       );
 }
 
+/// One day's prayer times, as used for the reminders.
+class PrayerDay {
+  final DateTime date;
+  final Map<String, String> timings; // {"Fajr": "04:12", ...}
+  final String timezone; // e.g. "Asia/Kuwait"
+  PrayerDay(this.date, this.timings, this.timezone);
+}
+
 class PrayerService {
   static const _city = 'Kuwait City';
   static const _country = 'Kuwait';
@@ -134,6 +142,47 @@ class PrayerService {
     await Prefs.setString('prayer_cache', jsonEncode(pd.toJson()));
     await Prefs.setString('prayer_date', todayKey);
     return pd;
+  }
+
+  static String _dmy(DateTime d) =>
+      '${d.day.toString().padLeft(2, '0')}-${d.month.toString().padLeft(2, '0')}-${d.year}';
+
+  /// Each day's own times for [days] days starting today, for the reminders.
+  static Future<List<PrayerDay>> upcoming(int days) async {
+    Position? pos;
+    try {
+      pos = await _position();
+    } catch (_) {/* fall back to Kuwait */}
+    final n = DateTime.now();
+    final range =
+        'from/${_dmy(n)}/to/${_dmy(DateTime(n.year, n.month, n.day + days - 1))}';
+    final url = Uri.parse(pos != null
+        ? 'https://api.aladhan.com/v1/calendar/$range?latitude=${pos.latitude.toStringAsFixed(2)}&longitude=${pos.longitude.toStringAsFixed(2)}'
+        : 'https://api.aladhan.com/v1/calendarByCity/$range?city=$_city&country=$_country&method=$_method');
+    final resp = await http.get(url).timeout(const Duration(seconds: 20));
+    if (resp.statusCode != 200) throw Exception('prayer fetch failed');
+    return parseCalendar(resp.body);
+  }
+
+  static List<PrayerDay> parseCalendar(String body) {
+    final out = <PrayerDay>[];
+    for (final d in (jsonDecode(body) as Map)['data'] as List) {
+      final p = (d['date']['gregorian']['date'] as String)
+          .split('-')
+          .map(int.parse)
+          .toList();
+      final raw = d['timings'] as Map;
+      out.add(PrayerDay(
+        DateTime(p[2], p[1], p[0]),
+        {
+          for (final k in PrayerData.order)
+            k: (raw[k] ?? '').toString().split(' ').first,
+        },
+        (d['meta']?['timezone'] ?? '').toString(),
+      ));
+    }
+    if (out.isEmpty) throw Exception('no prayer times');
+    return out;
   }
 
   /// The device's current position, or null if location is off / denied /

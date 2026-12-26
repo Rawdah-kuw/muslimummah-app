@@ -1,3 +1,7 @@
+/// Ends every shared Rawdah text; the link opens the Rawdah page itself.
+const String kRawdahInvite = '📍 لموقع الدرس أو رابط الزوم أو رقم الواتساب، ادخلوا الموقع:\n'
+    '${Config.baseUrl}/ar/rawdah';
+
 /// App-wide constants. The Supabase publishable (anon) key is public and safe
 /// to ship in a client app, per the project delivery notes.
 class Config {

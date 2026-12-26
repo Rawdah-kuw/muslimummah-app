@@ -4,6 +4,7 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
+import '../config.dart';
 import '../models/models.dart';
 import 'rawdah_service.dart';
 
@@ -25,7 +26,7 @@ class ScheduleImage {
 
   static Future<void> share(String day, List<Lesson> lessons) async {
     final caption =
-        'جدول دروس $day — روضة · أمة الإسلام\nجميع الأوقات بتوقيت الكويت (GMT+3)\nwww.muslimummah.app';
+        'جدول دروس $day — روضة · أمة الإسلام\nجميع الأوقات بتوقيت الكويت (GMT+3)\n\n$kRawdahInvite';
     const origin = Rect.fromLTWH(0, 0, 100, 100);
     try {
       if (lessons.isEmpty) {

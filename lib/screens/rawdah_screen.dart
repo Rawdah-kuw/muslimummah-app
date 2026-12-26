@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../app_state.dart';
+import '../config.dart';
 import '../models/models.dart';
 import '../services/lesson_image.dart';
 import '../services/rawdah_service.dart';
@@ -417,7 +418,8 @@ class _LessonCard extends StatelessWidget {
       women ? '🌸 درس للنساء' : '👥 للجميع',
       '',
       'روضة — أمة الإسلام',
-      kSiteUrl,
+      '',
+      kRawdahInvite,
     ];
     return lines.join('\n');
   }

@@ -50,13 +50,11 @@ class _AskTabState extends State<_AskTab> {
   AskResult? _result;
   String? _error;
 
-  // The iPhone library has no Arabic book on the conditions of the shahada.
-  final _suggestions = [
-    ContentRepo.openBooksOnly
-        ? ['ما هو الحديث الصحيح؟', 'What is an authentic hadith?']
-        : ['ما شروط لا إله إلا الله؟', 'What are the conditions of the shahada?'],
-    ['كيف أطلب العلم الشرعي؟', 'How do I begin seeking knowledge?'],
-    ['ما فضل العشر من ذي الحجة؟', 'What is the virtue of the ten days of Dhul-Hijjah?'],
+  // Each of these is answered in the books that the iPhone shows too.
+  final _suggestions = const [
+    ['ما هو الحديث الصحيح؟', 'What is an authentic hadith?'],
+    ['ما فضل العشر من ذي الحجة؟', 'What are the three fundamental principles?'],
+    ['كيف أستعد للموت؟', 'How can I have khushu in prayer?'],
   ];
 
   /// The question goes to an outside AI service, so ask once before the first.

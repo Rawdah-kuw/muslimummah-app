@@ -94,9 +94,12 @@ class _PrayerToggleState extends State<_PrayerToggle> {
     try {
       if (v) {
         await NotificationService.requestPermissions();
-        final pd = await PrayerService.today();
-        await NotificationService.schedulePrayers(
-            pd.timings, AppState.I.lang == 'ar');
+        final days =
+            await PrayerService.upcoming(NotificationService.prayerDays);
+        if (Prefs.getBool('notif_prayers', false)) {
+          await NotificationService.schedulePrayers(
+              days, AppState.I.lang == 'ar');
+        }
       } else {
         await NotificationService.cancelPrayers();
       }

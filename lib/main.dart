@@ -23,6 +23,14 @@ Future<void> main() async {
   // Show the UI immediately, then top up the reminders in the background.
   runApp(const MuslimUmmahApp());
   _refreshReminders();
+  // A phone can keep the app in memory for days, so top up on return as well.
+  var last = DateTime.now();
+  AppLifecycleListener(onResume: () {
+    final now = DateTime.now();
+    if (now.day == last.day && now.difference(last).inHours < 24) return;
+    last = now;
+    _refreshReminders();
+  });
 }
 
 /// Refreshes scheduled reminders AFTER the app is running, fully guarded so a
@@ -40,9 +48,12 @@ Future<void> _refreshReminders() async {
       );
     }
     if (Prefs.getBool('notif_prayers', false)) {
-      final pd = await PrayerService.today();
-      await NotificationService.schedulePrayers(
-          pd.timings, AppState.I.lang == 'ar');
+      // If this fails (no internet), the days already scheduled stay.
+      final days = await PrayerService.upcoming(NotificationService.prayerDays);
+      if (Prefs.getBool('notif_prayers', false)) {
+        await NotificationService.schedulePrayers(
+            days, AppState.I.lang == 'ar');
+      }
     }
   } catch (_) {/* reminders are best-effort — never let them break the app */}
 }

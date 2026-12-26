@@ -2,6 +2,7 @@ import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:timezone/data/latest_all.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
 import '../data/content.dart';
+import 'prayer_service.dart';
 
 /// Local daily reminders: wird, morning adhkar, evening adhkar, Rawdah lessons.
 class NotificationService {
@@ -155,9 +156,13 @@ class NotificationService {
     }
   }
 
-  // ── The five daily prayers. Scheduled as daily-repeating reminders at each
-  //    prayer time, and refreshed on every app start so they stay accurate. ──
+  // ── The five daily prayers, each day at its own time. The coming days are
+  //    scheduled ahead and topped up whenever the app is opened. ──
   static const _prayerBase = 200;
+
+  /// Today plus seven full days. iOS keeps at most 64 pending reminders:
+  /// 8 × 5 prayers + 14 wird + 3 others = 57.
+  static const prayerDays = 8;
   static const _prayerKeys = ['Fajr', 'Dhuhr', 'Asr', 'Maghrib', 'Isha'];
   static const _prayerAr = {
     'Fajr': 'الفجر',
@@ -174,30 +179,57 @@ class NotificationService {
     'Isha': 'Isha',
   };
 
-  /// Schedule a reminder for each of the five prayers using [timings]
-  /// (a map like {"Fajr": "04:12", ...}).
-  static Future<void> schedulePrayers(
-      Map<String, String> timings, bool ar) async {
+  /// The reminders still ahead of [now], as (id, prayer key, moment).
+  static List<(int, String, tz.TZDateTime)> planPrayers(
+      List<PrayerDay> days, tz.TZDateTime now) {
+    final out = <(int, String, tz.TZDateTime)>[];
+    for (var d = 0; d < days.length && d < prayerDays; d++) {
+      final day = days[d];
+      // The times are local to the place they were computed for.
+      var zone = tz.local;
+      try {
+        zone = tz.getLocation(day.timezone);
+      } catch (_) {/* keep the default */}
+      for (var i = 0; i < _prayerKeys.length; i++) {
+        final p = (day.timings[_prayerKeys[i]] ?? '').split(':');
+        final h = int.tryParse(p[0]);
+        final m = p.length < 2 ? null : int.tryParse(p[1]);
+        if (h == null || m == null) continue;
+        final when = tz.TZDateTime(
+            zone, day.date.year, day.date.month, day.date.day, h, m);
+        if (!when.isAfter(now)) continue;
+        out.add((_prayerBase + d * _prayerKeys.length + i, _prayerKeys[i], when));
+      }
+    }
+    return out;
+  }
+
+  /// Replace the prayer reminders with those of [days].
+  static Future<void> schedulePrayers(List<PrayerDay> days, bool ar) async {
     await init();
+    final plan = planPrayers(days, tz.TZDateTime.now(tz.local));
     await cancelPrayers();
-    for (var i = 0; i < _prayerKeys.length; i++) {
-      final k = _prayerKeys[i];
-      final t = timings[k];
-      if (t == null || !t.contains(':')) continue;
-      final p = t.split(':');
-      final h = int.tryParse(p[0]) ?? 0;
-      final m = int.tryParse(p[1]) ?? 0;
-      final title = ar
-          ? '🕌 حان وقت صلاة ${_prayerAr[k]}'
-          : '🕌 Time for ${_prayerEn[k]} prayer';
-      final body = ar ? 'أقِم الصلاة، أقبِل على ربّك 🤲' : 'It\'s time to pray. 🤲';
-      await scheduleDaily(_prayerBase + i, h, m, title, body);
+    for (final (id, k, at) in plan) {
+      await _plugin.zonedSchedule(
+        id,
+        ar
+            ? '🕌 حان وقت صلاة ${_prayerAr[k]}'
+            : '🕌 Time for ${_prayerEn[k]} prayer',
+        ar ? 'أقِم الصلاة، أقبِل على ربّك 🤲' : 'It\'s time to pray. 🤲',
+        at,
+        _details,
+        androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+        uiLocalNotificationDateInterpretation:
+            UILocalNotificationDateInterpretation.absoluteTime,
+      );
     }
   }
 
+  /// Also clears the daily-repeating reminders of earlier versions, which used
+  /// the first of these ids.
   static Future<void> cancelPrayers() async {
     await init();
-    for (var i = 0; i < _prayerKeys.length; i++) {
+    for (var i = 0; i < prayerDays * _prayerKeys.length; i++) {
       await _plugin.cancel(_prayerBase + i);
     }
   }

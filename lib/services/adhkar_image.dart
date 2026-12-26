@@ -62,7 +62,10 @@ class AdhkarImage {
     const cx = s / 2;
     const maxW = s - 384;
     final prefix = ar ? d.prefix : (d.prefixEn.isNotEmpty ? d.prefixEn : '');
-    final en = (!ar && d.en.isNotEmpty) ? d.en : '';
+    // Several surahs in one dhikr run on, so the image keeps a readable size.
+    final arText = d.ar.replaceAll('\n', ' ');
+    final en =
+        (!ar && d.en.isNotEmpty) ? d.en.replaceAll('\n', ' ') : '';
     final src = ar ? d.source : (d.sourceEn.isNotEmpty ? d.sourceEn : d.source);
     final note = ar ? d.note : (d.noteEn.isNotEmpty ? d.noteEn : d.note);
 
@@ -90,13 +93,13 @@ class AdhkarImage {
     ui.Paragraph? prePara;
     late ui.Paragraph arPara;
     ui.Paragraph? enPara;
-    for (var pass = 0; pass < 20; pass++) {
+    for (var pass = 0; pass < 40; pass++) {
       prePara = prefix.isEmpty
           ? null
           : _para(prefix,
               fontSize: preSize, weight: FontWeight.w600, color: _sage,
-              family: 'Amiri', rtl: true, maxWidth: maxW, height: 1.6);
-      arPara = _para(d.ar,
+              family: 'Amiri', rtl: prefix == d.prefix, maxWidth: maxW, height: 1.6);
+      arPara = _para(arText,
           fontSize: arSize, weight: FontWeight.w700, color: _pine,
           family: 'Amiri', rtl: true, maxWidth: maxW, height: 1.75);
       enPara = en.isEmpty
@@ -108,9 +111,13 @@ class AdhkarImage {
       final content = (prePara != null ? prePara.height + 14 : 0) +
           arPara.height +
           (enPara != null ? 20 + enPara.height : 0);
-      if (content + tailH <= 540 || arSize <= 24) break;
-      arSize -= 3;
-      if (enSize > 22) enSize -= 2;
+      if (content + tailH <= 540 || arSize <= 20) break;
+      arSize -= enPara != null && arSize <= 30 ? 1 : 3;
+      if (enSize > 22) {
+        enSize -= 2;
+      } else if (enSize > 16) {
+        enSize -= 1; // only the longest translations need this
+      }
       if (preSize > 20) preSize -= 2;
     }
 
@@ -118,6 +125,7 @@ class AdhkarImage {
         arPara.height +
         (enPara != null ? 20 + enPara.height : 0);
     var y = 468 - (content + tailH) / 2;
+    if (y < 214) y = 214; // stay clear of the header; there is room below
     if (prePara != null) {
       c.drawParagraph(prePara, Offset(cx - maxW / 2, y));
       y += prePara.height + 14;

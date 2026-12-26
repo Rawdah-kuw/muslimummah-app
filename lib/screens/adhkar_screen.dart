@@ -14,17 +14,20 @@ class AdhkarScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return DefaultTabController(
-      length: 2,
+      length: 4,
       initialIndex: initialTab,
       child: Scaffold(
         appBar: AppBar(
-          title: Text(tr('أذكار الصباح والمساء', 'Morning & Evening Adhkar')),
+          title: Text(tr('الأذكار', 'Adhkar')),
           bottom: TabBar(
+            labelPadding: const EdgeInsets.symmetric(horizontal: 4),
             labelColor: AppColors.sage700,
             indicatorColor: AppColors.sage600,
             tabs: [
               Tab(text: tr('الصباح', 'Morning')),
               Tab(text: tr('المساء', 'Evening')),
+              Tab(text: tr('بعد الصلاة', 'After prayer')),
+              Tab(text: tr('النوم', 'Sleep')),
             ],
           ),
         ),
@@ -32,6 +35,8 @@ class AdhkarScreen extends StatelessWidget {
           children: [
             _AdhkarPager(ContentRepo.adhkarMorning),
             _AdhkarPager(ContentRepo.adhkarEvening),
+            _AdhkarPager(ContentRepo.adhkarAfterPrayer),
+            _AdhkarPager(ContentRepo.adhkarSleep),
           ],
         ),
       ),

@@ -513,5 +513,273 @@
       "sourceEn": "At-Tabarani",
       "prefixEn": ""
     }
+  ],
+  "afterPrayer": [
+    {
+      "ar": "أَسْتَغْفِرُ اللَّهَ",
+      "count": 3,
+      "source": "رواه مسلم",
+      "note": "",
+      "en": "I ask Allah for forgiveness.",
+      "noteEn": "",
+      "sourceEn": "Muslim"
+    },
+    {
+      "ar": "اللَّهُمَّ أَنْتَ السَّلَامُ، وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+      "count": 1,
+      "source": "رواه مسلم",
+      "note": "",
+      "en": "O Allah, You are As-Salam and from You is all peace, blessed are You, O Possessor of majesty and honour.",
+      "noteEn": "",
+      "sourceEn": "Muslim"
+    },
+    {
+      "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+      "count": 1,
+      "source": "رواه البخاري ومسلم",
+      "note": "",
+      "en": "None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise and He is over all things omnipotent. O Allah, none can prevent what You have willed to bestow and none can bestow what You have willed to prevent, and no wealth or majesty can benefit anyone, as from You is all wealth and majesty.",
+      "noteEn": "",
+      "sourceEn": "Al-Bukhari & Muslim"
+    },
+    {
+      "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، لَا إِلَهَ إِلَّا اللَّهُ، وَلَا نَعْبُدُ إِلَّا إِيَّاهُ، لَهُ النِّعْمَةُ وَلَهُ الْفَضْلُ وَلَهُ الثَّنَاءُ الْحَسَنُ، لَا إِلَهَ إِلَّا اللَّهُ مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الْكَافِرُونَ",
+      "count": 1,
+      "source": "رواه مسلم",
+      "note": "",
+      "en": "None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise and He is over all things omnipotent. There is no might nor power except with Allah, none has the right to be worshipped except Allah and we worship none except Him. For Him is all favour, grace, and glorious praise. None has the right to be worshipped except Allah and we are sincere in faith and devotion to Him although the disbelievers detest it.",
+      "noteEn": "",
+      "sourceEn": "Muslim"
+    },
+    {
+      "ar": "سُبْحَانَ اللَّهِ",
+      "count": 33,
+      "source": "رواه مسلم",
+      "note": "من سبّح ٣٣ وحمد ٣٣ وكبّر ٣٣ وختم المئة بالتهليل، غُفرت خطاياه وإن كانت مثل زبد البحر",
+      "en": "How perfect Allah is.",
+      "noteEn": "Whoever says these after each prayer and completes one hundred with the declaration of oneness, his sins will be forgiven even if they are like the sea foam.",
+      "sourceEn": "Muslim"
+    },
+    {
+      "ar": "الْحَمْدُ لِلَّهِ",
+      "count": 33,
+      "source": "رواه مسلم",
+      "note": "من سبّح ٣٣ وحمد ٣٣ وكبّر ٣٣ وختم المئة بالتهليل، غُفرت خطاياه وإن كانت مثل زبد البحر",
+      "en": "All praise is for Allah.",
+      "noteEn": "Whoever says these after each prayer and completes one hundred with the declaration of oneness, his sins will be forgiven even if they are like the sea foam.",
+      "sourceEn": "Muslim"
+    },
+    {
+      "ar": "اللَّهُ أَكْبَرُ",
+      "count": 33,
+      "source": "رواه مسلم",
+      "note": "من سبّح ٣٣ وحمد ٣٣ وكبّر ٣٣ وختم المئة بالتهليل، غُفرت خطاياه وإن كانت مثل زبد البحر",
+      "en": "Allah is the greatest.",
+      "noteEn": "Whoever says these after each prayer and completes one hundred with the declaration of oneness, his sins will be forgiven even if they are like the sea foam.",
+      "sourceEn": "Muslim"
+    },
+    {
+      "ar": "لَا إِلَهَ إِلَّا اللَّهُ، وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "count": 1,
+      "source": "رواه مسلم",
+      "note": "تمام المئة",
+      "en": "None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise and He is over all things omnipotent.",
+      "noteEn": "To complete one hundred.",
+      "sourceEn": "Muslim"
+    },
+    {
+      "ar": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+      "count": 1,
+      "source": "آية الكرسي — البقرة: ٢٥٥ · رواه النسائي في الكبرى",
+      "note": "من قرأها دبر كل صلاة مكتوبة لم يمنعه من دخول الجنة إلا أن يموت",
+      "prefix": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "en": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+      "noteEn": "Whoever recites it right after each obligatory prayer will have nothing preventing him from entering Paradise except that he dies.",
+      "sourceEn": "Al-Baqarah 255 · Sahih International · An-Nasa'i (al-Kubra)",
+      "prefixEn": "I seek refuge in Allah from Satan, the accursed."
+    },
+    {
+      "ar": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝١ اللَّهُ الصَّمَدُ ۝٢ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝٣ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ۝٤",
+      "count": 1,
+      "source": "سورة الإخلاص · رواه أبو داود والترمذي والنسائي",
+      "note": "تُقرأ مرة بعد كل صلاة، وثلاث مرات بعد الفجر والمغرب",
+      "prefix": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "en": "Say, \"He is Allah, [who is] One, Allah, the Eternal Refuge. He neither begets nor is born, Nor is there to Him any equivalent.\"",
+      "noteEn": "Recited once after Zuhr, 'Asr and 'Ishaa, and three times after Fajr and Maghrib.",
+      "sourceEn": "Al-Ikhlas · Sahih International · Abu Dawud, At-Tirmidhi & An-Nasa'i",
+      "prefixEn": "In the name of Allah, the Entirely Merciful, the Especially Merciful."
+    },
+    {
+      "ar": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝١ مِن شَرِّ مَا خَلَقَ ۝٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝٣ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ۝٥",
+      "count": 1,
+      "source": "سورة الفلق · رواه أبو داود والترمذي والنسائي",
+      "note": "تُقرأ مرة بعد كل صلاة، وثلاث مرات بعد الفجر والمغرب",
+      "prefix": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "en": "Say, \"I seek refuge in the Lord of daybreak From the evil of that which He created And from the evil of darkness when it settles And from the evil of the blowers in knots And from the evil of an envier when he envies.\"",
+      "noteEn": "Recited once after Zuhr, 'Asr and 'Ishaa, and three times after Fajr and Maghrib.",
+      "sourceEn": "Al-Falaq · Sahih International · Abu Dawud, At-Tirmidhi & An-Nasa'i",
+      "prefixEn": "In the name of Allah, the Entirely Merciful, the Especially Merciful."
+    },
+    {
+      "ar": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝١ مَلِكِ النَّاسِ ۝٢ إِلَٰهِ النَّاسِ ۝٣ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝٤ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝٥ مِنَ الْجِنَّةِ وَالنَّاسِ ۝٦",
+      "count": 1,
+      "source": "سورة الناس · رواه أبو داود والترمذي والنسائي",
+      "note": "تُقرأ مرة بعد كل صلاة، وثلاث مرات بعد الفجر والمغرب",
+      "prefix": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "en": "Say, \"I seek refuge in the Lord of mankind, The Sovereign of mankind. The God of mankind, From the evil of the retreating whisperer - Who whispers [evil] into the breasts of mankind - From among the jinn and mankind.\"",
+      "noteEn": "Recited once after Zuhr, 'Asr and 'Ishaa, and three times after Fajr and Maghrib.",
+      "sourceEn": "An-Nas · Sahih International · Abu Dawud, At-Tirmidhi & An-Nasa'i",
+      "prefixEn": "In the name of Allah, the Entirely Merciful, the Especially Merciful."
+    },
+    {
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+      "count": 1,
+      "source": "رواه ابن ماجه",
+      "note": "تُقال بعد السلام من صلاة الفجر",
+      "en": "O Allah, I ask You for knowledge that is beneficial, provision that is good, and deeds that are accepted.",
+      "noteEn": "To be said after the Fajr (dawn) prayer.",
+      "sourceEn": "Ibn Majah"
+    }
+  ],
+  "sleep": [
+    {
+      "prefix": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "prefixEn": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+      "ar": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝١ اللَّهُ الصَّمَدُ ۝٢ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝٣ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ۝٤\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝١ مِن شَرِّ مَا خَلَقَ ۝٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝٣ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ۝٥\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝١ مَلِكِ النَّاسِ ۝٢ إِلَٰهِ النَّاسِ ۝٣ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝٤ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝٥ مِنَ الْجِنَّةِ وَالنَّاسِ ۝٦",
+      "count": 3,
+      "source": "الإخلاص والفلق والناس · رواه البخاري",
+      "note": "يجمع كفّيه ثم ينفث فيهما ويقرأ السور الثلاث، ثم يمسح بهما ما استطاع من جسده، يبدأ برأسه ووجهه وما أقبل من جسده، يفعل ذلك ثلاث مرات",
+      "en": "Say, \"He is Allah, [who is] One, Allah, the Eternal Refuge. He neither begets nor is born, Nor is there to Him any equivalent.\"\nSay, \"I seek refuge in the Lord of daybreak From the evil of that which He created And from the evil of darkness when it settles And from the evil of the blowers in knots And from the evil of an envier when he envies.\"\nSay, \"I seek refuge in the Lord of mankind, The Sovereign of mankind. The God of mankind, From the evil of the retreating whisperer - Who whispers [evil] into the breasts of mankind - From among the jinn and mankind.\"",
+      "noteEn": "Hold the palms together, blow into them, recite the three surahs, then wipe over as much of the body as possible, beginning with the head and face. This is done three times.",
+      "sourceEn": "Al-Ikhlas, Al-Falaq & An-Nas · Sahih International · Al-Bukhari"
+    },
+    {
+      "ar": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+      "count": 1,
+      "source": "آية الكرسي — البقرة: ٢٥٥ · رواه البخاري",
+      "note": "من قرأها إذا أوى إلى فراشه لم يزل عليه من الله حافظ، ولا يقربه شيطان حتى يصبح",
+      "prefix": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "en": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+      "noteEn": "Whoever recites it when going to bed will have a guard from Allah, and no satan will come near him till morning.",
+      "sourceEn": "Al-Baqarah 255 · Sahih International · Al-Bukhari",
+      "prefixEn": "I seek refuge in Allah from Satan, the accursed."
+    },
+    {
+      "ar": "آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ ۝٢٨٥ لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ ۝٢٨٦",
+      "count": 1,
+      "source": "خواتيم سورة البقرة: ٢٨٥-٢٨٦ · رواه البخاري ومسلم",
+      "note": "من قرأهما في ليلة كفتاه",
+      "en": "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allāh and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.\" Allāh does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.\"",
+      "noteEn": "Whoever recites them at night, they will suffice him.",
+      "sourceEn": "Al-Baqarah 285-286 · Sahih International · Al-Bukhari & Muslim"
+    },
+    {
+      "ar": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا، بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+      "count": 1,
+      "source": "رواه البخاري ومسلم",
+      "note": "ينفض فراشه قبل أن يضطجع، فإنه لا يدري ما خلفه عليه",
+      "en": "In Your name my Lord, I lie down and in Your name I rise, so if You should take my soul then have mercy upon it, and if You should return my soul then protect it in the manner You do so with Your righteous servants.",
+      "noteEn": "Dust off the bed first, for one does not know what came onto it after he left it.",
+      "sourceEn": "Al-Bukhari & Muslim"
+    },
+    {
+      "ar": "اللَّهُمَّ إِنَّكَ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا، لَكَ مَمَاتُهَا وَمَحْيَاهَا، إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا، وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا. اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ",
+      "count": 1,
+      "source": "رواه مسلم وأحمد، واللفظ لأحمد",
+      "note": "",
+      "en": "O Allah, verily You have created my soul and You shall take its life, to You belongs its life and death. If You should keep my soul alive then protect it, and if You should take its life then forgive it. O Allah, I ask You to grant me good health.",
+      "noteEn": "",
+      "sourceEn": "Muslim & Ahmad (wording of Ahmad)"
+    },
+    {
+      "ar": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
+      "count": 3,
+      "source": "رواه أبو داود والترمذي",
+      "note": "كان النبي صلى الله عليه وسلم إذا أراد أن يرقد وضع يده اليمنى تحت خدّه ثم قالها",
+      "en": "O Allah, protect me from Your punishment on the day Your servants are resurrected.",
+      "noteEn": "When the Prophet (peace be upon him) wanted to sleep, he would put his right hand under his cheek, then say it.",
+      "sourceEn": "Abu Dawud & At-Tirmidhi"
+    },
+    {
+      "ar": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "count": 1,
+      "source": "رواه البخاري ومسلم",
+      "note": "",
+      "en": "In Your name O Allah, I live and die.",
+      "noteEn": "",
+      "sourceEn": "Al-Bukhari & Muslim"
+    },
+    {
+      "ar": "سُبْحَانَ اللَّهِ",
+      "count": 33,
+      "source": "رواه البخاري ومسلم",
+      "note": "من قالها إذا أوى إلى فراشه كانت خيرًا له من خادم",
+      "en": "How perfect Allah is.",
+      "noteEn": "Saying these when going to bed is better for you than a servant.",
+      "sourceEn": "Al-Bukhari & Muslim"
+    },
+    {
+      "ar": "الْحَمْدُ لِلَّهِ",
+      "count": 33,
+      "source": "رواه البخاري ومسلم",
+      "note": "من قالها إذا أوى إلى فراشه كانت خيرًا له من خادم",
+      "en": "All praise is for Allah.",
+      "noteEn": "Saying these when going to bed is better for you than a servant.",
+      "sourceEn": "Al-Bukhari & Muslim"
+    },
+    {
+      "ar": "اللَّهُ أَكْبَرُ",
+      "count": 34,
+      "source": "رواه البخاري ومسلم",
+      "note": "من قالها إذا أوى إلى فراشه كانت خيرًا له من خادم",
+      "en": "Allah is the greatest.",
+      "noteEn": "Saying these when going to bed is better for you than a servant.",
+      "sourceEn": "Al-Bukhari & Muslim"
+    },
+    {
+      "ar": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ وَرَبَّ الْأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ",
+      "count": 1,
+      "source": "رواه مسلم",
+      "note": "",
+      "en": "O Allah, Lord of the heavens and Lord of the earth and Lord of the Magnificent Throne! Our Lord, and the Lord of everything, the Cleaver of grains and date seeds, the Revealer of the Torah, the Gospel, and the Criterion (the Qur'an), I seek refuge with You from the evil of everything that You have grasp of its forelock (You have full control over it). O Allah, You are the First, there is nothing before You, You are the Last and there is nothing after You, You are the Highest and there is nothing above You, and You are the Nearest and there is nothing nearer than You. Remove the burden of debt from us and relieve us of poverty.",
+      "noteEn": "",
+      "sourceEn": "Muslim"
+    },
+    {
+      "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا، وَكَفَانَا، وَآوَانَا، فَكَمْ مِمَّنْ لَا كَافِيَ لَهُ وَلَا مُؤْوِيَ",
+      "count": 1,
+      "source": "رواه مسلم",
+      "note": "",
+      "en": "All praise is for Allah, Who fed us and gave us drink, and Who is sufficient for us and has sheltered us, for how many have none to suffice them or shelter them.",
+      "noteEn": "",
+      "sourceEn": "Muslim"
+    },
+    {
+      "ar": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
+      "count": 1,
+      "source": "رواه أبو داود والترمذي",
+      "note": "تُقال في الصباح والمساء وعند النوم",
+      "en": "O Allah, Knower of the unseen and the seen, Creator of the heavens and the earth, Lord and Sovereign of all things, I bear witness that none has the right to be worshipped except You. I seek refuge in You from the evil of my own soul, and from the evil of Satan and his call to associate partners with Allah, and from bringing evil upon myself or dragging it to any Muslim.",
+      "noteEn": "Said in the morning, in the evening, and when going to bed.",
+      "sourceEn": "Abu Dawud & At-Tirmidhi"
+    },
+    {
+      "ar": "كَانَ النَّبِيُّ ﷺ لَا يَنَامُ حَتَّى يَقْرَأَ بِتَنْزِيلَ السَّجْدَةِ وَبِتَبَارَكَ",
+      "count": 1,
+      "source": "رواه الترمذي",
+      "note": "أي سورة السجدة وسورة الملك، وتجدهما في المصحف",
+      "en": "The Prophet (peace be upon him) never used to sleep until he had recited Surat As-Sajdah (chapter 32) and Surat Al-Mulk (chapter 67).",
+      "noteEn": "Both surahs are in the Quran section.",
+      "sourceEn": "At-Tirmidhi"
+    },
+    {
+      "ar": "اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لَا مَلْجَأَ وَلَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ",
+      "count": 1,
+      "source": "رواه البخاري ومسلم",
+      "note": "يتوضأ ويضطجع على شقه الأيمن ثم يقولها، فإن مات مات على الفطرة",
+      "en": "O Allah, I submit my soul unto You, and I entrust my affair unto You, and I turn my face towards You, and I totally rely on You, in hope and fear of You. Verily there is no refuge nor safe haven from You except with You. I believe in Your Book which You have revealed and in Your Prophet whom You have sent.",
+      "noteEn": "Make wudu and lie on your right side first. If you then die, you will die upon the fitrah.",
+      "sourceEn": "Al-Bukhari & Muslim"
+    }
   ]
 }

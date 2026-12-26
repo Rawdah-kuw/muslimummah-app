@@ -23,6 +23,8 @@ class ContentRepo {
 
   static late List<Dhikr> adhkarMorning;
   static late List<Dhikr> adhkarEvening;
+  static late List<Dhikr> adhkarAfterPrayer;
+  static late List<Dhikr> adhkarSleep;
 
   /// The App Store asks us to confirm the rights to everything we show, so the
   /// iPhone app lists only books that allow sharing until publishers reply.
@@ -68,6 +70,10 @@ class ContentRepo {
         (adh['morning'] as List).map((e) => Dhikr.fromJson(e)).toList();
     adhkarEvening =
         (adh['evening'] as List).map((e) => Dhikr.fromJson(e)).toList();
+    adhkarAfterPrayer =
+        (adh['afterPrayer'] as List).map((e) => Dhikr.fromJson(e)).toList();
+    adhkarSleep =
+        (adh['sleep'] as List).map((e) => Dhikr.fromJson(e)).toList();
   }
 
   static Book? bookById(int id) {

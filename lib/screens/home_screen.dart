@@ -310,6 +310,7 @@ class HomeScreen extends StatelessWidget {
                 ],
               ),
             ),
+            const SizedBox(width: 10),
             Text(tr('أكمل', 'Resume'),
                 style: const TextStyle(
                     color: AppColors.sage700,
@@ -532,7 +533,7 @@ class _RawdahCardState extends State<_RawdahCard> {
                     ? RawdahService.nextLesson(snap.data!)
                     : null;
                 final sub = lesson != null
-                    ? '${tr('أقرب درس', 'Next')}: ${lesson.title}${lesson.time.isNotEmpty ? ' · ${lesson.time}' : ''}'
+                    ? '${tr('أقرب درس', 'Next')}: ${[RawdahService.whenLabel(lesson, !AppState.I.isRtl), lesson.title].where((s) => s.isNotEmpty).join(' · ')}'
                     : tr('مجالس ودروس الذكر', 'Dhikr circles & lessons');
                 return Column(
                   crossAxisAlignment: CrossAxisAlignment.start,

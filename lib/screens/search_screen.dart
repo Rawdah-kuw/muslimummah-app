@@ -50,8 +50,11 @@ class _AskTabState extends State<_AskTab> {
   AskResult? _result;
   String? _error;
 
-  final _suggestions = const [
-    ['ما شروط لا إله إلا الله؟', 'What are the conditions of the shahada?'],
+  // The iPhone library has no Arabic book on the conditions of the shahada.
+  final _suggestions = [
+    ContentRepo.openBooksOnly
+        ? ['ما هو الحديث الصحيح؟', 'What is an authentic hadith?']
+        : ['ما شروط لا إله إلا الله؟', 'What are the conditions of the shahada?'],
     ['كيف أطلب العلم الشرعي؟', 'How do I begin seeking knowledge?'],
     ['ما فضل العشر من ذي الحجة؟', 'What is the virtue of the ten days of Dhul-Hijjah?'],
   ];
@@ -193,6 +196,13 @@ class _AskTabState extends State<_AskTab> {
           children: [
             if (hasAnswer)
               Text(r.answer, style: const TextStyle(fontSize: 15, height: 1.8)),
+            if (r.unavailable)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 12),
+                child: Text(tr(
+                    'تعذّر تجهيز الإجابة الآن. أعِد المحاولة بعد قليل، أو راجع هذه الصفحات.',
+                    'The answer could not be prepared right now. Try again shortly, or see these pages.')),
+              ),
             if (hasSources) ...[
               if (hasAnswer) const Divider(height: 26),
               Text(

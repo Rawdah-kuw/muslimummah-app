@@ -24,10 +24,14 @@ class AdhkarScreen extends StatelessWidget {
             labelColor: AppColors.sage700,
             indicatorColor: AppColors.sage600,
             tabs: [
-              Tab(text: tr('الصباح', 'Morning')),
-              Tab(text: tr('المساء', 'Evening')),
-              Tab(text: tr('بعد الصلاة', 'After prayer')),
-              Tab(text: tr('النوم', 'Sleep')),
+              // Shrinks a long label ("After prayer") instead of cutting it.
+              for (final t in [
+                tr('الصباح', 'Morning'),
+                tr('المساء', 'Evening'),
+                tr('بعد الصلاة', 'After prayer'),
+                tr('النوم', 'Sleep'),
+              ])
+                Tab(child: FittedBox(fit: BoxFit.scaleDown, child: Text(t))),
             ],
           ),
         ),

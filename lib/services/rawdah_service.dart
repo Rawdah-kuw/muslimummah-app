@@ -270,6 +270,12 @@ class RawdahService {
     return null;
   }
 
+  /// When a lesson is, for the home card: the day name unless it is today.
+  static String whenLabel(Lesson l, bool english) => [
+        if (l.day != todayName()) dayLabel(l.day, english),
+        if (l.time.isNotEmpty) l.time,
+      ].join(' ');
+
   /// Format an ISO date (YYYY-MM-DD) as D/M/YYYY.
   static String fmtDate(String? d) {
     if (d == null || d.isEmpty) return '';

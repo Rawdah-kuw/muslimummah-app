@@ -16,7 +16,10 @@ class AskResult {
   final String answer;
   final List<AskSource> sources;
   final bool notFound;
-  AskResult(this.answer, this.sources, this.notFound);
+
+  /// The AI service did not reply; [sources] may still hold matching pages.
+  final bool unavailable;
+  AskResult(this.answer, this.sources, this.notFound, this.unavailable);
 }
 
 /// Calls the existing "Ask the Library" endpoint on the live site.
@@ -51,6 +54,7 @@ class AskService {
       (j['answer'] ?? '').toString(),
       sources,
       j['notFound'] == true,
+      j['unavailable'] == true,
     );
   }
 }

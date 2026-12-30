@@ -107,7 +107,34 @@ class ScheduleImage {
       d = DateTime.utc(now.year, now.month, now.day)
           .add(Duration(days: (i - now.weekday % 7 + 7) % 7));
     }
-    return '${d.day} ${_months[d.month - 1]}';
+    final g = '${d.day} ${_months[d.month - 1]}';
+    final h = hijriLabel(d);
+    return h.isEmpty ? g : '$g · $h';
+  }
+
+  static const _hijriMonths = [
+    'محرم', 'صفر', 'ربيع الأول', 'ربيع الآخر', 'جمادى الأولى', //
+    'جمادى الآخرة', 'رجب', 'شعبان', 'رمضان', 'شوال', 'ذو القعدة', 'ذو الحجة',
+  ];
+
+  /// Umm al-Qura month lengths from 1 Rajab 1448 (10 December 2026) to the end
+  /// of 2036, taken from the calendar data the website uses: 0 = 29, 1 = 30 days.
+  static const _hijriLengths =
+      '110101001010110110101001010110111001001101101100100101101101'
+      '0100101011011010100101101011010010101011101001001011110100100101';
+
+  /// Day and month in the Umm al-Qura calendar, or '' outside the table.
+  static String hijriLabel(DateTime d) {
+    var days = DateTime.utc(d.year, d.month, d.day)
+        .difference(DateTime.utc(2026, 12, 10))
+        .inDays;
+    if (days < 0) return '';
+    for (var i = 0; i < _hijriLengths.length; i++) {
+      final len = _hijriLengths[i] == '1' ? 30 : 29;
+      if (days < len) return '${days + 1} ${_hijriMonths[(6 + i) % 12]}';
+      days -= len;
+    }
+    return '';
   }
 
   static void _header(Canvas c, String day, String date) {
@@ -175,7 +202,7 @@ class ScheduleImage {
       l.time.isNotEmpty || l.area.isNotEmpty || l.location.isNotEmpty;
 
   static double _rowHeight(Lesson l) {
-    final right = _title(l).height + (l.teacher.isNotEmpty ? 34.0 : 0.0);
+    final right = _title(l).height + (l.teacher.isNotEmpty ? 32.0 : 0.0);
     final left = 34.0 +
         (_hasInfo(l) ? _info(l).height : 0.0) +
         (_contact(l).isNotEmpty ? 28.0 : 0.0);
@@ -239,16 +266,19 @@ class ScheduleImage {
     // Right column
     const xR = _cardX + _cardW - 34 - _rightW;
     final title = _title(l);
-    c.drawParagraph(title, Offset(xR, top + 22));
+    // Same baselines as the website.
+    c.drawParagraph(title, Offset(xR, top + 72 - title.alphabeticBaseline));
     if (l.teacher.isNotEmpty) {
+      final teacher = _para('مع ${l.teacher}',
+          size: 26,
+          color: const Color(0xFF4F7263),
+          weight: FontWeight.w700,
+          width: _rightW,
+          align: TextAlign.right);
       c.drawParagraph(
-          _para('مع ${l.teacher}',
-              size: 26,
-              color: const Color(0xFF4F7263),
-              weight: FontWeight.w500,
-              width: _rightW,
-              align: TextAlign.right),
-          Offset(xR, top + 22 + title.height + 2));
+          teacher,
+          Offset(xR,
+              top + 40 + title.height + 26 - teacher.alphabeticBaseline));
     }
   }
 

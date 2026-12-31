@@ -14,3 +14,10 @@ margin; the stored file decodes to the exact rendered pixels; the number of ayah
 hafsData_v18.json page by page (6236 in total); the printed page number equals the file name.
 
 Never edit, recompress or resize these files. For a new edition, use a new folder and cache name.
+
+# English translation: `assets/data/quran_en_hilali_khan.json`
+
+Translation of the meanings by Muhammad Taqi-ud-Din al-Hilali and Muhammad Muhsin Khan, from
+https://quranenc.com/en/browse/english_hilali_khan, version 1.1.3. The same file as on the website
+(`public/mushaf/en-hilali-khan-1.1.3.json`), one list of `[surah, ayah, text, footnotes]` per mushaf page.
+The publisher's terms forbid changing the text: never edit it, and always show the footnotes, source and version.

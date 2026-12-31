@@ -1,7 +1,7 @@
 name: muslimummah
 description: "Muslim Ummah — an Islamic knowledge network: books, curriculum, smart search, and Rawdah dhikr gatherings."
 publish_to: 'none'
-version: 1.4.1+60
+version: 1.4.1+61
 
 environment:
   sdk: ">=3.3.0 <4.0.0"
@@ -39,6 +39,8 @@ flutter:
     - assets/data/quotes.json
     - assets/data/accounts.json
     - assets/data/adhkar.json
+    # Al-Hilali and Khan translation (see assets/mushaf/NOTICE.md) — never edit the text.
+    - assets/data/quran_en_hilali_khan.json
     # Official Madinah Mushaf pages (see assets/mushaf/NOTICE.md) — never edit or recompress.
     - assets/mushaf/hafs-1441/
   fonts:

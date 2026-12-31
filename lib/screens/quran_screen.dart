@@ -5,6 +5,7 @@ import '../data/quran_index.dart';
 import '../services/prefs.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/quran_translation.dart';
 
 /// The Madinah Mushaf (1441 AH, Hafs), shown as the King Fahd Complex's own
 /// pages. All pages ship inside the app, so it never needs the internet.
@@ -27,6 +28,17 @@ class _QuranScreenState extends State<QuranScreen> {
   int _page = Prefs.quranPage().clamp(1, QuranIndex.pageCount);
   late final PageController _pc = PageController(initialPage: _page - 1);
   bool _zoomed = false;
+  // The English app can show the meanings in place of the page.
+  bool _english =
+      AppState.I.lang == 'en' && Prefs.getBool('mu_quran_english', false);
+
+  void _showEnglish(bool on) {
+    setState(() {
+      _english = on;
+      _zoomed = false;
+    });
+    Prefs.setBool('mu_quran_english', on);
+  }
 
   @override
   void dispose() {
@@ -108,6 +120,22 @@ class _QuranScreenState extends State<QuranScreen> {
           ),
         ],
       ),
+      bottomNavigationBar: AppState.I.lang != 'en'
+          ? null
+          : SafeArea(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(16, 6, 16, 8),
+                child: SegmentedButton<bool>(
+                  showSelectedIcon: false,
+                  segments: const [
+                    ButtonSegment(value: false, label: Text('Arabic')),
+                    ButtonSegment(value: true, label: Text('English meaning')),
+                  ],
+                  selected: {_english},
+                  onSelectionChanged: (s) => _showEnglish(s.first),
+                ),
+              ),
+            ),
       // The mushaf turns right-to-left in both app languages.
       body: SafeArea(
         child: Directionality(
@@ -118,14 +146,18 @@ class _QuranScreenState extends State<QuranScreen> {
             allowImplicitScrolling: true, // keeps the neighbouring pages ready
             physics: _zoomed ? const NeverScrollableScrollPhysics() : null,
             onPageChanged: _onPage,
-            itemBuilder: (_, i) => _MushafPage(
-              key: ValueKey(i + 1),
-              page: i + 1,
-              dark: dark,
-              onZoom: (z) {
-                if (i + 1 == _page && z != _zoomed) setState(() => _zoomed = z);
-              },
-            ),
+            itemBuilder: (_, i) => _english
+                ? QuranTranslation(key: ValueKey('en${i + 1}'), page: i + 1)
+                : _MushafPage(
+                    key: ValueKey(i + 1),
+                    page: i + 1,
+                    dark: dark,
+                    onZoom: (z) {
+                      if (i + 1 == _page && z != _zoomed) {
+                        setState(() => _zoomed = z);
+                      }
+                    },
+                  ),
           ),
         ),
       ),

@@ -71,7 +71,9 @@ class _PrayerScreenState extends State<PrayerScreen> {
               const SizedBox(height: 16),
               Center(
                 child: Text(
-                  '${d.city} · ${tr('بتوقيت الكويت', 'Kuwait time')}',
+                  d.city.startsWith('Kuwait')
+                      ? '${d.city} · ${tr('بتوقيت الكويت', 'Kuwait time')}'
+                      : d.city,
                   style: TextStyle(
                       fontSize: 12,
                       color: softText(context, 0.55)),

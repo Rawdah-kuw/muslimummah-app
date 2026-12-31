@@ -95,12 +95,15 @@ class Wird {
   final String ar;
   final String en;
   final Map<String, dynamic> source;
-  Wird(this.type, this.ar, this.en, this.source);
+  /// Verses only: the King Fahd Complex text, shown in its own font.
+  final String q;
+  Wird(this.type, this.ar, this.en, this.source, [this.q = '']);
   factory Wird.fromJson(Map j) => Wird(
         j['type'] as String,
         j['ar'] as String,
         j['en'] as String,
         Map<String, dynamic>.from(j['source']),
+        (j['q'] ?? '').toString(),
       );
 }
 

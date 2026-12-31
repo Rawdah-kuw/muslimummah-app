@@ -10,19 +10,36 @@ class AppState extends ChangeNotifier {
   String lang = 'ar';
   ThemeMode themeMode = ThemeMode.light;
 
+  /// True until someone whose phone is not in Arabic has picked a language.
+  bool askLang = false;
+
+  void setLang(String l) {
+    lang = l;
+    askLang = false;
+    Prefs.setString('lang', l);
+    notifyListeners();
+  }
+
   bool get isRtl => lang == 'ar';
   Locale get locale => Locale(lang);
 
   Future<void> load() async {
-    lang = Prefs.getString('lang', 'ar');
+    final saved = Prefs.getString('lang', '');
+    if (saved.isNotEmpty) {
+      lang = saved;
+    } else {
+      // First launch: follow the phone. Many Arabic readers keep their phone in
+      // English, so askLang lets them choose.
+      final phone = WidgetsBinding.instance.platformDispatcher.locale;
+      lang = phone.languageCode == 'ar' ? 'ar' : 'en';
+      askLang = lang != 'ar';
+    }
     themeMode =
         Prefs.getString('theme', 'light') == 'dark' ? ThemeMode.dark : ThemeMode.light;
   }
 
   void toggleLang() {
-    lang = lang == 'ar' ? 'en' : 'ar';
-    Prefs.setString('lang', lang);
-    notifyListeners();
+    setLang(lang == 'ar' ? 'en' : 'ar');
   }
 
   void toggleTheme() {

@@ -173,7 +173,13 @@ class HomeScreen extends StatelessWidget {
         const SizedBox(height: 10),
         // Arabic UI shows the Arabic original; English UI shows the meaning —
         // one language per app language.
-        if (ar)
+        if (ar && w.q.isNotEmpty)
+          Text(w.q,
+              textAlign: TextAlign.center,
+              textDirection: TextDirection.rtl,
+              style: const TextStyle(
+                  fontSize: 24, height: 2.0, fontFamily: 'KfgqpcHafs'))
+        else if (ar)
           Text.rich(
               quranSpan(
                   w.ar,

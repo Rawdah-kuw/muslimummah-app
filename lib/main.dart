@@ -9,6 +9,7 @@ import 'data/content.dart';
 import 'services/prefs.dart';
 import 'services/notification_service.dart';
 import 'services/prayer_service.dart';
+import 'screens/language_screen.dart';
 import 'widgets/root_nav.dart';
 
 Future<void> main() async {
@@ -79,7 +80,7 @@ class MuslimUmmahApp extends StatelessWidget {
             GlobalWidgetsLocalizations.delegate,
             GlobalCupertinoLocalizations.delegate,
           ],
-          home: RootNav(),
+          home: AppState.I.askLang ? const LanguageScreen() : RootNav(),
         );
       },
     );

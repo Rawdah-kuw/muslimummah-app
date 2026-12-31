@@ -74,20 +74,23 @@ class WirdImage {
     // texts, shrinking only when a long passage needs it (fixes tiny text
     // floating in empty space).
     const maxW = s - 284;
-    final text = ar ? w.ar : w.en;
-    final family = ar ? 'Amiri' : null;
-    final weight = ar ? FontWeight.w700 : FontWeight.w500;
+    final mushaf = ar && w.q.isNotEmpty;
+    final text = mushaf ? w.q : ar ? w.ar : w.en;
+    final family = mushaf ? 'KfgqpcHafs' : ar ? 'Amiri' : null;
+    final weight = mushaf
+        ? FontWeight.w400
+        : ar ? FontWeight.w700 : FontWeight.w500;
     final lineH = ar ? 2.0 : 1.5;
     final minSize = ar ? 30.0 : 26.0;
     var size = ar ? 96.0 : 64.0;
     ui.Paragraph mainPara = _para(text,
         fontSize: size, weight: weight, color: const Color(0xFF1B3B2B),
-        family: family, rtl: ar, maxWidth: maxW, height: lineH);
+        family: family, rtl: ar, maxWidth: maxW, height: lineH, waqf: !mushaf);
     while (mainPara.height > 480 && size > minSize) {
       size -= 5;
       mainPara = _para(text,
           fontSize: size, weight: weight, color: const Color(0xFF1B3B2B),
-          family: family, rtl: ar, maxWidth: maxW, height: lineH);
+          family: family, rtl: ar, maxWidth: maxW, height: lineH, waqf: !mushaf);
     }
 
     // Centre the single block in the 250–800 band.
@@ -155,7 +158,8 @@ class WirdImage {
       String? family,
       required bool rtl,
       required double maxWidth,
-      double height = 1.3}) {
+      double height = 1.3,
+      bool waqf = true}) {
     final pb = ui.ParagraphBuilder(ui.ParagraphStyle(
       textAlign: TextAlign.center,
       textDirection: rtl ? ui.TextDirection.rtl : ui.TextDirection.ltr,
@@ -170,7 +174,8 @@ class WirdImage {
           fontWeight: weight,
           fontFamily: family,
           height: height));
-    for (final r in waqfRuns(text)) {
+    // The mushaf font draws the pause signs itself.
+    for (final r in waqf ? waqfRuns(text) : [(text: text, waqf: false)]) {
       if (r.waqf) {
         pb.pushStyle(ui.TextStyle(fontFamily: 'WaqfMarks'));
         pb.addText(r.text);
